@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Xưởng chẩn đoán xe xăng</title>
+<meta name="description" content="Chẩn đoán bệnh xe xăng theo triệu chứng, mã lỗi OBD-II, tuổi thọ phụ tùng và lịch bảo dưỡng.">
+<meta name="theme-color" content="#d62b1f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Xưởng xe">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday workshop tool, crisp like a factory service manual
+   IDEA a service manual + the job card a senior mechanic fills in at the bay
+   PICTURE x-ray side view of a sedan; each system is a part you tap
+   COLOUR white / graphite ground, signal red band, hazard yellow for warnings
+   TYPE Barlow Condensed 700 for headings + Be Vietnam Pro for Vietnamese text
+   LAYOUT red strip with title and tabs; car + symptoms left, job card right; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#16181c,#eceef1);--mute:light-dark(#5b616a,#a3a9b2);--line:light-dark(#dde0e5,#2c2f35);--panel:light-dark(#f4f5f7,#1b1d21);--red:#d62b1f;--redi:light-dark(#b8231a,#ff7266);--yel:#ffc21a;--ok:light-dark(#1d7a3a,#5fcf82);--glass:light-dark(#cfd8e2,#2c3440);--body:light-dark(#e9ebee,#25282d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Be Vietnam Pro",sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,48px)}
+h2{font-size:clamp(26px,3.4vw,34px)}
+h3{font-size:22px}
+.top{background:var(--red);color:#fff;padding:18px max(4vw,16px) 0}
+.top .row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 24px;max-width:1240px;margin:auto}
+.top p{margin:4px 0 0;opacity:.9;font-size:15px}
+nav{display:flex;flex-wrap:wrap;gap:4px;max-width:1240px;margin:14px auto 0}
+nav a{color:#fff;text-decoration:none;font:700 19px "Barlow Condensed",sans-serif;padding:10px 16px;border-radius:8px 8px 0 0;min-height:44px}
+nav a:hover{background:rgba(255,255,255,.14)}
+nav a.on{background:var(--bg);color:var(--redi)}
+main{max-width:1240px;margin:auto;padding:24px max(4vw,16px) 48px}
+section[hidden]{display:none}
+.grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative;background:var(--panel);border-radius:12px;padding:8px}
+.fig svg{display:block;width:100%;height:auto}
+.sp{cursor:pointer}
+.sp>*{fill:color-mix(in srgb,var(--ink) 16%,transparent);stroke:var(--ink);stroke-width:1.6;transition:fill .2s}
+.sp:hover>*{fill:color-mix(in srgb,var(--red) 35%,transparent)}
+.sp.on>*{fill:var(--red);stroke:var(--red)}
+.sp .ln{fill:none!important}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.chip{font:600 14px "Be Vietnam Pro",sans-serif;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:8px 14px;min-height:40px;cursor:pointer}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,nav a:focus-visible,.sym:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+input,select{font:16px "Be Vietnam Pro",sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:10px 12px;min-height:44px;width:100%}
+label{font-weight:600;font-size:14px;display:block;margin-bottom:4px}
+.syms{display:grid;gap:6px;margin-top:8px}
+.sym{display:flex;justify-content:space-between;gap:12px;align-items:center;text-align:left;width:100%;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:12px 14px;font:500 16px "Be Vietnam Pro",sans-serif;cursor:pointer;min-height:48px}
+.sym small{color:var(--mute);font-size:13px;white-space:nowrap}
+.sym:hover{border-color:var(--ink)}
+.sym.on{border-color:var(--red);box-shadow:inset 4px 0 0 var(--red)}
+.card{border:2px solid var(--ink);border-radius:12px;overflow:hidden;position:sticky;top:12px}
+@media(max-width:900px){.card{position:static}}
+.card .hd{background:var(--ink);color:var(--bg);padding:14px 18px;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.card .hd span{font-size:13px;opacity:.8}
+.card .bd{padding:16px 18px}
+.cause{border-top:1px solid var(--line);padding:12px 0}
+.cause:first-child{border-top:0;padding-top:0}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:baseline}
+.ct b{font-weight:600}
+.pct{font:700 20px "Barlow Condensed",sans-serif;white-space:nowrap}
+.bar{grid-column:1/-1;height:8px;background:var(--panel);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--red);border-radius:4px}
+.cause details{margin-top:6px;font-size:15px}
+.cause summary{cursor:pointer;color:var(--redi);font-weight:600;font-size:14px;min-height:32px;display:flex;align-items:center}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 12px;margin:6px 0 0}
+dt{color:var(--mute);font-size:14px}
+dd{margin:0}
+.dots{white-space:nowrap;letter-spacing:2px;color:var(--red)}
+.tip{background:color-mix(in srgb,var(--yel) 22%,var(--bg));border-left:5px solid var(--yel);padding:12px 14px;border-radius:6px;margin-top:14px;font-size:15px}
+.tip b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:18px}
+.warn{background:var(--red);color:#fff;padding:10px 14px;border-radius:6px;margin-bottom:12px;font-weight:600;font-size:15px}
+.btn{font:600 15px "Be Vietnam Pro",sans-serif;background:var(--red);color:#fff;border:0;border-radius:8px;padding:10px 16px;min-height:44px;cursor:pointer}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+.note{color:var(--mute);font-size:13px;margin-top:10px}
+.lead{color:var(--mute);margin:6px 0 0;max-width:70ch}
+.tools{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:12px;margin:16px 0}
+@media(max-width:600px){.tools{grid-template-columns:minmax(0,1fr)}}
+.codes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:10px}
+.code{border:1.5px solid var(--line);border-radius:10px;padding:12px 14px}
+.code h3{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.code p{margin:4px 0 0;font-size:15px}
+.sev{font:600 13px "Be Vietnam Pro",sans-serif;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.s1{background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
+.s2{background:color-mix(in srgb,var(--yel) 35%,transparent);color:light-dark(#7a5600,#ffd257)}
+.s3{background:var(--red);color:#fff}
+.dec{background:var(--panel);border-radius:10px;padding:12px 14px;font-size:15px;margin-bottom:14px}
+.dec:empty{display:none}
+.parts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:8px}
+.part{text-align:left;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:12px;cursor:pointer;font:inherit;min-height:64px}
+.part b{display:block;font-weight:600}
+.part span{color:var(--mute);font-size:13px}
+.part.on{border-color:var(--red);box-shadow:inset 0 -4px 0 var(--red)}
+.meter{height:18px;background:var(--panel);border-radius:9px;overflow:hidden;margin:8px 0 4px}
+.meter i{display:block;height:100%;border-radius:9px;transition:width .3s}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.verdict{font:700 24px "Barlow Condensed",sans-serif}
+.mt{width:100%;border-collapse:collapse;font-size:15px}
+.mt th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;border-bottom:2px solid var(--ink);padding:8px 6px}
+.mt td{border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:middle}
+.mt td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.mt input{min-height:40px;padding:6px 8px;max-width:130px;text-align:right}
+.mbar{height:10px;background:var(--panel);border-radius:5px;overflow:hidden;min-width:80px}
+.mbar i{display:block;height:100%}
+.st{font-weight:600;white-space:nowrap}
+.sumrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px;margin:16px 0}
+.sum{background:var(--panel);border-radius:10px;padding:12px 14px}
+.sum b{display:block;font:700 clamp(30px,4vw,40px)/1 "Barlow Condensed",sans-serif}
+.sum span{font-size:14px;color:var(--mute)}
+.scroll{overflow-x:auto}
+@media(max-width:600px){.mt thead{display:none}.mt tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;padding:10px 0;border-bottom:1px solid var(--line)}.mt td{border:0;padding:2px 0}.mt td.n{text-align:left}.mt td:first-child{grid-column:1/-1;font-weight:600}.mt td.full{grid-column:1/-1}.mt td::before{content:attr(data-l);display:block;font-size:12px;color:var(--mute)}.mt td:first-child::before{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* --- Kiểu ứng dụng điện thoại --- */
+.top{padding-top:max(18px,env(safe-area-inset-top));padding-left:max(4vw,16px,env(safe-area-inset-left));padding-right:max(4vw,16px,env(safe-area-inset-right))}
+main{padding-left:max(4vw,16px,env(safe-area-inset-left));padding-right:max(4vw,16px,env(safe-area-inset-right))}
+#install{background:#fff;color:var(--red);border:0;border-radius:8px;padding:10px 16px;min-height:44px;font:700 15px "Be Vietnam Pro",sans-serif;cursor:pointer}
+#install[hidden],#iosHint[hidden]{display:none}
+#iosHint{background:rgba(0,0,0,.22);border-radius:8px;padding:8px 12px;font-size:14px;max-width:340px}
+#offline{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom));background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:99px;font-size:14px;z-index:20;opacity:0;pointer-events:none;transition:opacity .3s}
+#offline.show{opacity:1}
+@media(max-width:700px){
+  .top{padding-bottom:16px}
+  .top p{display:none}
+  h1{font-size:30px}
+  nav{position:fixed;left:0;right:0;bottom:0;z-index:10;margin:0;gap:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--bg);border-top:1px solid var(--line);padding:4px 4px env(safe-area-inset-bottom)}
+  nav a{color:var(--mute);border-radius:10px;text-align:center;padding:6px 2px;font-size:15px;line-height:1.1;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:56px;justify-content:center}
+  nav a svg{width:24px;height:24px}
+  nav a:hover{background:transparent}
+  nav a.on{background:color-mix(in srgb,var(--red) 12%,var(--bg));color:var(--redi)}
+  main{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+}
+@media(min-width:701px){nav a svg{display:none}}
+@media(display-mode:standalone){.top{padding-top:max(14px,env(safe-area-inset-top))}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="row">
+    <div>
+      <h1>Xưởng chẩn đoán xe xăng</h1>
+      <p>Tra bệnh theo triệu chứng, đọc mã lỗi OBD-II, phân tích tuổi thọ phụ tùng và lên lịch bảo dưỡng.</p>
+    </div>
+    <button id="install" type="button" hidden>Cài vào điện thoại</button>
+    <div id="iosHint" hidden>Cài trên iPhone: bấm nút Chia sẻ rồi chọn "Thêm vào MH chính".</div>
+  </div>
+  <nav id="nav">
+    <a href="#chan-doan" data-v="chan-doan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 15l2-6h14l2 6v3H3z"/><circle cx="7.5" cy="18" r="2"/><circle cx="16.5" cy="18" r="2"/></svg>Chẩn đoán</a>
+    <a href="#ma-loi" data-v="ma-loi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg>Mã lỗi</a>
+    <a href="#phu-tung" data-v="phu-tung"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg>Phụ tùng</a>
+    <a href="#bao-duong" data-v="bao-duong"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Bảo dưỡng</a>
+  </nav>
+</header>
+<main>
+<section id="v-chan-doan">
+  <div class="grid">
+    <div>
+      <h2 id="sysName">Động cơ</h2>
+      <p class="lead">Chạm vào một bộ phận trên xe hoặc chọn hệ thống, rồi chọn triệu chứng xe đang gặp.</p>
+      <div class="fig" style="margin-top:12px">
+        <svg id="car" viewBox="0 0 820 310" role="img" aria-label="Sơ đồ các hệ thống trên xe">
+          <line x1="20" y1="296" x2="800" y2="296" stroke="var(--line)" stroke-width="3"/>
+          <path d="M44,246 C42,214 54,190 86,184 L232,164 C262,132 300,108 354,102 L520,100 C572,102 612,130 650,166 L744,178 C770,182 778,200 778,224 L778,246 Z" fill="var(--body)" stroke="var(--ink)" stroke-width="2"/>
+          <path d="M246,166 C272,138 302,118 354,112 L430,110 L430,168 Z" fill="var(--glass)" stroke="var(--ink)" stroke-width="1.5"/>
+          <path d="M442,110 L514,110 C556,112 588,136 614,166 L442,168 Z" fill="var(--glass)" stroke="var(--ink)" stroke-width="1.5"/>
+          <circle cx="172" cy="250" r="56" fill="var(--panel)"/><circle cx="632" cy="250" r="56" fill="var(--panel)"/>
+          <g id="wheels"></g>
+          <g class="sp" data-s="lam-mat"><rect x="58" y="190" width="14" height="50" rx="2"/><path class="ln" d="M72,198 C86,196 92,194 104,194 M72,232 C86,232 92,222 104,220"/></g>
+          <g class="sp" data-s="dieu-hoa"><rect x="47" y="194" width="7" height="44" rx="2"/><rect x="262" y="176" width="38" height="20" rx="3"/><path class="ln" d="M54,200 C120,170 200,168 262,182" stroke-dasharray="5 4"/></g>
+          <g class="sp" data-s="dong-co"><path d="M112,180 h76 l6,10 h-88 z"/><rect x="104" y="190" width="92" height="34" rx="3"/></g>
+          <g class="sp" data-s="dien"><rect x="204" y="176" width="32" height="22" rx="2"/><circle cx="96" cy="216" r="7"/></g>
+          <g class="sp" data-s="hop-so"><path d="M196,198 L244,206 L248,236 L196,230 Z"/></g>
+          <g class="sp" data-s="nhien-lieu"><rect x="478" y="212" width="96" height="28" rx="6"/><path class="ln" d="M478,232 L230,240 L190,224" stroke-dasharray="6 4"/></g>
+          <g class="sp" data-s="khi-thai"><path class="ln" d="M150,224 C150,250 186,258 260,258 L560,260 C600,260 650,262 690,258 L790,256" stroke-width="5"/><ellipse cx="716" cy="256" rx="34" ry="11"/><rect x="380" y="250" width="44" height="16" rx="6"/></g>
+          <g class="sp" data-s="treo"><path class="ln" d="M172,196 l10,6 -20,6 20,6 -20,6 20,6 -10,6 M632,196 l10,6 -20,6 20,6 -20,6 20,6 -10,6 M316,154 L264,204" stroke-width="3"/><ellipse cx="320" cy="150" rx="5" ry="16"/></g>
+          <g class="sp" data-s="phanh"><circle cx="172" cy="250" r="22"/><circle cx="632" cy="250" r="22"/><path d="M152,236 a24,24 0 0 1 14,-10 l3,8 a16,16 0 0 0 -10,7 z"/><path d="M612,236 a24,24 0 0 1 14,-10 l3,8 a16,16 0 0 0 -10,7 z"/></g>
+        </svg>
+      </div>
+      <div class="chips" id="sysChips"></div>
+      <label for="q">Tìm triệu chứng</label>
+      <input id="q" type="search" placeholder="vd: rung, khói, kêu, quá nhiệt…" autocomplete="off">
+      <div class="syms" id="syms"></div>
+    </div>
+    <div class="card" id="card"></div>
+  </div>
+</section>
+
+<section id="v-ma-loi" hidden>
+  <h2>Mã lỗi OBD-II thường gặp</h2>
+  <p class="lead">Gõ mã đọc được từ máy quét (vd P0301). Nếu mã không có trong danh sách, ứng dụng vẫn giải nghĩa cấu trúc của mã.</p>
+  <div class="tools">
+    <div><label for="cq">Mã lỗi hoặc từ khóa</label><input id="cq" type="search" placeholder="P0420, oxy, bỏ máy…" autocomplete="off"></div>
+    <div><label for="cs">Hệ thống</label><select id="cs"></select></div>
+  </div>
+  <div class="dec" id="dec"></div>
+  <div class="codes" id="codes"></div>
+  <p class="note">Mã lỗi chỉ cho biết ECU thấy điều gì bất thường, không phải chỉ đích danh phụ tùng hỏng. Luôn xem dữ liệu trực tiếp (freeze frame, fuel trim) trước khi thay đồ.</p>
+</section>
+
+<section id="v-phu-tung" hidden>
+  <div class="grid">
+    <div>
+      <h2>Phụ tùng & tuổi thọ</h2>
+      <p class="lead">Chọn phụ tùng để xem dấu hiệu hư, cách kiểm tra, giá tham khảo và phân tích còn bao nhiêu tuổi thọ.</p>
+      <div class="chips" id="pChips"></div>
+      <input id="pq" type="search" placeholder="Tìm phụ tùng…" aria-label="Tìm phụ tùng" autocomplete="off" style="margin-bottom:10px">
+      <div class="parts" id="parts"></div>
+    </div>
+    <div class="card" id="pcard"></div>
+  </div>
+</section>
+
+<section id="v-bao-duong" hidden>
+  <h2>Lịch bảo dưỡng theo số km</h2>
+  <p class="lead">Nhập số km hiện tại và số km lần thay gần nhất của từng hạng mục. Ứng dụng nhớ trên máy này.</p>
+  <div class="tools">
+    <div><label for="odo">Số km trên đồng hồ (ODO)</label><input id="odo" type="number" inputmode="numeric" min="0" step="100"></div>
+    <div style="display:flex;align-items:flex-end;gap:8px"><button class="btn ghost" id="reset" type="button">Đặt lại số mẫu</button></div>
+  </div>
+  <div class="sumrow" id="msum"></div>
+  <div class="scroll"><table class="mt"><thead><tr><th>Hạng mục</th><th>Chu kỳ</th><th>Thay lần cuối (km)</th><th>Đến hạn tại</th><th>Còn lại</th><th style="width:22%">Đã dùng</th><th>Trạng thái</th></tr></thead><tbody id="mrows"></tbody></table></div>
+  <p class="note">Số liệu ban đầu là ví dụ minh họa. Chu kỳ tính cho điều kiện Việt Nam (nóng, kẹt xe, đường bụi): khắc nghiệt hơn sổ tay hãng, nên ngắn hơn 20–30%.</p>
+</section>
+</main>
+
+<script>
+{
+const SYS=[['dong-co','Động cơ'],['nhien-lieu','Nhiên liệu & khí nạp'],['lam-mat','Làm mát'],['dien','Điện & khởi động'],['hop-so','Hộp số & ly hợp'],['phanh','Phanh'],['treo','Treo & lái'],['khi-thai','Khí thải'],['dieu-hoa','Điều hòa']];
+const SN=Object.fromEntries(SYS);
+// [nguyên nhân, % khả năng, cách kiểm tra, cách sửa, chi phí, độ khó 1-3]
+const SYM=[
+{id:'khong-no',s:'dong-co',t:'Đề quay nhưng không nổ',w:'Khởi động máy đề quay đều, máy không bắt nổ hoặc nổ lụp bụp rồi tắt.',c:[
+['Bơm xăng yếu hoặc hỏng',25,'Bật khóa ON, nghe tiếng bơm "ù" 2–3 giây ở bình xăng; đo áp xăng (xe phun đa điểm thường 3–3,5 bar).','Kiểm tra rơ le, cầu chì bơm; thay bơm hoặc cụm bơm.','1,5–4 triệu',2],
+['Không có lửa: bugi ướt xăng, mobin, cầu chì EFI',20,'Tháo một bugi, cắm lại mobin, chạm mát và đề xem tia lửa xanh.','Thay bugi; đo điện trở/đổi chéo mobin; kiểm tra rơ le EFI.','400k–3 triệu',1],
+['Cảm biến vị trí trục cơ (CKP) hỏng',15,'Đồng hồ vòng tua không nhích khi đề; máy quét báo P0335.','Thay cảm biến, kiểm tra giắc và vòng răng.','600k–1,8 triệu',2],
+['Chìa khóa / chống trộm (immobilizer)',10,'Đèn chìa khóa nháy trên taplo; thử chìa dự phòng.','Thay pin chìa, cài lại chìa tại đại lý.','300k–3 triệu',2],
+['Lọc xăng tắc',10,'Áp xăng thấp dù bơm chạy; xe lâu không thay lọc.','Thay lọc xăng.','300–900k',1],
+['Dây curoa cam đứt / nhảy răng',10,'Đề nghe quay nhẹ, đều bất thường; mở nắp kiểm tra curoa.','Thay bộ curoa cam; với máy "va chạm" phải kiểm tra xu páp.','3–15 triệu',3],
+['Ngập xăng (đề nhiều lần)',10,'Mùi xăng nồng, bugi ướt.','Đạp ga hết cỡ khi đề (chế độ xả ngập) hoặc lau khô bugi.','0đ',1]],
+tip:'Hỏi khách câu đầu tiên: "Xe tắt máy lúc đang chạy hay sáng ra mới không nổ?". Tắt khi đang chạy nghiêng về bơm xăng, CKP, rơ le; sáng ra không nổ nghiêng về ắc quy, ngập xăng, chìa khóa.'},
+{id:'miss',s:'dong-co',t:'Máy rung, nổ không đều (bỏ máy)',w:'Rung ở garanti, giật khi tăng tốc, đèn check engine có thể nháy.',c:[
+['Bugi mòn, khe hở rộng',30,'Tháo xem điện cực: mòn tròn, muội đen, nứt sứ; so với km đã chạy.','Thay đồng bộ cả bộ bugi đúng mã nhiệt.','400k–1,6 triệu',1],
+['Mobin đánh lửa hỏng',25,'Đổi chéo mobin sang máy khác: mã P030x chạy theo mobin là đúng bệnh.','Thay mobin bị lỗi.','700k–2,5 triệu',1],
+['Rò chân không (ống hơi, gioăng cổ hút)',15,'Fuel trim dài hạn > +10% ở garanti; xịt nước xà phòng/khói tìm chỗ rò.','Thay ống, gioăng bị rò.','200k–1,5 triệu',2],
+['Kim phun bẩn hoặc kẹt',15,'Đo cân bằng kim phun, nghe tiếng "tạch" từng kim bằng ống nghe.','Súc rửa kim phun bằng máy siêu âm; thay kim kẹt.','500k–3 triệu',2],
+['Mất nén (xu páp, xéc măng, gioăng mặt máy)',10,'Đo áp suất nén từng máy; chênh > 10% là có vấn đề.','Doa xu páp, thay gioăng mặt máy hoặc làm máy.','5–30 triệu',3],
+['Cao su chân máy hỏng',5,'Rung mạnh khi vào số D/R nhưng máy nổ đều trên máy quét.','Thay chân máy.','800k–3 triệu',2]],
+tip:'Đọc misfire counter từng máy trên máy quét. Một máy bỏ: nghĩ đến bugi, mobin, kim phun của máy đó. Nhiều máy cùng bỏ: nghĩ đến thứ dùng chung như rò hơi, áp xăng, MAF.'},
+{id:'gara',s:'dong-co',t:'Garanti không đều, rồ ga hoặc chết máy',w:'Vòng tua dao động, tụt khi bật điều hòa, tắt máy khi dừng đèn đỏ.',c:[
+['Bướm ga bẩn muội',30,'Mở cổ hút xem quanh lá bướm ga có lớp muội đen.','Vệ sinh bướm ga rồi học lại garanti (idle relearn).','200–500k',1],
+['Rò chân không',20,'Fuel trim cao ở garanti, giảm khi lên ga; nghe tiếng xì.','Thay ống hơi, van PCV, gioăng cổ hút.','200k–1,5 triệu',2],
+['Cảm biến lưu lượng khí MAF bẩn',20,'Đọc g/s ở garanti (máy 1.5–2.0 thường khoảng 2–4 g/s).','Xịt dung dịch chuyên dụng vệ sinh MAF; thay nếu sai lệch.','150k–3 triệu',1],
+['Van điều khiển garanti (IAC/ISC) kẹt',15,'Xe đời cũ có van IAC; rút giắc thấy vòng tua không đổi.','Vệ sinh hoặc thay van.','600k–2 triệu',2],
+['Cảm biến oxy phản hồi chậm',15,'Tín hiệu O2 trước dao động chậm hơn 1 lần/giây.','Thay cảm biến O2.','1–3 triệu',2]],
+tip:'Sau khi tháo ắc quy hoặc vệ sinh bướm ga điện tử, phải làm thủ tục học garanti. Bỏ qua bước này là khách quay lại than "rửa xong còn tệ hơn".'},
+{id:'yeu',s:'dong-co',t:'Máy yếu, tăng tốc kém',w:'Đạp ga sâu mà xe lên chậm, lên dốc đuối, hao xăng hơn.',c:[
+['Bơm xăng yếu / lọc xăng tắc',20,'Đo áp xăng khi tải nặng; áp tụt là đúng bệnh.','Thay lọc xăng hoặc bơm.','300k–4 triệu',2],
+['Cảm biến MAF đọc thấp',20,'So g/s lúc đạp hết ga với thông số chuẩn.','Vệ sinh hoặc thay MAF.','150k–3 triệu',1],
+['Bộ xúc tác (catalyst) tắc',15,'Đo áp ngược khí xả; gõ nghe lạo xạo; nhiệt độ sau bầu không tăng.','Thay bộ xúc tác.','5–20 triệu',3],
+['Bugi, mobin yếu',15,'Kiểm tra misfire khi tải nặng.','Thay bugi, mobin.','400k–2,5 triệu',1],
+['Lọc gió động cơ tắc',15,'Soi lọc trước đèn: không thấy ánh sáng là quá bẩn.','Thay lọc gió.','150–500k',1],
+['Ly hợp trượt / hộp số vào chế độ an toàn',15,'Vòng tua tăng mà tốc độ không tăng; hộp số giữ ở số 3.','Xem mục Hộp số.','',2]],
+tip:'Xe yếu kèm mùi khét và gầm nóng đỏ là dấu hiệu bộ xúc tác tắc, đừng cho khách chạy tiếp đường dài.'},
+{id:'go',s:'dong-co',t:'Tiếng gõ, lách cách trong máy',w:'Tiếng gõ kim loại theo vòng tua, to hơn khi tăng tốc hoặc khi máy nguội.',c:[
+['Kích nổ do xăng thấp octan / muội than',25,'Gõ lắc rắc khi lên dốc, tăng tốc; máy quét thấy knock retard.','Dùng đúng loại xăng (RON 95 nếu nhà sản xuất yêu cầu), vệ sinh buồng đốt.','300k–1,5 triệu',1],
+['Thiếu dầu, áp dầu thấp',25,'Rút que thăm dầu; đèn áp dầu chớp khi garanti nóng.','Châm dầu đúng cấp, tìm chỗ rò; kiểm tra bơm dầu.','300k–5 triệu',1],
+['Con đội thủy lực (tappet) kêu',20,'Tiếng tạch tạch nhẹ ở nắp máy, giảm khi máy nóng.','Thay dầu đúng độ nhớt, súc máy; thay con đội.','1–6 triệu',2],
+['Xích cam giãn, tăng xích yếu',15,'Tiếng rè rè đầu máy khi mới nổ; mã P0016–P0019.','Thay bộ xích cam, tăng xích, dẫn hướng.','6–18 triệu',3],
+['Bạc biên, bạc trục khuỷu mòn',15,'Tiếng gõ trầm "cộc cộc" đáy máy, tăng theo tải.','Đại tu máy.','15–50 triệu',3]],
+tip:'Tiếng gõ đáy máy kèm áp dầu thấp: dừng xe ngay. Chạy tiếp vài km có thể làm gãy tay biên, khi đó chỉ còn đường thay máy.'},
+{id:'hao-dau',s:'dong-co',t:'Hao dầu máy, khói xanh',w:'Phải châm dầu giữa hai kỳ thay, khói xanh khi mới nổ hoặc khi nhả ga xuống dốc.',c:[
+['Phớt gít xu páp chai cứng',35,'Khói xanh vài giây sau khi nổ máy nguội hoặc khi nhả ga dài.','Thay phớt xu páp.','3–8 triệu',3],
+['Xéc măng mòn, kẹt',30,'Khói xanh liên tục khi tăng tốc; áp nén thấp, test ướt tăng áp.','Thay xéc măng hoặc làm máy.','12–35 triệu',3],
+['Rò gioăng nắp máy, phớt đầu/đuôi trục',20,'Dầu ướt quanh máy, nhỏ giọt dưới gầm.','Thay gioăng, phớt bị rò.','500k–6 triệu',2],
+['Van PCV tắc',15,'Rút van lắc không nghe lách cách; áp cacte cao.','Thay van PCV.','150–600k',1]],
+tip:'Hao dưới 1 lít/5.000 km vẫn chấp nhận được ở máy đã chạy nhiều. Đánh dấu que thăm dầu, chạy 1.000 km rồi đo lại mới kết luận.'},
+{id:'hao-xang',s:'nhien-lieu',t:'Hao xăng bất thường',w:'Mức tiêu hao tăng trên 20% so với trước mà cách đi không đổi.',c:[
+['Cảm biến oxy hỏng',20,'Tín hiệu O2 trước đứng im hoặc lệch giàu.','Thay cảm biến O2.','1–3 triệu',2],
+['Cảm biến nhiệt độ nước báo lạnh / van hằng nhiệt kẹt mở',20,'Kim nhiệt độ lên chậm; máy quét đọc dưới 80°C khi chạy lâu.','Thay van hằng nhiệt hoặc cảm biến.','400k–1,5 triệu',2],
+['Lốp non hơi, phanh bó',15,'Đo áp lốp; sờ mâm sau khi chạy, mâm nóng bất thường là bó phanh.','Bơm đúng áp, bảo dưỡng kẹp phanh.','0–1,5 triệu',1],
+['Kim phun rò, phun không tơi',15,'Fuel trim âm; bugi đen muội.','Súc rửa hoặc thay kim phun.','500k–3 triệu',2],
+['Lọc gió bẩn, bugi mòn',15,'Kiểm tra theo km bảo dưỡng.','Thay lọc gió, bugi.','500k–2 triệu',1],
+['Thói quen đi phố, kẹt xe',15,'So sánh quãng đường, thời gian garanti.','Tư vấn khách; không phải lỗi xe.','0đ',1]],
+tip:'Đo hao xăng đúng cách: đổ đầy bình, reset trip, đi hết gần nửa bình, đổ đầy lại rồi chia. Số hiển thị trên taplo thường lệch 5–10%.'},
+{id:'mui-xang',s:'nhien-lieu',t:'Có mùi xăng trong hoặc quanh xe',w:'Ngửi thấy mùi xăng khi đỗ xe, trong cabin hoặc sau khi đổ xăng.',c:[
+['Rò ống xăng, gioăng kim phun, đầu nối',40,'Nổ máy, soi dàn kim phun và đường ống bằng đèn; vết ướt, ố.','Thay ống, gioăng O-ring kim phun.','200k–2 triệu',2],
+['Nắp bình xăng hở / hệ thống EVAP',30,'Gioăng nắp nứt; mã P0455, P0456.','Thay nắp bình, kiểm tra ống EVAP.','150–800k',1],
+['Hộp than hoạt tính / van xả EVAP hỏng',20,'Mùi nặng sau khi đổ đầy; mã P0441.','Thay van purge hoặc hộp than.','600k–3 triệu',2],
+['Hỗn hợp quá giàu',10,'Khói đen, bugi đen.','Xem mục Khói đen.','',2]],
+tip:'Mùi xăng là chuyện an toàn, không phải chuyện tiện nghi. Có giọt xăng gần ống xả nóng thì không cho xe chạy ra khỏi xưởng.'},
+{id:'qua-nhiet',s:'lam-mat',t:'Quá nhiệt, kim nhiệt độ lên cao',w:'Kim vượt giữa, đèn nhiệt đỏ, nước sôi trào bình phụ.',c:[
+['Thiếu nước làm mát / rò rỉ',35,'Kiểm tra bình phụ khi máy nguội; tìm vết cặn khô quanh ống, két.','Bơm áp thử kín hệ thống, thay chỗ rò, châm đúng loại nước mát.','200k–3 triệu',1],
+['Quạt két nước không chạy',20,'Bật điều hòa: quạt phải quay; kiểm tra rơ le, cầu chì, mô tơ.','Thay rơ le, mô tơ quạt.','300k–3 triệu',2],
+['Van hằng nhiệt kẹt đóng',20,'Ống nước trên két vẫn nguội khi máy đã nóng.','Thay van hằng nhiệt và gioăng.','400k–1,2 triệu',2],
+['Két nước tắc, cánh tản nhiệt bẩn',10,'Sờ két thấy chỗ nóng chỗ nguội; cánh bị bùn đất.','Súc két, xịt rửa cánh; thay két.','300k–4 triệu',2],
+['Bơm nước hỏng, cánh bơm mòn',10,'Rỉ nước lỗ thoát bơm; nước không tuần hoàn mạnh.','Thay bơm nước (nên thay cùng curoa cam nếu dẫn động chung).','1–4 triệu',2],
+['Thổi gioăng mặt máy',5,'Bọt khí liên tục trong bình phụ; test CO2 trong nước mát.','Thay gioăng, phẳng mặt máy.','6–15 triệu',3]],
+tip:'Không bao giờ mở nắp két khi máy đang nóng. Thấy kim lên cao: tắt điều hòa, bật sưởi nóng tối đa để giải nhiệt và dừng xe ngay khi an toàn.'},
+{id:'mat-nuoc',s:'lam-mat',t:'Hao nước làm mát, không thấy rò',w:'Bình phụ cứ cạn dần mà dưới gầm khô ráo.',c:[
+['Gioăng mặt máy rò vào buồng đốt',35,'Khói trắng mùi ngọt; bugi một máy sạch bóng; test CO2.','Thay gioăng mặt máy.','6–15 triệu',3],
+['Nắp két nước hỏng van áp',20,'Thử áp nắp két; lò xo yếu làm nước bốc hơi.','Thay nắp két đúng áp.','150–400k',1],
+['Bơm nước rỉ nhỏ, bốc hơi khi nóng',25,'Vệt cặn hồng/xanh dưới lỗ thoát bơm.','Thay bơm nước.','1–4 triệu',2],
+['Két sưởi trong cabin rò',20,'Kính mờ, mùi ngọt trong xe, thảm sàn ướt.','Thay két sưởi (phải tháo taplo).','3–8 triệu',3]],
+tip:'Bơm áp hệ thống 1,0–1,2 bar và để 30 phút. Kim áp tụt mà không thấy rò bên ngoài thì gần như chắc chắn rò vào trong máy hoặc két sưởi.'},
+{id:'de-khong-quay',s:'dien',t:'Đề không quay, chỉ nghe tạch tạch',w:'Vặn khóa chỉ nghe rơ le đề kêu tạch, đèn taplo mờ hoặc tắt.',c:[
+['Ắc quy yếu, hết điện',50,'Đo điện áp: dưới 12,2V lúc nghỉ là yếu; test tải CCA.','Sạc hoặc thay ắc quy.','1,2–4 triệu',1],
+['Cọc bình lỏng, oxy hóa',20,'Cọc có lớp bột trắng xanh; lắc cọc thấy lỏng.','Vệ sinh, siết cọc, bôi mỡ chống oxy hóa.','0–100k',1],
+['Củ đề hỏng chổi than, rơ le đề',20,'Đo điện áp tại chân đề lúc đề; đủ 10V mà không quay là củ đề.','Làm lại hoặc thay củ đề.','1,2–5 triệu',2],
+['Dây mát (dây âm) lỏng, đứt',10,'Đo sụt áp giữa cực âm bình và thân máy khi đề (nên dưới 0,2V).','Thay, siết lại dây mát.','100–400k',1]],
+tip:'Ở Việt Nam ắc quy thường chỉ sống 2–3 năm vì nóng. Ắc quy hết 2 năm mà đề yếu vào buổi sáng: khuyên khách thay trước khi bị nằm đường.'},
+{id:'den-ac-quy',s:'dien',t:'Đèn ắc quy sáng, bình hay hết điện',w:'Đèn hình ắc quy sáng khi chạy, hoặc để xe qua đêm là không đề được.',c:[
+['Máy phát / tiết chế hỏng',40,'Đo điện áp khi nổ máy: chuẩn 13,8–14,6V. Dưới 13V là không sạc.','Thay tiết chế, chổi than hoặc máy phát.','1,5–7 triệu',2],
+['Dây curoa tổng trượt, chai',20,'Curoa nứt, kêu rít khi bật điều hòa.','Thay curoa tổng và bộ căng.','400k–2 triệu',1],
+['Rò điện khi tắt máy',20,'Khóa xe, chờ ECU ngủ, đo dòng rò: trên 50mA là rò.','Rút từng cầu chì tìm mạch rò (đồ chơi lắp thêm hay gặp).','200k–2 triệu',2],
+['Ắc quy hết tuổi, không giữ điện',20,'Test ắc quy: CCA thấp dưới 70% định mức.','Thay ắc quy.','1,2–4 triệu',1]],
+tip:'Camera hành trình, định vị lắp thêm đấu thẳng vào điện thường trực là thủ phạm số một gây hết bình khi khách để xe vài ngày.'},
+{id:'check-engine',s:'dien',t:'Đèn check engine sáng',w:'Đèn hình động cơ màu vàng sáng liên tục hoặc nhấp nháy.',c:[
+['Bỏ máy (bugi, mobin)',20,'Đèn nháy là bỏ máy nặng; đọc P030x.','Xem mục Máy rung.','',1],
+['Cảm biến oxy, bộ xúc tác',25,'Mã P0130–P0141, P0420.','Xem tab Mã lỗi.','',2],
+['Hệ thống EVAP, nắp xăng',20,'Mã P0440–P0456.','Siết hoặc thay nắp xăng, kiểm tra van purge.','150k–3 triệu',1],
+['Hỗn hợp nghèo/giàu (MAF, rò hơi)',20,'Mã P0171, P0172.','Xem tab Mã lỗi.','',2],
+['Cảm biến khác (nhiệt độ, vị trí cam)',15,'Đọc mã cụ thể.','Thay theo mã.','',2]],
+tip:'Đèn check engine nhấp nháy nghĩa là đang bỏ máy nặng, xăng sống đốt trong bộ xúc tác. Giảm tải và đưa vào xưởng ngay để khỏi mất bầu xúc tác.'},
+{id:'at-giat',s:'hop-so',t:'Số tự động chuyển số giật, trễ',w:'Vào D bị giật mạnh, lên số trễ, vòng tua vọt khi chuyển số.',c:[
+['Dầu hộp số (ATF) cũ, thiếu',40,'Kiểm tra mức và màu dầu ở nhiệt độ chuẩn; dầu đen, mùi khét.','Thay dầu đúng chuẩn hãng (không súc máy với hộp số đã quá cũ).','1,5–4 triệu',2],
+['Van điện từ (solenoid) hộp số',25,'Mã P0750–P0770; đo điện trở van.','Thay van hoặc cụm thân van.','3–15 triệu',3],
+['Thích nghi hộp số sai sau sửa',10,'Vừa thay dầu, tháo ắc quy.','Reset và chạy học lại bằng máy chẩn đoán.','300–800k',2],
+['Chân hộp số hỏng',10,'Giật mạnh khi vào D/R, mắt thấy hộp số nhún.','Thay chân hộp số.','800k–2,5 triệu',2],
+['Lọc dầu hộp số tắc',15,'Áp dầu thấp; xe chưa từng thay lọc.','Thay lọc kèm dầu.','1,5–4 triệu',2]],
+tip:'Hộp số CVT cần đúng loại dầu CVT riêng. Đổ nhầm dầu ATF thường là hỏng dây đai thép trong vài nghìn km.'},
+{id:'con-truot',s:'hop-so',t:'Ly hợp trượt, vào số khó (số sàn)',w:'Tăng ga vòng tua lên mà xe không tăng tốc; chân côn cao; mùi khét.',c:[
+['Lá côn mòn',50,'Số 4, 40 km/h, đạp ga mạnh: vòng tua vọt là trượt côn.','Thay bộ côn (lá, bàn ép, bi tê).','4–10 triệu',3],
+['Xi lanh côn rò dầu',20,'Chân côn mềm, mức dầu côn tụt.','Thay xi lanh tổng/con, xả gió.','800k–2,5 triệu',2],
+['Bàn ép yếu, chai',15,'Lá còn dày mà vẫn trượt.','Thay bàn ép cùng lá côn.','Trong bộ côn',3],
+['Bi tê kêu, mòn',15,'Tiếng rít khi đạp côn, hết khi nhả.','Thay bi tê.','Trong bộ côn',3]],
+tip:'Thay côn thì thay cả bộ 3 món và kiểm tra bánh đà. Tiền công tháo hộp số mới là phần đắt, đừng để khách tiết kiệm vài trăm nghìn rồi tháo lần hai.'},
+{id:'phanh-keu',s:'phanh',t:'Phanh kêu ken két, rít',w:'Tiếng rít kim loại khi phanh hoặc kêu liên tục khi chạy.',c:[
+['Má phanh mòn tới lá báo mòn',45,'Nhìn qua mâm: má còn dưới 3 mm; có lá kim loại cọ vào đĩa.','Thay má phanh, láng hoặc thay đĩa.','500k–2 triệu',1],
+['Đĩa phanh rỗ, gờ mép, rỉ',25,'Sờ thấy gờ mép đĩa; xe để lâu bị rỉ.','Láng đĩa nếu còn trên độ dày tối thiểu, nếu không thì thay.','300k–3 triệu',1],
+['Chốt trượt khô, thiếu miếng chống ồn',20,'Kẹp phanh kẹt, má mòn lệch.','Vệ sinh, bôi mỡ chịu nhiệt chốt trượt; lắp miếng shim.','200–500k',1],
+['Má phanh kém chất lượng, nhiều kim loại',10,'Vừa thay má hàng trôi nổi.','Dùng má chính hãng hoặc thương hiệu uy tín.','500k–1,5 triệu',1]],
+tip:'Độ dày tối thiểu luôn được dập trên cạnh đĩa (MIN TH). Láng đĩa xuống dưới mức đó là tự rước rung phanh và nứt đĩa.'},
+{id:'phanh-mem',s:'phanh',t:'Bàn đạp phanh mềm, đạp sâu',w:'Phải đạp sâu mới ăn, bàn đạp lún dần khi giữ chân.',c:[
+['Có khí trong hệ thống phanh',30,'Vừa thay má, thay dầu; bàn đạp bơm nhiều lần thì cứng hơn.','Xả gió đúng thứ tự (xa tổng phanh trước).','200–400k',1],
+['Rò dầu phanh',25,'Mức dầu giảm; ướt quanh kẹp, ống mềm, tổng phanh.','Thay chi tiết rò, xả gió.','300k–3 triệu',2],
+['Dầu phanh cũ ngậm nước',20,'Bút thử độ ẩm trên 3% là quá hạn; sôi dầu khi đổ dốc.','Thay toàn bộ dầu phanh DOT 3/4.','250–500k',1],
+['Tổng phanh hỏng cuppen',15,'Bàn đạp lún từ từ khi giữ chân dù không rò ngoài.','Thay tổng phanh.','1,5–4 triệu',2],
+['Bầu trợ lực chân không',10,'Tắt máy, bơm phanh vài lần, giữ chân rồi nổ máy: bàn đạp phải lún nhẹ.','Thay bầu trợ lực, kiểm tra ống chân không.','2–6 triệu',2]],
+tip:'Phanh mềm không có chuyện "chạy tạm về". Không cho xe rời xưởng cho đến khi bàn đạp cứng và cao trở lại.'},
+{id:'phanh-rung',s:'phanh',t:'Vô lăng rung khi phanh',w:'Phanh ở tốc độ cao thấy vô lăng hoặc bàn đạp rung giật.',c:[
+['Đĩa phanh đảo, dày mỏng không đều',60,'Đo độ đảo bằng đồng hồ so (nên dưới 0,05 mm).','Láng hoặc thay đĩa; siết ốc bánh đúng lực, đúng thứ tự.','300k–3 triệu',1],
+['Rơ rotuyn, cao su càng, moay ơ',20,'Kích xe, lắc bánh 12h–6h và 3h–9h.','Thay chi tiết rơ.','500k–3 triệu',2],
+['Lốp, mâm mất cân bằng',20,'Rung cả khi không phanh ở 80–100 km/h.','Cân bằng động, kiểm tra mâm cong.','100–300k',1]],
+tip:'Siết ốc bánh bằng súng hơi hết cỡ là nguyên nhân hàng đầu làm cong đĩa. Siết lần cuối bằng cần lực theo số hãng (thường 100–120 N·m).'},
+{id:'phanh-lech',s:'phanh',t:'Xe lệch một bên khi phanh',w:'Phanh mạnh xe kéo hẳn về trái hoặc phải.',c:[
+['Kẹp phanh bó, piston kẹt',40,'Sau khi chạy, một bánh nóng hơn hẳn bánh còn lại.','Đại tu hoặc thay kẹp phanh.','800k–3 triệu',2],
+['Áp lốp hai bên lệch',15,'Đo áp lốp.','Bơm đúng áp ghi ở trụ cửa.','0đ',1],
+['Má phanh dính dầu, mỡ',15,'Má đen bóng, đĩa có vệt dầu.','Thay má, xử lý chỗ rò (phớt láp, kẹp phanh).','500k–2 triệu',1],
+['Ống phanh mềm phồng trong',15,'Bánh khó nhả sau khi phanh.','Thay ống phanh mềm.','300–800k',2],
+['Góc đặt bánh, rotuyn',15,'Xe lệch cả khi không phanh.','Cân chỉnh góc lái.','300–600k',2]],
+tip:'Thay má phanh luôn thay theo cặp trên một trục. Thay một bên là tự tạo ra lệch phanh.'},
+{id:'lup-cup',s:'treo',t:'Kêu lụp cụp qua ổ gà, gờ giảm tốc',w:'Tiếng va đập ở gầm trước khi qua đường xấu.',c:[
+['Rotuyn / cao su thanh cân bằng',35,'Kích xe, lắc thanh cân bằng bằng tay; cao su rách.','Thay rotuyn cân bằng (thay cặp).','400k–1,2 triệu',1],
+['Cao su càng A',25,'Dùng xà beng bẩy càng, thấy cao su rách, lệch tâm.','Thay cao su càng hoặc cả càng.','800k–3 triệu',2],
+['Giảm xóc chảy dầu, hết hơi',15,'Vệt dầu trên ty; nhấn góc xe nảy quá 1 lần.','Thay giảm xóc theo cặp.','2–8 triệu',2],
+['Bát bèo, bi bèo',15,'Tiếng lụp cụp khi đánh lái tại chỗ.','Thay bát bèo.','600k–2 triệu',2],
+['Rotuyn trụ đứng',10,'Lắc bánh 12h–6h thấy rơ.','Thay rotuyn trụ.','500k–1,5 triệu',2]],
+tip:'Tìm tiếng kêu gầm: hai người, một người nhún xe, một người nằm dưới đặt tay lên từng khớp. Tiếng nằm ở chỗ tay thấy "cục".'},
+{id:'u-u',s:'treo',t:'Tiếng ù ù tăng theo tốc độ',w:'Tiếng hú hoặc ù từ 40 km/h trở lên, to dần theo tốc độ, không đổi khi nhả ga.',c:[
+['Bi moay ơ mòn',55,'Đánh lái nhẹ sang trái/phải ở 60 km/h: tiếng thay đổi là bi bên chịu tải.','Thay bi hoặc cụm moay ơ.','1–3,5 triệu',2],
+['Lốp mòn răng cưa, gai khối to',35,'Vuốt tay trên mặt lốp thấy gờ răng cưa.','Đảo lốp, cân chỉnh góc đặt bánh; thay lốp.','200k–2,5 triệu/lốp',1],
+['Khớp láp (CV) mòn',10,'Kêu lạch cạch kèm theo khi đánh lái hết cỡ.','Thay đầu láp.','1–3 triệu',2]],
+tip:'Lốp có tuổi thọ theo năm, không chỉ theo km. Xem 4 số DOT trên hông lốp (vd 2321 là tuần 23 năm 2021); quá 5–6 năm thì cao su đã chai dù gai còn dày.'},
+{id:'lech-lai',s:'treo',t:'Xe nhao lái, lốp ăn mòn lệch',w:'Thả tay lái xe kéo về một bên, lốp mòn mép trong hoặc mép ngoài.',c:[
+['Sai góc đặt bánh (toe, camber)',50,'Đo trên máy cân chỉnh 3D.','Cân chỉnh góc đặt bánh.','300–600k',1],
+['Áp lốp không đều',20,'Đo áp từng lốp khi nguội.','Bơm đúng áp.','0đ',1],
+['Rotuyn lái, thước lái rơ',20,'Lắc bánh theo phương 3h–9h có độ rơ.','Thay rotuyn lái trong/ngoài.','500k–2,5 triệu',2],
+['Cao su càng biến dạng',10,'Cao su lệch tâm, rách.','Thay cao su càng.','800k–3 triệu',2]],
+tip:'Sau khi thay bất kỳ chi tiết nào của hệ thống lái hay treo trước, phải cân chỉnh góc đặt bánh. Không làm thì bộ lốp mới mòn hỏng sau vài nghìn km.'},
+{id:'khoi-trang',s:'khi-thai',t:'Khói trắng đặc, mùi ngọt',w:'Khói trắng dày không tan, kể cả khi máy đã nóng (khác hơi nước buổi sáng).',c:[
+['Thổi gioăng mặt máy',60,'Nước mát hao; bọt khí trong bình phụ; test CO2.','Thay gioăng, kiểm tra phẳng mặt máy.','6–15 triệu',3],
+['Nứt mặt máy, cong vênh do quá nhiệt',25,'Sau lần quá nhiệt nặng; nén giảm hai máy liền kề.','Phẳng, hàn hoặc thay mặt máy.','8–25 triệu',3],
+['Hơi nước bình thường buổi sáng',15,'Khói mỏng, tan nhanh, hết khi máy nóng.','Không cần sửa.','0đ',1]],
+tip:'Chấm một ít nước nhỏ ra ở đuôi ống xả lên tay: nước mát có mùi ngọt và hơi nhờn, hơi nước bình thường thì không mùi.'},
+{id:'khoi-den',s:'khi-thai',t:'Khói đen, mùi xăng sống',w:'Ống xả đen muội, khói đen khi tăng tốc.',c:[
+['Kim phun rò, nhỏ giọt',30,'Áp xăng tụt nhanh sau khi tắt máy.','Thay kim phun hoặc O-ring.','800k–3 triệu',2],
+['Cảm biến O2 / nhiệt độ nước báo sai',25,'Fuel trim âm sâu; nhiệt độ nước đọc sai.','Thay cảm biến.','400k–3 triệu',2],
+['Lọc gió tắc',25,'Lọc đen, dày bụi.','Thay lọc gió.','150–500k',1],
+['Van điều áp xăng hỏng, áp cao',20,'Đo áp xăng cao hơn chuẩn.','Thay van điều áp.','500k–1,5 triệu',2]],
+tip:'Để giàu xăng lâu ngày sẽ làm bít bộ xúc tác. Chữa khói đen sớm rẻ hơn nhiều so với thay bầu xúc tác.'},
+{id:'trung-thoi',s:'khi-thai',t:'Mùi trứng thối ở ống xả',w:'Mùi lưu huỳnh khi tăng tốc hoặc sau khi tắt máy.',c:[
+['Bộ xúc tác hoạt động kém / quá tải',60,'Mã P0420; nhiệt độ sau bầu không cao hơn trước bầu.','Sửa nguyên nhân giàu xăng trước, rồi thay bầu nếu cần.','5–20 triệu',3],
+['Hỗn hợp quá giàu',40,'Fuel trim âm; khói đen.','Xem mục Khói đen.','',2]],
+tip:'Đổi cây xăng thử vài bình trước khi kết luận. Xăng có hàm lượng lưu huỳnh cao cũng gây mùi tương tự.'},
+{id:'dh-khong-mat',s:'dieu-hoa',t:'Điều hòa không mát hoặc mát yếu',w:'Gió ra hơi mát hoặc nóng, mát lúc chạy nhưng nóng khi dừng đèn đỏ.',c:[
+['Thiếu gas do rò',40,'Đo áp hai đầu bằng đồng hồ; soi đèn UV tìm vết rò.','Sửa chỗ rò, hút chân không, nạp đúng khối lượng gas (R134a/R1234yf).','500k–3 triệu',2],
+['Quạt dàn nóng yếu, dàn nóng bẩn',15,'Mát khi chạy, nóng khi dừng: dàn nóng không tản nhiệt.','Vệ sinh dàn nóng, thay quạt.','300k–2,5 triệu',1],
+['Lọc gió cabin, dàn lạnh bẩn',20,'Gió ra yếu dù quạt số cao.','Thay lọc gió, vệ sinh dàn lạnh.','200k–1,2 triệu',1],
+['Lốc điều hòa, ly hợp từ hỏng',15,'Ly hợp từ không đóng; lốc kêu.','Thay ly hợp từ hoặc lốc.','3–15 triệu',3],
+['Van tiết lưu tắc',10,'Áp thấp quá thấp, áp cao bình thường; dàn lạnh đóng tuyết.','Thay van tiết lưu, phin lọc.','800k–2,5 triệu',2]],
+tip:'Đừng nạp gas "châm thêm" theo cảm giác. Nạp dư gas còn kém mát hơn thiếu và làm lốc chịu áp quá mức.'},
+{id:'dh-hoi',s:'dieu-hoa',t:'Điều hòa có mùi hôi, mốc',w:'Mùi hôi chua khi mới bật điều hòa.',c:[
+['Dàn lạnh nấm mốc',60,'Soi camera qua lỗ cảm biến thấy dàn lạnh bám bẩn.','Vệ sinh dàn lạnh bằng dung dịch chuyên dụng hoặc tháo vệ sinh.','400k–1,5 triệu',2],
+['Lọc gió cabin quá hạn',30,'Lọc đen, ẩm mốc.','Thay lọc gió cabin (có than hoạt tính càng tốt).','150–400k',1],
+['Ống thoát nước dàn lạnh tắc',10,'Không thấy nước nhỏ dưới gầm khi bật lạnh; thảm ướt.','Thông ống thoát nước.','100–300k',1]],
+tip:'Mẹo cho khách: tắt nút A/C nhưng để quạt chạy 2–3 phút trước khi đến nơi để dàn lạnh khô, giảm mốc rất rõ.'}
+];
+
+const CODES=[
+['P0010','Mạch điều khiển van VVT (trục cam nạp, dãy 1)','Van dầu VVT hỏng, giắc lỏng, dầu bẩn','dong-co',2],
+['P0011','Thời điểm trục cam nạp sớm quá mức (dãy 1)','Dầu bẩn, sai độ nhớt, van VVT kẹt, xích cam giãn','dong-co',2],
+['P0016','Lệch pha trục cơ và trục cam','Xích/curoa cam giãn, nhảy răng, van VVT','dong-co',3],
+['P0101','Cảm biến MAF tín hiệu ngoài dải','MAF bẩn, rò khí sau MAF, lọc gió lắp lệch','nhien-lieu',2],
+['P0102','Cảm biến MAF tín hiệu thấp','Giắc, dây đứt, MAF hỏng','nhien-lieu',2],
+['P0106','Cảm biến áp suất cổ hút MAP ngoài dải','Ống chân không MAP nứt, cảm biến hỏng','nhien-lieu',2],
+['P0113','Cảm biến nhiệt độ khí nạp tín hiệu cao','Giắc lỏng, cảm biến hở mạch','nhien-lieu',1],
+['P0117','Cảm biến nhiệt độ nước làm mát tín hiệu thấp','Chập dây, cảm biến hỏng','lam-mat',2],
+['P0118','Cảm biến nhiệt độ nước làm mát tín hiệu cao','Hở mạch, giắc oxy hóa','lam-mat',2],
+['P0121','Cảm biến vị trí bướm ga sai lệch','Bướm ga bẩn, cảm biến TPS mòn','nhien-lieu',2],
+['P0128','Nhiệt độ nước làm mát dưới ngưỡng điều chỉnh','Van hằng nhiệt kẹt mở, cảm biến nhiệt độ','lam-mat',1],
+['P0130','Mạch cảm biến oxy (dãy 1, cảm biến 1)','Cảm biến O2, dây, rò khí xả trước cảm biến','khi-thai',2],
+['P0133','Cảm biến oxy phản hồi chậm','Cảm biến O2 già, nhiễm dầu/nước mát','khi-thai',1],
+['P0135','Mạch sấy cảm biến oxy (dãy 1, cảm biến 1)','Điện trở sấy đứt, cầu chì','khi-thai',1],
+['P0141','Mạch sấy cảm biến oxy sau xúc tác','Điện trở sấy đứt, cầu chì','khi-thai',1],
+['P0171','Hỗn hợp quá nghèo (dãy 1)','Rò chân không, MAF bẩn, áp xăng thấp, kim phun tắc','nhien-lieu',2],
+['P0172','Hỗn hợp quá giàu (dãy 1)','Kim phun rò, áp xăng cao, MAF sai, cảm biến nhiệt độ','nhien-lieu',2],
+['P0174','Hỗn hợp quá nghèo (dãy 2)','Rò chân không phía dãy 2, MAF, áp xăng','nhien-lieu',2],
+['P0201','Mạch kim phun máy 1','Kim phun hở mạch, dây, ECU','nhien-lieu',2],
+['P0300','Bỏ máy ngẫu nhiên nhiều máy','Rò chân không, áp xăng thấp, bugi đồng loạt mòn, MAF','dong-co',3],
+['P0301','Bỏ máy ở máy số 1 (P0302–P0306 tương tự cho máy 2–6)','Bugi, mobin, kim phun của máy đó; mất nén','dong-co',3],
+['P0325','Mạch cảm biến kích nổ','Cảm biến kích nổ, siết sai lực, dây','dong-co',1],
+['P0335','Mạch cảm biến vị trí trục cơ (CKP)','Cảm biến CKP, khe hở, vòng răng, dây','dong-co',3],
+['P0340','Mạch cảm biến vị trí trục cam (CMP)','Cảm biến CMP, dây, curoa cam nhảy răng','dong-co',2],
+['P0401','Lưu lượng EGR không đủ','Van EGR, đường EGR tắc muội','khi-thai',1],
+['P0420','Hiệu suất bộ xúc tác dưới ngưỡng (dãy 1)','Bầu xúc tác già, O2 sau sai, rò khí xả, bỏ máy lâu ngày','khi-thai',2],
+['P0430','Hiệu suất bộ xúc tác dưới ngưỡng (dãy 2)','Như P0420 cho dãy 2','khi-thai',2],
+['P0440','Lỗi hệ thống kiểm soát hơi xăng EVAP','Nắp xăng, ống EVAP, van purge','nhien-lieu',1],
+['P0441','Lưu lượng xả EVAP không đúng','Van purge kẹt, ống nứt','nhien-lieu',1],
+['P0442','EVAP rò nhỏ','Nắp xăng gioăng chai, ống nứt chân chim','nhien-lieu',1],
+['P0446','Mạch van thông hơi EVAP','Van vent kẹt bụi, dây','nhien-lieu',1],
+['P0455','EVAP rò lớn','Nắp xăng không đậy, ống tuột','nhien-lieu',1],
+['P0456','EVAP rò rất nhỏ','Gioăng nắp xăng, đầu nối hộp than','nhien-lieu',1],
+['P0500','Cảm biến tốc độ xe','Cảm biến tốc độ, ABS, dây','hop-so',2],
+['P0505','Hệ thống điều khiển garanti','Van IAC, bướm ga bẩn, rò hơi','nhien-lieu',2],
+['P0507','Garanti cao hơn mong muốn','Rò chân không, bướm ga chưa học lại','nhien-lieu',1],
+['P0562','Điện áp hệ thống thấp','Máy phát, ắc quy, dây mát','dien',2],
+['P0700','Hộp số tự động báo lỗi (xem mã TCM)','Đọc thêm mã trong hộp điều khiển hộp số','hop-so',2],
+['P0715','Cảm biến tốc độ trục sơ cấp hộp số','Cảm biến, dây, dầu bẩn mạt sắt','hop-so',2],
+['P0741','Ly hợp khóa biến mô không hoạt động','Van điện từ TCC, dầu ATF, biến mô','hop-so',2],
+['P0750','Van điện từ chuyển số A','Van điện từ, dây, dầu bẩn','hop-so',2],
+['C0035','Cảm biến tốc độ bánh trước trái (ABS)','Cảm biến bẩn mạt sắt, dây đứt, vòng răng','phanh',2],
+['U0100','Mất liên lạc với ECU động cơ','Dây mạng CAN, nguồn/mát ECU, ắc quy yếu','dien',3]
+];
+
+// [id, tên, hệ thống, km tối thiểu, km tối đa, tháng tối đa, dấu hiệu, cách kiểm tra, giá, lời khuyên]
+const PARTS=[
+['dau-may','Dầu máy','dong-co',5000,10000,6,'Dầu đen nhanh, máy ồn, hao dầu, đèn áp dầu','Rút que thăm khi máy nguội, xe đỗ bằng: giữa vạch MIN–MAX','500k–1,5 triệu/lần','Dầu khoáng 5.000 km, bán tổng hợp 7.000, tổng hợp 10.000. Đi phố kẹt xe nhiều thì lấy mốc thấp.'],
+['loc-dau','Lọc dầu','dong-co',5000,10000,6,'Áp dầu thấp, rò quanh gioăng lọc','Thay cùng dầu máy','80–300k','Nhớ bôi dầu vào gioăng lọc mới và kiểm tra gioăng cũ không dính lại trên máy.'],
+['bugi','Bugi','dong-co',30000,100000,0,'Khó nổ, rung garanti, hao xăng, P030x','Tháo xem điện cực, đo khe hở bằng thước lá','Đồng 50–100k/cái; iridium 200–450k/cái','Bugi đồng 20.000–30.000 km; platinum/iridium 60.000–100.000 km. Siết đúng lực, máy nhôm dễ toác ren.'],
+['mobin','Mobin đánh lửa','dong-co',100000,200000,0,'Bỏ máy khi tải nặng, nhất là khi trời ẩm','Đổi chéo giữa các máy, xem mã lỗi đi theo','700k–2,5 triệu/cái','Chỉ thay mobin hỏng; mobin rỉ điện thường do bugi quá mòn kéo theo.'],
+['curoa-cam','Dây curoa cam','dong-co',80000,100000,72,'Nứt chân răng, sờn mép; đứt là chết máy','Mở nắp, xem chân răng và mặt lưng','3–8 triệu trọn bộ','Thay cả bộ: curoa, bi tăng, bi tì, thường kèm bơm nước. Máy dùng xích cam thì không có hạng mục này.'],
+['curoa-tong','Dây curoa tổng','dien',40000,80000,48,'Kêu rít khi bật điều hòa, nứt mặt rãnh','Bẻ cong xem vết nứt; kiểm tra bộ căng','400k–1,5 triệu','Kêu rít buổi sáng thường do bộ căng tự động yếu chứ không chỉ do dây.'],
+['loc-gio','Lọc gió động cơ','nhien-lieu',10000,20000,12,'Yếu máy, hao xăng','Soi trước đèn, gõ nhẹ xem bụi','150–500k','Đường bụi, công trường thì 10.000 km. Đừng thổi hơi lọc giấy, giấy rách là bụi vào máy.'],
+['loc-xang','Lọc xăng','nhien-lieu',40000,80000,0,'Yếu máy khi lên dốc, khó nổ','Đo áp xăng khi tải','300–900k','Nhiều xe đời mới để lọc trong bình xăng, tuổi thọ dài hơn. Xăng bẩn thì rút ngắn.'],
+['kim-phun','Kim phun','nhien-lieu',60000,150000,0,'Garanti rung, khói đen, hao xăng','Đo lưu lượng, kiểm tra tia phun trên máy','1–3 triệu/cái','Súc rửa kim phun định kỳ 40.000–60.000 km rẻ hơn nhiều so với thay.'],
+['bom-xang','Bơm xăng','nhien-lieu',100000,200000,0,'Khó nổ khi nóng, giật khi tăng tốc','Đo áp và lưu lượng xăng','1,5–4 triệu','Đừng chạy cạn bình: xăng làm mát bơm, chạy dưới 1/4 bình thường xuyên làm bơm nhanh chết.'],
+['maf','Cảm biến lưu lượng khí MAF','nhien-lieu',100000,200000,0,'P0101, P0171, yếu máy','Đọc g/s ở garanti và hết ga','1,5–4 triệu','Lọc gió kém chất lượng hoặc lọc tẩm dầu làm bẩn sợi nhiệt MAF.'],
+['o2','Cảm biến oxy','khi-thai',80000,160000,0,'P0130–P0141, hao xăng','Xem dạng sóng trên máy quét','1–3 triệu','Cảm biến sau bầu xúc tác chỉ để giám sát bầu, hỏng thì hiếm khi làm hao xăng.'],
+['xuc-tac','Bộ xúc tác','khi-thai',150000,250000,0,'P0420, yếu máy, mùi trứng thối','Đo nhiệt độ trước/sau, áp ngược khí xả','5–20 triệu','Bầu xúc tác chết là do bệnh khác (bỏ máy, hao dầu). Chữa bệnh gốc trước khi thay.'],
+['nuoc-mat','Nước làm mát','lam-mat',40000,80000,36,'Màu đục, cặn, quá nhiệt','Xem màu, đo điểm đóng băng/sôi','300–700k','Không pha lẫn các loại khác gốc. Không dùng nước lã: cặn vôi làm tắc két.'],
+['bom-nuoc','Bơm nước','lam-mat',80000,150000,0,'Rỉ nước lỗ thoát, kêu ù','Lắc puly xem rơ, xem vết cặn','1–4 triệu','Nếu bơm dẫn động bằng curoa cam thì thay luôn khi thay curoa cam.'],
+['van-hang-nhiet','Van hằng nhiệt','lam-mat',80000,150000,0,'Lâu lên nhiệt hoặc quá nhiệt','Luộc trong nước, đo nhiệt độ mở','400k–1,2 triệu','Không bỏ van hằng nhiệt để "chống nóng": máy chạy lạnh hao xăng và mòn nhanh.'],
+['ac-quy','Ắc quy','dien',0,0,36,'Đề yếu buổi sáng, đèn mờ','Đo điện áp nghỉ, test CCA','1,2–4 triệu','Khí hậu nóng: 2–3 năm. Chọn đúng CCA và kích thước, xe có start-stop phải dùng EFB/AGM.'],
+['may-phat','Máy phát điện','dien',150000,250000,0,'Đèn ắc quy sáng, điện áp dưới 13V','Đo 13,8–14,6V khi nổ máy bật tải','1,5–7 triệu','Thay chổi than và tiết chế thường rẻ hơn thay cả máy phát.'],
+['cu-de','Củ đề','dien',150000,250000,0,'Đề tạch tạch, quay chậm','Đo sụt áp khi đề','1,2–5 triệu','Đề mỗi lần không quá 5 giây, nghỉ 15 giây rồi đề lại để củ đề không cháy.'],
+['dau-hop-so','Dầu hộp số tự động','hop-so',40000,60000,0,'Chuyển số giật, trễ, dầu đen','Xem mức và màu ở nhiệt độ chuẩn','1,5–4 triệu','Hãng ghi "dầu vĩnh viễn" nhưng ở Việt Nam nên thay 40.000–60.000 km. CVT dùng dầu CVT riêng.'],
+['ly-hop','Bộ ly hợp (côn)','hop-so',80000,150000,0,'Trượt côn, chân côn cao, mùi khét','Thử trượt ở số cao','4–10 triệu trọn bộ','Đừng để chân trên bàn đạp côn khi chạy, đi phố kẹt xe là côn mòn nhanh gấp đôi.'],
+['ma-phanh','Má phanh','phanh',30000,60000,0,'Kêu rít, phanh kém, đèn báo mòn','Đo độ dày, tối thiểu khoảng 3 mm','500k–2 triệu/cặp','Má trước mòn nhanh hơn má sau khoảng 2 lần. Thay má thì xả gió hoặc kiểm tra dầu phanh.'],
+['dia-phanh','Đĩa phanh','phanh',60000,120000,0,'Rung khi phanh, gờ mép, rãnh sâu','Đo độ dày so với MIN TH','800k–3 triệu/cái','Thường đi 2 lần thay má thì 1 lần thay đĩa.'],
+['dau-phanh','Dầu phanh','phanh',40000,40000,24,'Bàn đạp mềm, dầu sẫm màu','Bút thử độ ẩm: trên 3% là thay','250–500k','Dầu phanh hút ẩm theo thời gian, thay theo năm dù xe ít đi.'],
+['giam-xoc','Giảm xóc','treo',80000,120000,0,'Xe nhảy, nhao, chảy dầu ty','Nhấn góc xe, xem vệt dầu','2–8 triệu/cặp','Luôn thay theo cặp trên một trục, kèm cao su chụp bụi và ụ cao su.'],
+['rotuyn','Rotuyn, cao su càng','treo',60000,120000,0,'Lụp cụp, lệch lái, mòn lốp','Kích xe lắc bánh, bẩy càng','400k–3 triệu','Thay xong phải cân chỉnh góc đặt bánh.'],
+['bi-moay-o','Bi moay ơ','treo',100000,200000,0,'Ù ù tăng theo tốc độ','Lắc bánh, quay tay nghe lạo xạo','1–3,5 triệu','Rửa xe xịt áp lực thẳng vào moay ơ làm nước vào bi.'],
+['lop','Lốp','treo',40000,60000,60,'Gai dưới 1,6 mm, nứt hông, phồng','Đo độ sâu gai, xem số DOT','1,2–3,5 triệu/lốp','Đảo lốp 10.000 km/lần; kiểm tra áp mỗi tháng khi lốp nguội.'],
+['loc-cabin','Lọc gió điều hòa','dieu-hoa',10000,15000,12,'Gió yếu, mùi hôi, kính mờ','Rút lọc ra xem','150–400k','Loại có than hoạt tính lọc mùi khói bụi đường phố tốt hơn.'],
+['gas-lanh','Gas điều hòa','dieu-hoa',0,0,36,'Mát yếu dần','Đo áp hai đầu','500k–1,5 triệu','Hệ thống kín thì không hao gas. Hao gas là có rò, phải tìm rò trước khi nạp.']
+];
+
+// Bảo dưỡng: [part id, chu kỳ km dùng cho lịch]
+const MAINT=[['dau-may',5000],['loc-dau',10000],['loc-gio',20000],['loc-cabin',15000],['bugi',60000],['dau-phanh',40000],['nuoc-mat',60000],['dau-hop-so',50000],['curoa-tong',60000],['curoa-cam',90000],['ma-phanh',40000],['loc-xang',60000]];
+const SAMPLE={odo:68500,last:{'dau-may':64000,'loc-dau':58000,'loc-gio':50500,'loc-cabin':55000,'bugi':20000,'dau-phanh':40000,'nuoc-mat':20000,'dau-hop-so':20000,'curoa-tong':20000,'curoa-cam':0,'ma-phanh':38000,'loc-xang':20000}};
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>Math.round(n).toLocaleString('vi-VN');
+const load=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const dots=n=>'●'.repeat(n)+'○'.repeat(3-n);
+const DIFF=['','Tự làm được','Cần thợ','Xưởng chuyên sâu'];
+
+// wheels
+$('#wheels').innerHTML=[172,632].map(x=>`<circle cx="${x}" cy="250" r="46" fill="var(--ink)"/><circle cx="${x}" cy="250" r="30" fill="var(--panel)" stroke="var(--ink)" stroke-width="2"/>`).join('');
+
+/* ===== Chẩn đoán ===== */
+const st=load('xdc-diag',{sys:'dong-co',sym:'miss'});
+const sysChips=$('#sysChips');
+function drawSys(){
+  sysChips.innerHTML=SYS.map(([k,n])=>`<button type="button" class="chip${k===st.sys?' on':''}" data-s="${k}">${n}</button>`).join('');
+  document.querySelectorAll('#car .sp').forEach(g=>g.classList.toggle('on',g.dataset.s===st.sys));
+  $('#sysName').textContent=SN[st.sys];
+}
+function drawSyms(){
+  const q=$('#q').value.trim().toLowerCase();
+  const list=q?SYM.filter(s=>(s.t+' '+s.w+' '+s.c.map(c=>c[0]).join(' ')).toLowerCase().includes(q)):SYM.filter(s=>s.s===st.sys);
+  $('#syms').innerHTML=list.length?list.map(s=>`<button type="button" class="sym${s.id===st.sym?' on':''}" data-id="${s.id}"><span>${s.t}</span><small>${q?SN[s.s]:s.c.length+' nguyên nhân'}</small></button>`).join(''):'<p class="note">Không tìm thấy triệu chứng phù hợp. Thử từ khác ngắn hơn, ví dụ "kêu" hoặc "khói".</p>';
+}
+function drawCard(){
+  const s=SYM.find(x=>x.id===st.sym)||SYM[0];
+  const cs=[...s.c].sort((a,b)=>b[1]-a[1]);
+  const danger=['phanh-mem','mui-xang','go','qua-nhiet'].includes(s.id);
+  $('#card').innerHTML=`<div class="hd"><div><span>Phiếu chẩn đoán · ${SN[s.s]}</span><h3>${s.t}</h3></div><button class="btn" id="copy" type="button">Sao chép</button></div>
+  <div class="bd">${danger?'<div class="warn">Liên quan an toàn: không cho xe chạy tiếp khi chưa kiểm tra.</div>':''}
+  <p style="margin:0 0 12px">${s.w}</p>
+  ${cs.map((c,i)=>`<div class="cause"><div class="ct"><b>${c[0]}</b><span class="pct">${c[1]}%</span><div class="bar"><i style="width:${c[1]}%"></i></div></div>
+  <details${i===0?' open':''}><summary>Kiểm tra & cách sửa</summary><dl><dt>Kiểm tra</dt><dd>${c[2]}</dd><dt>Cách sửa</dt><dd>${c[3]}</dd>${c[4]?`<dt>Chi phí</dt><dd>${c[4]}</dd>`:''}<dt>Độ khó</dt><dd><span class="dots">${dots(c[5])}</span> ${DIFF[c[5]]}</dd></dl></details></div>`).join('')}
+  <div class="tip"><b>Kinh nghiệm thợ</b>${s.tip}</div>
+  <p class="note">% là khả năng gặp trong thực tế xưởng, không thay cho đo kiểm. Giá tham khảo thị trường Việt Nam cho xe phổ thông, gồm phụ tùng và công.</p></div>`;
+  $('#copy').onclick=async e=>{
+    const t=`${s.t}\n${s.w}\n`+cs.map(c=>`- ${c[0]} (${c[1]}%): ${c[2]} → ${c[3]}${c[4]?' ['+c[4]+']':''}`).join('\n');
+    try{await navigator.clipboard.writeText(t);e.target.textContent='Đã chép'}catch(err){e.target.textContent='Không chép được'}
+    setTimeout(()=>{e.target.textContent='Sao chép'},1600);
+  };
+}
+function pickSys(k){st.sys=k;const f=SYM.find(s=>s.s===k);if(f)st.sym=f.id;$('#q').value='';save('xdc-diag',st);drawSys();drawSyms();drawCard()}
+sysChips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)pickSys(b.dataset.s)});
+document.querySelectorAll('#car .sp').forEach(g=>g.addEventListener('click',()=>pickSys(g.dataset.s)));
+$('#syms').addEventListener('click',e=>{const b=e.target.closest('.sym');if(!b)return;st.sym=b.dataset.id;st.sys=SYM.find(s=>s.id===st.sym).s;save('xdc-diag',st);drawSys();drawSyms();drawCard();if(innerWidth<900)$('#card').scrollIntoView({behavior:'smooth',block:'start'})});
+$('#q').addEventListener('input',drawSyms);
+drawSys();drawSyms();drawCard();
+
+/* ===== Mã lỗi ===== */
+const SEV=['','Theo dõi','Sửa sớm','Dừng xe / sửa ngay'];
+$('#cs').innerHTML='<option value="">Tất cả hệ thống</option>'+SYS.map(([k,n])=>`<option value="${k}">${n}</option>`).join('');
+function decode(c){
+  const m=/^([PCBU])([0-3])([0-9A-F])([0-9A-F]{2})$/i.exec(c);if(!m)return '';
+  const L={P:'Động cơ & hộp số (Powertrain)',C:'Gầm, phanh ABS, lái (Chassis)',B:'Thân xe, túi khí, tiện nghi (Body)',U:'Mạng giao tiếp giữa các hộp ECU (Network)'};
+  const G=m[2]==='0'||m[2]==='2'?'mã chuẩn chung (SAE), mọi hãng hiểu như nhau':'mã riêng của hãng xe, cần tra tài liệu hãng';
+  const PS={'1':'đo nhiên liệu & khí nạp','2':'đo nhiên liệu (mạch kim phun)','3':'đánh lửa & bỏ máy','4':'kiểm soát khí thải phụ (EGR, EVAP, xúc tác)','5':'tốc độ xe & garanti','6':'ECU & mạch đầu ra','7':'hộp số','8':'hộp số','9':'hộp số / TCM','0':'đo nhiên liệu, khí nạp, VVT'};
+  const u=m[1].toUpperCase();
+  return `<b>${esc(c.toUpperCase())}</b>: ${L[u]} · ${G}${u==='P'&&PS[m[3].toUpperCase()]?' · nhóm '+PS[m[3].toUpperCase()]:''}.`;
+}
+function drawCodes(){
+  const q=$('#cq').value.trim().toLowerCase(),sy=$('#cs').value;
+  const list=CODES.filter(c=>(!sy||c[3]===sy)&&(!q||(c[0]+' '+c[1]+' '+c[2]).toLowerCase().includes(q)));
+  $('#dec').innerHTML=decode(q);
+  $('#codes').innerHTML=list.length?list.map(c=>`<div class="code"><h3><span>${c[0]}</span><span class="sev s${c[4]}">${SEV[c[4]]}</span></h3><p><b>${c[1]}</b></p><p style="color:var(--mute)">Nguyên nhân hay gặp: ${c[2]}</p></div>`).join(''):'<p class="note">Mã này chưa có trong danh sách thường gặp. Phần giải nghĩa cấu trúc ở trên vẫn cho biết nó thuộc hệ thống nào.</p>';
+}
+$('#cq').addEventListener('input',drawCodes);$('#cs').addEventListener('change',drawCodes);drawCodes();
+
+/* ===== Phụ tùng ===== */
+const ps=load('xdc-part',{sys:'',id:'bugi',km:{},mo:{}});
+function drawParts(){
+  $('#pChips').innerHTML=[['','Tất cả'],...SYS].map(([k,n])=>`<button type="button" class="chip${k===ps.sys?' on':''}" data-s="${k}">${n}</button>`).join('');
+  const q=$('#pq').value.trim().toLowerCase();
+  const list=PARTS.filter(p=>(!ps.sys||p[2]===ps.sys)&&(!q||(p[1]+' '+p[6]).toLowerCase().includes(q)));
+  $('#parts').innerHTML=list.map(p=>`<button type="button" class="part${p[0]===ps.id?' on':''}" data-id="${p[0]}"><b>${p[1]}</b><span>${life(p)}</span></button>`).join('')||'<p class="note">Không có phụ tùng phù hợp.</p>';
+}
+function life(p){const a=[];if(p[4])a.push(p[3]===p[4]?fmt(p[4])+' km':fmt(p[3]/1000)+'–'+fmt(p[4]/1000)+'k km');if(p[5])a.push(p[5]>=12?(p[5]/12)+' năm':p[5]+' tháng');return a.join(' hoặc ')||'Theo tình trạng'}
+function drawPart(){
+  const p=PARTS.find(x=>x[0]===ps.id)||PARTS[0];
+  const km=ps.km[p[0]]??Math.round((p[4]||40000)*0.7/1000)*1000, mo=ps.mo[p[0]]??(p[5]?Math.round(p[5]*0.5):12);
+  $('#pcard').innerHTML=`<div class="hd"><div><span>${SN[p[2]]}</span><h3>${p[1]}</h3></div></div><div class="bd">
+  <dl><dt>Tuổi thọ</dt><dd>${life(p)}</dd><dt>Dấu hiệu hư</dt><dd>${p[6]}</dd><dt>Kiểm tra</dt><dd>${p[7]}</dd><dt>Giá tham khảo</dt><dd>${p[8]}</dd></dl>
+  <div class="tip"><b>Kinh nghiệm thợ</b>${p[9]}</div>
+  <h3 style="margin-top:18px">Phân tích tình trạng</h3>
+  <div class="two" style="margin-top:8px">${p[4]?`<div><label for="pkm">Km đã chạy từ lần thay</label><input id="pkm" type="number" inputmode="numeric" min="0" step="500" value="${km}"></div>`:''}${p[5]?`<div><label for="pmo">Số tháng từ lần thay</label><input id="pmo" type="number" inputmode="numeric" min="0" value="${mo}"></div>`:''}</div>
+  <div id="pres" aria-live="polite"></div></div>`;
+  const run=()=>{
+    const k=+($('#pkm')?.value||0),m=+($('#pmo')?.value||0);
+    if($('#pkm'))ps.km[p[0]]=k; if($('#pmo'))ps.mo[p[0]]=m; save('xdc-part',ps);
+    const r=Math.max(p[4]?k/p[4]:0,p[5]?m/p[5]:0), rlo=p[3]&&p[3]<p[4]?k/p[3]:r;
+    const pc=Math.min(r*100,100);
+    let v,col,adv;
+    if(r>=1){v='Quá hạn, nên thay ngay';col='var(--red)';adv='Đã vượt giới hạn trên của tuổi thọ. Thay trong lần vào xưởng gần nhất.'}
+    else if(rlo>=1||r>=.8){v='Sắp đến hạn, kiểm tra kỹ';col='var(--yel)';adv='Đã qua mốc tuổi thọ tối thiểu. Kiểm tra thực tế, chuẩn bị thay trong lần bảo dưỡng tới.'}
+    else{v='Còn tốt';col='var(--ok)';adv='Còn khoảng '+(p[4]?fmt(p[4]-k)+' km':'')+(p[4]&&p[5]?' hoặc ':'')+(p[5]?Math.max(0,p[5]-m)+' tháng':'')+' theo giới hạn trên, tùy cái nào đến trước.'}
+    $('#pres').innerHTML=`<div class="meter"><i style="width:${pc}%;background:${col}"></i></div><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><span class="verdict">${v}</span><span class="pct">${Math.round(r*100)}% tuổi thọ</span></div><p style="margin:4px 0 0;font-size:15px">${adv}</p>`;
+  };
+  $('#pcard').querySelectorAll('input').forEach(i=>i.addEventListener('input',run));run();
+}
+$('#pChips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;ps.sys=b.dataset.s;const f=PARTS.find(p=>!ps.sys||p[2]===ps.sys);if(f)ps.id=f[0];save('xdc-part',ps);drawParts();drawPart()});
+$('#parts').addEventListener('click',e=>{const b=e.target.closest('.part');if(!b)return;ps.id=b.dataset.id;save('xdc-part',ps);drawParts();drawPart();if(innerWidth<900)$('#pcard').scrollIntoView({behavior:'smooth',block:'start'})});
+$('#pq').addEventListener('input',drawParts);
+drawParts();drawPart();
+
+/* ===== Bảo dưỡng ===== */
+let ms=load('xdc-maint',JSON.parse(JSON.stringify(SAMPLE)));
+function drawMaint(){
+  $('#odo').value=ms.odo;
+  let over=0,soon=0,next=Infinity,nextName='';
+  const rows=MAINT.map(([id,iv])=>{
+    const p=PARTS.find(x=>x[0]===id),last=ms.last[id]??0,due=last+iv,rem=due-ms.odo,used=Math.max(0,Math.min(1,(ms.odo-last)/iv));
+    let s,c;
+    if(rem<=0){s='Quá hạn';c='var(--red)';over++}else if(rem<=1500||used>=.85){s='Sắp đến';c='var(--yel)';soon++}else{s='Ổn';c='var(--ok)'}
+    if(rem>0&&rem<next){next=rem;nextName=p[1]}
+    return `<tr><td>${p[1]}</td><td class="n" data-l="Chu kỳ">${fmt(iv)} km${p[5]?' / '+(p[5]>=12?p[5]/12+' năm':p[5]+' th'):''}</td><td data-l="Thay lần cuối (km)"><input type="number" inputmode="numeric" min="0" step="100" data-id="${id}" value="${last}" aria-label="Km lần thay cuối: ${p[1]}"></td><td class="n" data-l="Đến hạn tại">${fmt(due)}</td><td class="n" data-l="Còn lại" style="color:${rem<=0?'var(--redi)':'inherit'}">${rem<=0?'Quá '+fmt(-rem):fmt(rem)} km</td><td class="full" data-l="Đã dùng"><div class="mbar"><i style="width:${used*100}%;background:${c}"></i></div></td><td data-l="Trạng thái"><span class="st" style="color:${c==='var(--yel)'?'light-dark(#8a6100,#ffd257)':c}">${s}</span></td></tr>`;
+  });
+  $('#mrows').innerHTML=rows.join('');
+  $('#msum').innerHTML=`<div class="sum"><b style="color:var(--redi)">${over}</b><span>hạng mục quá hạn</span></div><div class="sum"><b>${soon}</b><span>sắp đến hạn</span></div><div class="sum"><b>${next===Infinity?'—':fmt(next)}</b><span>km nữa đến ${esc(nextName||'hạng mục kế tiếp')}</span></div>`;
+}
+$('#odo').addEventListener('change',e=>{ms.odo=Math.max(0,+e.target.value||0);save('xdc-maint',ms);drawMaint()});
+$('#mrows').addEventListener('change',e=>{const i=e.target.closest('input');if(!i)return;ms.last[i.dataset.id]=Math.max(0,+i.value||0);save('xdc-maint',ms);drawMaint()});
+$('#reset').addEventListener('click',()=>{ms=JSON.parse(JSON.stringify(SAMPLE));save('xdc-maint',ms);drawMaint()});
+drawMaint();
+
+/* ===== Điều hướng ===== */
+const VIEWS=['chan-doan','ma-loi','phu-tung','bao-duong'];
+function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'chan-doan';VIEWS.forEach(x=>{$('#v-'+x).hidden=x!==v});document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===v))}
+addEventListener('hashchange',route);route();
+
+/* ===== Ứng dụng: cài đặt, offline ===== */
+if('serviceWorker' in navigator&&location.protocol!=='file:'){navigator.serviceWorker.register('sw.js').catch(()=>{})}
+let deferred=null;
+const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;if(!standalone)$('#install').hidden=false});
+$('#install').addEventListener('click',async()=>{if(!deferred)return;deferred.prompt();try{await deferred.userChoice}catch(e){}deferred=null;$('#install').hidden=true});
+addEventListener('appinstalled',()=>{$('#install').hidden=true});
+if(/iphone|ipad|ipod/i.test(navigator.userAgent)&&!standalone)$('#iosHint').hidden=false;
+const toast=document.createElement('div');toast.id='offline';toast.setAttribute('role','status');document.body.appendChild(toast);
+const showToast=t=>{toast.textContent=t;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2500)};
+addEventListener('offline',()=>showToast('Mất mạng: app vẫn chạy bình thường'));
+addEventListener('online',()=>showToast('Đã có mạng trở lại'));
+}
+</script>
+</body>
+</html>
