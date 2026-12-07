@@ -1,6 +1,6 @@
 // Service worker: lưu app vào máy để chạy offline.
 // Khi sửa app, tăng số VERSION để điện thoại tải bản mới.
-const VERSION = 'xuong-xe-v1';
+const VERSION = 'xuong-xe-v2';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
@@ -19,6 +19,12 @@ self.addEventListener('fetch', e => {
   if (req.mode === 'navigate') {
     e.respondWith(fetch(req).then(r => { const copy = r.clone(); caches.open(VERSION).then(c => c.put('./index.html', copy)); return r; })
       .catch(() => caches.match('./index.html')));
+    return;
+  }
+  // Dữ liệu dòng xe: lấy bản mới khi có mạng, mất mạng thì dùng bản đã lưu
+  if (url.origin === location.origin && url.pathname.endsWith('/data/xe.json')) {
+    e.respondWith(fetch(req).then(r => { if (r.ok) { const copy = r.clone(); caches.open(VERSION).then(c => c.put(req, copy)); } return r; })
+      .catch(() => caches.match(req)));
     return;
   }
   // Phông chữ Google và file của app: dùng bản lưu trước, cập nhật ngầm
