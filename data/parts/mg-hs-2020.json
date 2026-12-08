@@ -1,0 +1,77 @@
+{
+  "id": "mg-hs-2020",
+  "hang": "MG",
+  "ten": "HS",
+  "doi": "2020–2022",
+  "the_he": "Thế hệ 1 (mã AS23)",
+  "kieu": "SUV/CUV cỡ C",
+  "xuat_xu": "Nhập khẩu Trung Quốc",
+  "dong_co": [
+    {
+      "ma": "NLE",
+      "dung_tich_cc": 1995,
+      "cong_suat": "225 mã lực tại 5.300 vòng/phút",
+      "momen": "360 Nm",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0T AWD Trophy (6 cấp ly hợp kép)"
+    },
+    {
+      "ma": "SGE",
+      "dung_tich_cc": 1490,
+      "cong_suat": "160 mã lực tại 5.600 vòng/phút",
+      "momen": "250 Nm",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Trophy 1.5 AT 2WD (7DCT, cầu trước)"
+    }
+  ],
+  "hop_so": [
+    "7DCT",
+    "6DCT"
+  ],
+  "dan_dong": "Cầu trước / AWD tùy bản",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 55,
+  "lop": [
+    "235/50R18"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Cảm biến radar điểm mù (BSD/RDA) hay lỗi ngẫu nhiên: đèn \"Rear Drive Assist Sensor Blocked\" báo sáng và tắt các tính năng an toàn, hãng thay cảm biến theo từng xe (báo chí VN 2021, bản HS 2.0)."
+  ],
+  "trieu_hoi": null,
+  "ghi_chu": "Lỗi cảm biến điểm mù (2021) được hãng xử lý bằng thay cảm biến theo từng xe, không phải triệu hồi chính thức. Chưa tìm thấy thông báo triệu hồi nào. Bản 1.5T (160 mã lực, 250 Nm) theo doanhnhanplus.vn và oto.com.vn; bản 2.0T AWD (NLE, 1995 cc, 225 mã lực, 360 Nm, 6 cấp ly hợp kép) theo oto.com.vn, cần xác minh còn bán tại VN vì một bài đánh giá ghi bản này không còn trên trang hãng. Lốp 235/50R18 theo trang zigwheels đời 2024, chưa kiểm chứng riêng cho đời 2020.",
+  "nguon": [
+    "https://oto.com.vn/thi-truong-o-to/vu-nguoi-dung-xe-mg-lien-tuc-loi-hang-xe-len-tieng-phan-hoi-articleid-jknzkwa",
+    "https://doanhnhanplus.vn/mg-viet-nam-ra-mat-phien-ban-mg-hs-1-5t-trophy-gia-tu-888-trieu-dong-530595.html",
+    "https://mytour.vn/vi/blog/bai-viet/so-sanh-cac-phien-ban-mg-hs-2022-gia-mau-sac-thong-so-ky-thuat.html",
+    "https://vietnamfinance.vn/mg-hs-2024-tro-lai-viet-nam-sau-2-nam-vang-bong-gia-tu-699-trieu-dong-d106474.html",
+    "https://oto.com.vn/thong-so-ky-thuat/xe-mg-hs-2020-tai-viet-nam-articleid-35zx31s"
+  ],
+  "chua_xac_minh": [
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "xang",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2020_MG_HS_PHEV_%28Cockpit%29.jpg/960px-2020_MG_HS_PHEV_%28Cockpit%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2020_MG_HS_PHEV_(Cockpit).jpg",
+    "ten_file": "2020 MG HS PHEV (Cockpit).jpg",
+    "tac_gia": "Chanokchon",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

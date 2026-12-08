@@ -1,0 +1,78 @@
+{
+  "id": "kia-sportage-2021",
+  "hang": "Kia",
+  "ten": "Sportage",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản dầu đã loại theo phạm vi xăng. Triệu hồi Sportage tìm thấy chủ yếu ở Mỹ (bơm nhiên liệu, Theta II, cháy động cơ); chưa xác nhận cho xe VN, và chưa đối chiếu được Cục Đăng kiểm.",
+  "nguon": [
+    "https://www.nhtsa.gov/press-releases/kia-sportage-recall-fire-risk"
+  ],
+  "chua_xac_minh": [
+    "ma (cả hai động cơ)",
+    "dong_co.dung_tich_cc",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "hop_so",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "doi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2016_Kia_Sportage_%28QL_MY17%29_Platinum_wagon_%282017-07-15%29_01.jpg/960px-2016_Kia_Sportage_%28QL_MY17%29_Platinum_wagon_%282017-07-15%29_01.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2016_Kia_Sportage_(QL_MY17)_Platinum_wagon_(2017-07-15)_01.jpg",
+    "ten_file": "2016 Kia Sportage (QL MY17) Platinum wagon (2017-07-15) 01.jpg",
+    "tac_gia": "EurovisionNim",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

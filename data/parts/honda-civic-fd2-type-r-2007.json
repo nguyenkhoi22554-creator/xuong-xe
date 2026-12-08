@@ -1,0 +1,56 @@
+{
+  "id": "honda-civic-fd2-type-r-2007",
+  "nhom": "jdm",
+  "hang": "Honda",
+  "ten": "Civic Type R",
+  "doi": "2007–2011",
+  "the_he": "FD2 (ABA-FD2)",
+  "kieu": "Hatchback thể thao (Type R)",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "K20A",
+      "dung_tich_cc": 1998,
+      "cong_suat": "225 PS (net) tại 8.000 vòng/phút",
+      "momen": "21,9 kgm (net) tại 6.100 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Xích",
+      "phien_ban": "Type R (6MT, ABA-FD2)"
+    }
+  ],
+  "hop_so": [
+    "6MT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 50,
+  "lop": [
+    "225/40R18 88Y"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Honda ghi bán 3/2007–3/2011, kéo dài hơn mốc 2008 trong danh sách. Các đơn triệu hồi Civic 2007–2011 trên trang Honda không nêu ABA-FD2.",
+  "nguon": [
+    "https://www.honda.co.jp/auto-archive/civic/type-r/2011/webcatalog/spec/",
+    "https://www.honda.co.jp/sportscar/vtec_history/K20A/",
+    "https://www.honda.co.jp/recall/auto/info.html",
+    "https://www.honda.co.jp/recall/auto/info/111124_2856.html"
+  ],
+  "chua_xac_minh": [
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

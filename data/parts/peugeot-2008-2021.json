@@ -1,0 +1,66 @@
+{
+  "id": "peugeot-2008-2021",
+  "hang": "Peugeot",
+  "ten": "2008",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1199,
+      "cong_suat": "133 mã lực tại 4.000–6.000 vòng/phút",
+      "momen": "230 Nm tại 1.750–3.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Active 1.2 AT, GT Line 1.2 AT (động cơ 1.2 Turbo PureTech)"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 44,
+  "lop": [
+    "215/60R17"
+  ],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": null,
+  "ghi_chu": "Động cơ, hộp số, dẫn động, bình xăng và lốp theo trang THACO (đại lý chính hãng) cho các bản GT Line, Allure, Premium; bản Active chưa đối chiếu. Không có dữ liệu VN cho 2017–2019 nên không tách đời trước. Nguồn quốc tế ghi EAT8 cho bản 130 mã lực; chưa xác minh bản VN. Các đợt triệu hồi 2021 và 2023 tìm thấy chỉ nêu 3008/5008, không nêu 2008.",
+  "nguon": [
+    "https://thacoauto.vn/en/booking-online/peugeot-2008-gt-line",
+    "https://thacoauto.vn/en/booking-online/peugeot-2008-allure",
+    "https://thacoauto.vn/en/booking-online/new-peugeot-2008-premium"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "xang",
+    "ap_lop",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Peugeot_-_2008_Concept_-_Mondial_de_l%27Automobile_de_Paris_2012_-_201.jpg/960px-Peugeot_-_2008_Concept_-_Mondial_de_l%27Automobile_de_Paris_2012_-_201.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Peugeot_-_2008_Concept_-_Mondial_de_l%27Automobile_de_Paris_2012_-_201.jpg",
+    "ten_file": "Peugeot - 2008 Concept - Mondial de l'Automobile de Paris 2012 - 201.jpg",
+    "tac_gia": "Thesupermat",
+    "giay_phep": "CC BY-SA 3.0"
+  }
+}

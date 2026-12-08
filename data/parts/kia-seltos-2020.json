@@ -1,0 +1,78 @@
+{
+  "id": "kia-seltos-2020",
+  "hang": "Kia",
+  "ten": "Seltos",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Tách thành hai mục vì động cơ đổi ở bản nâng cấp 2024 (1.5 Smartstream). Trims khi ra mắt theo oto.com.vn: Deluxe, Luxury, 1.4 Premium, 1.6 Premium. Chưa tìm được thông số động cơ đời 2020 từ nguồn đã đối chiếu. Không tìm thấy triệu hồi hoặc lỗi thường gặp tại VN.",
+  "nguon": [
+    "https://oto.com.vn/bang-gia-xe-o-to-kia-seltos-moi-nhat"
+  ],
+  "chua_xac_minh": [
+    "ma (cả hai động cơ)",
+    "dong_co.dung_tich_cc",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "hop_so",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2020_Kia_Seltos_SX_-_Interior_2.jpg/960px-2020_Kia_Seltos_SX_-_Interior_2.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2020_Kia_Seltos_SX_-_Interior_2.jpg",
+    "ten_file": "2020 Kia Seltos SX - Interior 2.jpg",
+    "tac_gia": "Areaseven",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

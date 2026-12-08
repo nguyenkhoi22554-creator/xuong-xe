@@ -1,0 +1,64 @@
+{
+  "id": "mitsubishi-gto-z16a-1990",
+  "nhom": "jdm",
+  "hang": "Mitsubishi",
+  "ten": "GTO Twin Turbo (3000GT)",
+  "doi": "1990–2000",
+  "the_he": "Z16A (E-Z16A 1990–1998; GF-Z16A 1998–2000)",
+  "kieu": "Coupe hiệu năng cao",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "6G72TT",
+      "dung_tich_cc": 2972,
+      "cong_suat": "280 PS",
+      "momen": "43,5 kg·m tại 2.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "3.0 ツインターボ 4WD (GF-Z16A, 1998–2000); ツインターボMR 4WD (GF-Z15A, cùng động cơ)"
+    }
+  ],
+  "hop_so": [
+    "6MT"
+  ],
+  "dan_dong": "4 bánh (4WD)",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng cao cấp (ハイオク)",
+  "binh_xang_l": 75,
+  "lop": [
+    "245/40ZR18"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "O-ring của hộp truyền động phụ (transfer) VR-4 lắp lệch hoặc xoắn có thể rỉ dầu; thiếu dầu có thể dẫn tới kẹt ổ. Mitsubishi mở chiến dịch kiểm tra mức dầu và thay O-ring năm 2002 (SC059)."
+  ],
+  "trieu_hoi": [],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Công suất, mô-men, lốp và bình xăng lấy từ bản GF-Z16A (1998–2000); chưa có số liệu riêng cho E-Z16A (1990–1998). Mô-men: trang mô tả Carsensor ghi 42,5 kg·m, bảng ghi 43,5 kg·m (file dùng 43,5). Hộp số: bảng ghi 6MT, phần mô tả ghi 5MT cho bản 280 PS. Hạn sản xuất theo thông báo hãng (07/2000); Carsensor ghi đến 08/2001. SC059 là chiến dịch dịch vụ, không phải triệu hồi. Không có triệu hồi trong danh sách Mitsubishi từ 2000 đến 2007; danh sách trước 2000 không tra được.",
+  "nguon": [
+    "https://www.carsensor.net/catalog/mitsubishi/gto/",
+    "https://www.carsensor.net/catalog/mitsubishi/gto/F001M008/list.html",
+    "https://www.carsensor.net/catalog/mitsubishi/gto/F001/M008G001/",
+    "https://www.carsensor.net/catalog/mitsubishi/gto/F001/M008G002/",
+    "https://recall.mitsubishi-motors.co.jp/Recall/displayselect.do?orderno=SC059"
+  ],
+  "chua_xac_minh": [
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phien_ban (chỉ có GF-Z16A 1998–2000; E-Z16A 1990–1998 chưa có)",
+    "hop_so",
+    "doi (hãng ghi sản xuất đến 07/2000; Carsensor ghi đến 08/2001)",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

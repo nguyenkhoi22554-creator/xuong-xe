@@ -1,0 +1,61 @@
+{
+  "id": "chevrolet-captiva-2016",
+  "hang": "Chevrolet",
+  "ten": "Captiva",
+  "doi": "2016–chưa rõ",
+  "the_he": "Revv (facelift, ra mắt Việt Nam 03/2016)",
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 2384,
+      "cong_suat": "165 mã lực tại 5.600 vòng/phút",
+      "momen": "230 Nm tại 4.600 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [
+    "2012 (Cục Đăng kiểm công bố, Tuổi Trẻ đưa tin 06/06/2012; hai số liệu trong bài không khớp): hệ thống chống bó cứng phanh ABS và loại dầu phanh DOT 4 dùng trên xe, theo Cục Đăng kiểm có thể làm giảm hiệu quả hoạt động của hệ thống. Tiêu đề ghi 10.350 xe, nội dung ghi 10.342 xe; xe sản xuất từ 01/12/2006 đến 30/10/2011 (mã CA26R, CF26R, KLAC1DF, KLAC1FF). Thay thế ABS qua mạng lưới GM Việt Nam; chi phí và thời hạn không nêu. Khung sản xuất này nằm ngoài đời Revv 2016 của file, chỉ để tra cứu."
+  ],
+  "ghi_chu": "Báo Đầu Tư (21/06/2016) ghi Revv ra mắt tại Việt Nam tháng 03/2016, nhưng không nêu bản, giá, động cơ hay hộp số. Thời điểm ngừng bán tại Việt Nam chưa xác minh; ZigWheels ghi xe không còn được bán, nhưng trang này có dấu hiệu lỗi hiển thị. Chưa có thông tin về dầu động cơ và octane.",
+  "nguon": [
+    "https://baodautu.vn/kham-pha-chevrolet-captiva-revv-moi-tai-ha-noi-d47130.html",
+    "https://vir.com.vn/gm-vietnam-recalls-10350-chevrolet-captivas-14275.html",
+    "https://zigwheels.vn/en/new-cars/chevrolet/captiva",
+    "https://danhgiaxe.autodaily.vn/danh-gia-xe/chevrolet/captiva-revv/2016/523/thong-so-ky-thuat.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop"
+  ],
+  "anh": null
+}

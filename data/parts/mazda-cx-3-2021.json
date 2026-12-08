@@ -1,0 +1,58 @@
+{
+  "id": "mazda-cx-3-2021",
+  "hang": "Mazda",
+  "ten": "CX-3",
+  "doi": "2021–nay",
+  "the_he": "DK (thế hệ 1)",
+  "kieu": "SUV/CUV cỡ B",
+  "xuat_xu": "Nhập khẩu Thái Lan (nguyên chiếc)",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1496,
+      "cong_suat": "110 mã lực tại 6.000 vòng/phút",
+      "momen": "144 Nm tại 4.000 vòng/phút",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.5 AT, 1.5 Deluxe, 1.5 Luxury, 1.5 Premium"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 48,
+  "lop": [
+    "215/60R16",
+    "215/50R18"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Chỉ có động cơ 1.5 cho cả bốn bản. Trang hãng mazdamotors.vn ghi 110 mã lực, 144 Nm, bình xăng 48 L, kiểu phun trực tiếp và khoảng sáng gầm 155 mm; hai cỡ lốp theo bản (215/60R16 cho bản AT, 215/50R18 cho bản Deluxe, Luxury, Premium). Mã P5-VPS không thấy trên trang hãng nên để null. Một nguồn khác ghi khoảng sáng gầm 160 mm, chưa chốt. Chưa tìm được đợt triệu hồi VN hay phản ánh lỗi đủ nguồn cho CX-3; đợt triệu hồi 2021 không gồm CX-3.",
+  "nguon": [
+    "https://mazdamotors.vn/vehicles/mazda-cx-3/grades/",
+    "https://mazdamotors.vn/media/iuwklmj2/brochure-newcx3-0401.pdf",
+    "https://mytour.vn/vi/blog/bai-viet/bang-gia-mazda-cx-3-2024-va-uu-dai-moi-nhat-thang-3-2024.html",
+    "https://news.tuoitre.vn/vietnams-thaco-recalls-over-61000-mazda-cars-over-faulty-fuel-pumps-10361056.htm"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "kieu",
+    "dong_co",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

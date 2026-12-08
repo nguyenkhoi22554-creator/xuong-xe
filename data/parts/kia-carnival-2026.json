@@ -1,0 +1,60 @@
+{
+  "id": "kia-carnival-2026",
+  "hang": "Kia",
+  "ten": "Carnival",
+  "doi": "2026–nay",
+  "the_he": "KA4",
+  "kieu": "MPV",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": true,
+      "dan_dong_cam": null,
+      "phien_ban": "Signature 1.6 Turbo HEV 7 chỗ, Premium 1.6 Turbo HEV 7 chỗ (Smartstream G1.6 T-GDi HEV)"
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản dầu 2.2D đã loại theo phạm vi. Trang thông số đời 2026 không còn bản 3.5 xăng; năm bắt đầu bán HEV tại VN chưa rõ. Tên bản cho thấy động cơ 1.6 turbo hybrid, nhưng chưa có nguồn hãng để xác nhận các thông số. Chưa tìm thấy triệu hồi riêng cho bản HEV tại VN.",
+  "nguon": [],
+  "chua_xac_minh": [
+    "ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.tang_ap (chỉ dựa trên tên bản)",
+    "dong_co.hybrid (chỉ dựa trên tên bản)",
+    "dong_co.dan_dong_cam",
+    "hop_so",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "the_he",
+    "kieu (số chỗ 7 suy từ tên bản)",
+    "xuat_xu",
+    "doi (năm bắt đầu bán HEV tại VN)"
+  ],
+  "anh": null
+}

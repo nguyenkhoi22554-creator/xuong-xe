@@ -1,0 +1,63 @@
+{
+  "id": "chevrolet-trax-2017",
+  "hang": "Chevrolet",
+  "ten": "Trax",
+  "doi": "2017–chưa rõ",
+  "the_he": null,
+  "kieu": "SUV cỡ nhỏ, 5 chỗ",
+  "xuat_xu": "Nhập khẩu từ Hàn Quốc",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": "140 mã lực",
+      "momen": "200 Nm tại 1.850–4.900 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "LT (2017)"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Túi khí ghế lái (Takata) có thể bị ẩm xâm nhập, nứt khi túi khí bung; xe chế tạo 2014–2018 đã được triệu hồi năm 2020 (xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2020 (bài báo 02/06/2020; thời hạn đến 20/05/2022): túi khí Takata, cụm bơm khí ghế lái, do ẩm xâm nhập. Trax 414 xe, sản xuất 2014–2018, theo bản tin Bộ Công Thương, nằm trong tổng 12.456 xe Chevrolet (Cruze 10.250, Orlando 1.792, Trax 414). Bản tin ghi tổng 14.456 nhưng ba dòng cộng được 12.456. Kiểm tra và thay miễn phí tại đại lý ủy quyền VinFast, khoảng 10–20 phút tùy nguồn."
+  ],
+  "ghi_chu": "VnExpress (2017) xác nhận bản LT, 140 mã lực, 5 chỗ, nhập từ Hàn Quốc và xe về Việt Nam đầu năm 2017; giá 769 triệu đồng trong bài không ghi rõ bản. Mốc ngừng bán chưa xác minh; đợt triệu hồi 2020 gồm xe sản xuất đến 2018. Chưa có thông tin về mã động cơ, dung tích, mô-men, dẫn động cam, dầu động cơ và octane.",
+  "nguon": [
+    "https://vnexpress.net/chevrolet-trax-2017-suv-co-nho-cho-do-thi-3568247.html",
+    "https://doanhnhan.baophapluat.vn/vinfast-trieu-hoi-12456-xe-chevrolet-o-vn-vi-loi-tui-khi-29974.html",
+    "https://tapchicongthuong.vn/bo-cong-thuong-thong-tin-ve-viec-thu-hoi-gan-14-500-xe-cruze--orlando-va-trax-tren-thi-truong-72516.htm",
+    "https://danhgiaxe.autodaily.vn/danh-gia-xe/chevrolet/trax/2017/613/danh-gia-chi-tiet-86737.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop"
+  ],
+  "anh": null
+}

@@ -1,0 +1,156 @@
+{
+  "id": "subaru-impreza-wrx-sti-gdb-2000",
+  "nhom": "jdm",
+  "hang": "Subaru",
+  "ten": "Impreza WRX STI (GDB)",
+  "doi": "2000–2007",
+  "the_he": "GDB (GH-GDB)",
+  "kieu": "Sedan 4 cửa hiệu năng cao (AWD)",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "280 PS",
+      "momen": "38 kg·m tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "2.0 WRX 4WD (10/2000–10/2002)"
+    },
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "280 PS",
+      "momen": "39,2 kg·m tại 4.400 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "2.0 WRX タイプRA スペックC 17インチタイヤ仕様 4WD (09/2001–10/2002)"
+    },
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "320 PS",
+      "momen": "39,2 kg·m tại 4.400 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "2.0 S202 STIバージョン 4WD (09/2001–10/2002)"
+    },
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "280 PS",
+      "momen": "40,2 kg·m tại 4.400 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "2.0 WRX 4WD; 2.0 WRX スペックC 16インチ仕様 4WD; 2.0 WRX スペックC 17インチ仕様 4WD; 2.0 WRX スペックC リミテッド 4WD (11/2002–08/2003)"
+    },
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "280 PS",
+      "momen": "42 kg·m tại 4.400 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "2.0 WRX スペックC 17インチタイヤ仕様 4WD (06/2004–05/2005)"
+    },
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "320 PS",
+      "momen": "43 kg·m tại 4.400 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "2.0 S203 STIバージョン 4WD (06/2004–05/2005)"
+    },
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "280 PS",
+      "momen": "43 kg·m tại 4.400 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "2.0 WRX スペックC 17インチタイヤ仕様 4WD (06/2005–05/2006; 06/2006–06/2007)"
+    },
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "320 PS",
+      "momen": "44 kg·m tại 4.400 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "2.0 S204 STIバージョン 4WD (06/2005–05/2006)"
+    }
+  ],
+  "hop_so": [
+    "6MT"
+  ],
+  "dan_dong": "4 bánh (4WD)",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng cao cấp (ハイオク)",
+  "binh_xang_l": null,
+  "lop": [
+    "225/45ZR17 (WRX 4WD, S202, Spec C 17 inch, Spec C Limited; 2000–2003)",
+    "205/55R16 (Spec C 16 inch; 2002–2003)",
+    "235/45R17 (Spec C 17 inch; 2004–2005 và 2006–2007)",
+    "235/40ZR18 (S203, S204)"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [
+    "2009 (đơn số 2441, khai báo 03/12/2009; biện pháp tạm thời vì chưa rõ nguyên nhân): thay ống dầu làm mát động cơ, kẹp ống và thêm kẹp vít cho toàn bộ xe GH-GDB sản xuất 11/10/2002–23/04/2007 (3.907 xe, khung GDB-016006 đến GDB-042649). Ống có thể tuột khỏi chỗ nối khi lực giữ thấp; dầu rò có thể dính vào ống xả và gây cháy. Đã có 9 báo cáo, 0 tai nạn.",
+    "2011 (đơn số 2835, khai báo 20/10/2011): ống dẫn khí nạp có đầu nối kim loại tiếp xúc và làm mòn ống nhiên liệu; thay đầu nối và ống cao su, thêm kẹp ống và kiểm tra ống nhiên liệu. Áp dụng cho S203 (24/11/2004–31/03/2005, 552 xe), S204 (06/12/2005–29/05/2006, 510 xe) và TYPE RA-R (13/10/2006–19/02/2007, 300 xe); tổng 1.362 xe.",
+    "2020 (đơn số 4640, khai báo 16/01/2020): kiểm tra bộ bơm túi khí hành khách và thay nếu bị ảnh hưởng, vì chất tạo khí có thể suy giảm do hút ẩm và làm vỏ bơm vỡ khi bung. Đơn chung cho 13 mã Impreza; mã GH-GDB sản xuất 06/01/2004–23/04/2007: 2.725 xe. Theo trang hãng, xe chưa đối ứng không thể gia hạn đăng kiểm."
+  ],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Catalogue Carsensor ghi EJ20 và 6MT cho mọi bản nên không tách file; khác biệt 280/320 PS theo bản STI, catalogue không ghi đổi động cơ. Bình xăng 60 L cho WRX 4WD, S203 và S204; 50 L cho Spec C, Spec C Limited và S202. Chưa đọc trang riêng cho WRX S仕様 và タイプRA (2000–2001), V Limited (2003), WR Limited (2004), Type RA (2004–2007), A-Line và Type RA-R; các bản này không có dòng riêng trong file. Lốp Spec C 17 inch 2005–2006 và lốp 16 inch ngoài 2002–2003 chưa xác minh. Dây cam Curoa và chu kỳ 100.000 km lấy từ nguồn phụ (jdmbuysell, trích sổ tay Subaru JDM A1110JJ-B), chưa đối chiếu với catalogue. Triệu hồi lấy trực tiếp từ subaru.co.jp; danh sách có thể chưa đủ. Đơn 4640 là đơn chung cho 13 mã Impreza, GH-GDB chỉ là một dòng. Không có lỗi thường gặp đã xác minh từ nguồn đủ tin cậy.",
+  "nguon": [
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F002/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F002/M001G001/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F002/M002G001/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F002/M002G002/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F002/M002G006/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F002/M003G001/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F002/M003G002/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F002/M003G003/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F002/M003G004/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F002/M005G002/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F002/M005G006/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F002/M006G002/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F002/M006G006/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F002/M007G002/",
+    "https://www.subaru.co.jp/recall/data/09-12-03.html",
+    "https://www.subaru.co.jp/recall/data/11-10-20.html",
+    "https://www.subaru.co.jp/recall/data/20-01-16-02.html",
+    "https://www.jdmbuysell.com/learn/engines/ej20/"
+  ],
+  "chua_xac_minh": [
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "ap_lop",
+    "lop",
+    "binh_xang_l (60 L hoặc 50 L tùy bản; xem ghi chú)",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

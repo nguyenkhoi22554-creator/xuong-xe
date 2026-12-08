@@ -1,0 +1,65 @@
+{
+  "id": "peugeot-408-2023",
+  "hang": "Peugeot",
+  "ten": "408",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1598,
+      "cong_suat": "218 mã lực tại 5.500 vòng/phút",
+      "momen": "300 Nm tại 2.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "GT 1.6 AT"
+    }
+  ],
+  "hop_so": [
+    "8AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 52,
+  "lop": [
+    "245/40R20"
+  ],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": null,
+  "ghi_chu": "Động cơ 1.6T PureTech, công suất, mô-men, hộp số 8AT, dẫn động cầu trước, bình xăng 52 L và lốp 245/40R20 theo trang THACO bản GT; bản Allure, Premium chưa đối chiếu. Trang THACO không ghi năm đời và mã động cơ. Thế hệ 2013–2019 nằm trong file peugeot-408-2013.json.",
+  "nguon": [
+    "https://thacoauto.vn/en/booking-online/peugeot-408-gt"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.phun_xang",
+    "dong_co.tang_ap",
+    "dong_co.dan_dong_cam",
+    "xang",
+    "ap_lop",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Peugeot_408_02_China_2012-04-15.JPG/960px-Peugeot_408_02_China_2012-04-15.JPG",
+    "trang": "https://commons.wikimedia.org/wiki/File:Peugeot_408_02_China_2012-04-15.JPG",
+    "ten_file": "Peugeot 408 02 China 2012-04-15.JPG",
+    "tac_gia": "Navigator84",
+    "giay_phep": "CC BY-SA 3.0"
+  }
+}

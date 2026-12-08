@@ -1,0 +1,75 @@
+{
+  "id": "ford-explorer-2016",
+  "hang": "Ford",
+  "ten": "Explorer",
+  "doi": "2016–chưa rõ",
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [
+    "6AT (SelectShift)"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Lỗi hệ thống treo của xe nhập khẩu, đã triệu hồi 672 xe (xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "06/2019 (bài báo oto.com.vn ngày 06/06/2019): khoảng 672 xe Explorer nhập khẩu, sản xuất 26/05/2010–24/01/2017, lỗi hệ thống treo; biện pháp khắc phục không nêu trong bài. Khoảng sản xuất này có thể gồm cả đời trước 2016.",
+    "2025 (bài báo VOH ngày 04/07/2025): 178 xe Explorer sản xuất 20/01/2019–25/07/2023 tại Chicago, lỗi camera 360 độ và phần mềm xử lý hình ảnh; chỉ áp dụng cho xe trong khoảng sản xuất này, nếu thuộc đời 2016."
+  ],
+  "ghi_chu": "Ra mắt Việt Nam cuối 2016 (bài báo 05/10/2016, Triển lãm Ô tô Việt Nam lần 12), hộp số 6 cấp SelectShift. Thông số động cơ, dẫn động và lốp chưa có nguồn hợp lệ nên để trống.",
+  "nguon": [
+    "https://vnbusiness.vn/ford-ra-mat-mau-suv-hang-sang-ford-explorer-hoan-toan-moi-tai-vietnam-motor-show-2016.html",
+    "https://oto.com.vn/thi-truong-o-to/ford-va-vinfast-nhau-trieu-hoi-xe-tai-viet-nam-articleid-sdsik6e",
+    "https://voh.com.vn/xe/ford-viet-nam-trieu-hoi-178-xe-explorer-do-loi-camera-360-do-603231.html"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "kieu",
+    "doi",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.tang_ap",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Ford_Explorer_%28sixth_generation%29_at_IAA_2019_IMG_0603.jpg/960px-Ford_Explorer_%28sixth_generation%29_at_IAA_2019_IMG_0603.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Ford_Explorer_(sixth_generation)_at_IAA_2019_IMG_0603.jpg",
+    "ten_file": "Ford Explorer (sixth generation) at IAA 2019 IMG 0603.jpg",
+    "tac_gia": "Alexander Migl",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

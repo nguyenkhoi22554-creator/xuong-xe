@@ -1,0 +1,64 @@
+{
+  "id": "mg-rx5-2023",
+  "hang": "MG",
+  "ten": "RX5",
+  "doi": "2023–2025",
+  "the_he": null,
+  "kieu": "SUV",
+  "xuat_xu": "Nhập khẩu, sản xuất tại Trung Quốc",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1490,
+      "cong_suat": "168 mã lực (kW chưa rõ)",
+      "momen": "275 Nm tại 2.000–4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.5T STD, 1.5T LUX"
+    }
+  ],
+  "hop_so": [
+    "7DCT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 55,
+  "lop": [
+    "235/50R18"
+  ],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": null,
+  "ghi_chu": "Thông số động cơ, hộp số 7DCT, cầu trước và bình 55 L theo zigwheels (bản 1.5T STD) và báo VN ngày 26/09/2023 (168 mã lực, 275 Nm; báo không ghi kW). Lốp 235/50R18 theo zigwheels; cỡ 235/45R19 chỉ có trong nguồn bán lẻ nên bỏ. Báo ghi mâm 18 inch cho bản Lux. Dầu không ghi. Chưa tìm được triệu hồi. Năm kết thúc 2025 và mã động cơ chưa xác minh.",
+  "nguon": [
+    "https://www.zigwheels.vn/en/new-cars/mg/rx5/specifications?amp=1",
+    "https://baoquocte.vn/can-canh-mg-rx5-phien-ban-lux-vua-ra-mat-tai-viet-nam-gia-829-trieu-dong-243623.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "dong_co.ma",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "lop",
+    "ap_lop",
+    "xang",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/MG_RX5_1.5T_Comfort_2024_%2853521497261%29.jpg/960px-MG_RX5_1.5T_Comfort_2024_%2853521497261%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:MG_RX5_1.5T_Comfort_2024_(53521497261).jpg",
+    "ten_file": "MG RX5 1.5T Comfort 2024 (53521497261).jpg",
+    "tac_gia": "RL GNZLZ from Chile",
+    "giay_phep": "CC BY-SA 2.0"
+  }
+}

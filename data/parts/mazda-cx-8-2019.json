@@ -1,0 +1,61 @@
+{
+  "id": "mazda-cx-8-2019",
+  "hang": "Mazda",
+  "ten": "CX-8",
+  "doi": "2019–nay",
+  "the_he": null,
+  "kieu": "SUV/CUV 7 chỗ",
+  "xuat_xu": "Lắp ráp trong nước (THACO, Chu Lai)",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 2488,
+      "cong_suat": "188 mã lực tại 6.000 vòng/phút",
+      "momen": "252 Nm tại 4.000 vòng/phút",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.5 Luxury, 2.5 Luxury (Tuỳ chọn), 2.5 Premium, 2.5 Signature AWD"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": "Cầu trước / AWD tùy bản",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 72,
+  "lop": [
+    "225/55R19"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Bơm nhiên liệu trong bình lỗi, có thể làm xe rung giật, khó nổ hoặc chết máy; đợt triệu hồi 2021 gồm CX-8 sản xuất trong năm 2019 (xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2021: THACO triệu hồi 61.517 xe Mazda (nhóm 21.863 xe sản xuất 01/2019–12/2019 có CX-8) để thay bơm nhiên liệu áp suất thấp."
+  ],
+  "ghi_chu": "Ra mắt VN ngày 22/06/2019 tại Chu Lai, lắp ráp trong nước. Thông số 188 mã lực và 252 Nm trùng với trang hãng cho bản 2.5; nguồn 2022 là bài đánh giá (oto.com.vn và mytour khớp nhau), chưa đối chiếu thông số động cơ đời 2019. Bản 2022 bỏ bản Deluxe và có thêm bản 6 chỗ Premium AWD; trang hãng hiện liệt kê Luxury, Luxury (Tuỳ chọn), Premium và Signature AWD. Bình xăng 72 L; bản Signature AWD là 74 L theo trang hãng. Lốp 225/55R19 lấy từ nguồn 2022, chưa rõ có khớp với mọi bản. Chưa tìm được đợt triệu hồi cho CX-8 đời 2020–2022 hay phản ánh lỗi đủ nguồn.",
+  "nguon": [
+    "https://mazdamotors.vn/vehicles/new-mazda-cx-8/grades/",
+    "https://oto.com.vn/thong-so-ky-thuat/mazda-CX-8-articleid-gs3jh2h",
+    "https://mytour.vn/vi/blog/bai-viet/bi-mat-mazda-cx-8-2022-thong-so-ky-thuat-va-gia-tu-1-079-ty-dong.html",
+    "https://tuoitre.vn/thaco-ra-mat-mau-xe-mazda-cx-8-gia-tu-1-149-ti-dong-20190623080232043.htm",
+    "https://news.tuoitre.vn/vietnams-thaco-recalls-over-61000-mazda-cars-over-faulty-fuel-pumps-10361056.htm"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "dong_co",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "lop",
+    "benh"
+  ],
+  "anh": null
+}

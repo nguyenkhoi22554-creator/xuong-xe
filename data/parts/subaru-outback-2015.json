@@ -1,0 +1,51 @@
+{
+  "id": "subaru-outback-2015",
+  "hang": "Subaru",
+  "ten": "Outback",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": [
+    "2022: đầu nối bộ chuyển đổi phanh đỗ điện tử (EPB) có thể nứt; Outback đời 2015–2019 (sản xuất 13/5/2014–28/11/2018), 378 xe chung với Legacy, Levorg, XV. Hãng kiểm tra và xử lý; thời gian và chi phí không ghi."
+  ],
+  "ghi_chu": "Đời 2015–2019 theo thông báo triệu hồi (VnFinance). Chưa có nguồn chính thức cho thông số kỹ thuật, năm bán và xuất xứ của đời này nên để trống.",
+  "nguon": [
+    "https://vietnamfinance.vn/triesu-hoi-hang-loat-mau-xe-subaru-ban-tai-thi-truong-viet-nam-d86863.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Subaru_Outback_2006.jpg/960px-Subaru_Outback_2006.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Subaru_Outback_2006.jpg",
+    "ten_file": "Subaru Outback 2006.jpg",
+    "tac_gia": "328cia",
+    "giay_phep": "Public domain"
+  }
+}

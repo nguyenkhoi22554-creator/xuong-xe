@@ -1,0 +1,68 @@
+{
+  "id": "mitsubishi-pajero-sport-2014",
+  "hang": "Mitsubishi",
+  "ten": "Pajero Sport",
+  "doi": "2015–2016",
+  "the_he": null,
+  "kieu": "SUV cỡ D, khung rời",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "6B31",
+      "dung_tich_cc": 2998,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [
+    "2017 (công bố 8/2017, thực hiện đến 7/2019): thay giảm chấn cửa hậu miễn phí; 3.275 xe Pajero Sport sản xuất 2011–6/2016 (xe lắp ráp trong nước) do nắp giảm chấn có khí bị ăn mòn, có thể nứt. Nguồn không tách riêng bản xăng và dầu."
+  ],
+  "ghi_chu": "Theo oto.com.vn, bản xăng V6 bị bỏ hẳn từ đợt nâng cấp 2020; bản dầu 2.4 cùng đời không đưa vào. Dây cam curoa cho động cơ 3.0 V6 (6B31) theo AutoPadre, ghi thay mỗi 105.000 dặm (khoảng 169.000 km), chưa có số liệu hãng VN. Cùng mã 6B31 với Outlander 3.0 V6 đời cũ. Công suất, momen, hộp số, lốp, bình xăng và xuất xứ chưa có nguồn đáng tin, nên để trống.",
+  "nguon": [
+    "https://www.autopadre.com/belt-or-chain/mitsubishi-outlander",
+    "https://en.vietstock.vn/2017/08/mitsubishi-recalls-4200-suv-units-970-289784.htm",
+    "https://www.tinnhanhchungkhoan.vn/gan-3300-xe-mitsubishi-pajero-sport-bi-trieu-hoi-de-sua-loi-post165493.html",
+    "https://oto.com.vn/thong-so-ky-thuat/xe-mitsubishi-pajero-sport-2020-moi-nhat-viet-nam-articleid-ef3l154"
+  ],
+  "chua_xac_minh": [
+    "kieu",
+    "the_he",
+    "xuat_xu",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.phien_ban",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mitsubishi_Pajero_Sport_II_China_2014-04-20.JPG/960px-Mitsubishi_Pajero_Sport_II_China_2014-04-20.JPG",
+    "trang": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Pajero_Sport_II_China_2014-04-20.JPG",
+    "ten_file": "Mitsubishi Pajero Sport II China 2014-04-20.JPG",
+    "tac_gia": "Navigator84",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "mitsubishi-xpander-2018",
+  "hang": "Mitsubishi",
+  "ten": "Xpander",
+  "doi": "2018–2025",
+  "the_he": "Thế hệ 1 (facelift 2021 và 2025)",
+  "kieu": "MPV 7 chỗ",
+  "xuat_xu": "Nhập khẩu Indonesia; một phần lắp ráp trong nước (07/2022–12/2024)",
+  "dong_co": [
+    {
+      "ma": "4A91",
+      "dung_tich_cc": 1499,
+      "cong_suat": "105 mã lực (PS) tại 6.000 vòng/phút",
+      "momen": "141 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Xích",
+      "phien_ban": "1.5 MT, 1.5 AT, Premium 1.5 AT (theo trang hãng VN); bản Cross chưa xác minh"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "4AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 45,
+  "lop": [
+    "195/65R16",
+    "205/55R17"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Bơm xăng trong bình (cánh quạt nhựa) có thể ngừng quay, xe không nổ máy hoặc tắt máy giữa đường; hãng đã triệu hồi xe sản xuất 14/8/2018–26/8/2019 (xem trieu_hoi).",
+    "Cơ cấu điều chỉnh tựa lưng hàng ghế thứ 2 có thể nứt, độ bền giảm dần; đã triệu hồi xe 2022–2025 (xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2019 (01/10/2019): thay bơm xăng và thay nhớt miễn phí, 14.051 xe nhập khẩu Indonesia, sản xuất 14/8/2018–26/8/2019.",
+    "2021 (18/01/2021): thay bơm nhiên liệu cải tiến miễn phí, 3.696 xe Xpander sản xuất 21/8/2019–20/9/2019 (cùng đợt có 5.370 xe Outlander).",
+    "2026 (công bố 05/05/2026): kiểm tra và thay cơ cấu tựa lưng ghế hàng 2, 5.072 xe Xpander và Xpander Cross (nhập khẩu 04/2022–02/2025; lắp ráp nội địa 07/2022–12/2024)."
+  ],
+  "ghi_chu": "Công suất: trang hãng VN ghi 105 PS; VnExpress ghi 104 và auto-data ghi 105 (Mitsubishi Thái). Momen 141 Nm và bình 45 L theo trang hãng. Dẫn động xích cam là suy ra từ linh kiện: kit xích cam cho động cơ 4A91 (không có sách bảo dưỡng chính hãng truy cập được). Đời 2025 đổi thiết kế, nội thất và trang bị an toàn, không đổi động cơ/hộp số nên giữ chung một mục.",
+  "nguon": [
+    "https://mitsubishi-motors.com.vn/en/xpander",
+    "https://www.auto-data.net/en/mitsubishi-xpander-facelift-2021-1.5-mivec-105hp-45945",
+    "https://www.fridayparts.com/7-pieces-timing-chain-kit-mn183891-for-mitsubishi-engine-4a91",
+    "https://baolamdong.vn/gia-xe-mitsubishi-xpander-thang-122025-uu-dai-100-le-phi-truoc-ba-va-bao-hiem-414850.html",
+    "https://tuoitre.vn/mitsubishi-trieu-hoi-hon-14-000-chiec-xpander-vi-loi-bom-xang-20191001151200907.htm",
+    "https://baoquocte.vn/mitsubishi-viet-nam-trieu-hoi-hon-9000-xe-mitsubishi-xpander-va-outlander-vi-loi-bom-xang-134260.html",
+    "https://vnbusiness.vn/hon-5000-xe-xpander-bi-thu-hoi-vi-loi-it-ai-ngo.html",
+    "https://oto.com.vn/kinh-nghiem-mua-ban-xe/loi-tren-mitsubishi-xpander-articleid-ekl3f4s"
+  ],
+  "chua_xac_minh": [
+    "kieu",
+    "dong_co.phun_xang",
+    "dong_co.phien_ban",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mitsubishi_Xpander_Cross_2020_%28cropped%29.jpg/960px-Mitsubishi_Xpander_Cross_2020_%28cropped%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Xpander_Cross_2020_(cropped).jpg",
+    "ten_file": "Mitsubishi Xpander Cross 2020 (cropped).jpg",
+    "tac_gia": "LiseGarcia1993",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

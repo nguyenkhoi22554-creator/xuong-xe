@@ -1,0 +1,50 @@
+{
+  "id": "hyundai-grand-i10-2016",
+  "hang": "Hyundai",
+  "ten": "Grand i10",
+  "doi": "2016–2017",
+  "the_he": null,
+  "kieu": "Hatchback hạng A và Sedan hạng A",
+  "xuat_xu": "Nhập khẩu Ấn Độ",
+  "dong_co": [],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Lỗi hao dầu máy, nhiều xe hao dầu từ vài nghìn km đầu (theo bài tổng hợp lỗi thường gặp, chưa có số liệu cụ thể)."
+  ],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản nhập khẩu, bán trước khi lắp ráp trong nước (từ tháng 7/2017). Năm bắt đầu và kết thúc bán chưa xác minh. Chưa tìm được thông số động cơ từ nguồn VN đáng tin cậy; xe rao bán ghi 1,25 L hoặc 1,2 L.",
+  "nguon": [
+    "https://vnexpress.net/hyundai-grand-i10-lap-o-viet-nam-nhung-khac-biet-voi-ban-nhap-khau-3631161.html",
+    "https://www.danhgiaxe.com/cac-loi-thuong-gap-tren-hyundai-grand-i10-28606"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "doi (năm bắt đầu và kết thúc)",
+    "dong_co",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "trieu_hoi (chưa rà soát)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2017_Hyundai_Grand_i10_Sedan.jpg/960px-2017_Hyundai_Grand_i10_Sedan.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2017_Hyundai_Grand_i10_Sedan.jpg",
+    "ten_file": "2017 Hyundai Grand i10 Sedan.jpg",
+    "tac_gia": "RL GNZLZ",
+    "giay_phep": "CC BY-SA 2.0"
+  }
+}

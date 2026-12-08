@@ -1,0 +1,51 @@
+{
+  "id": "subaru-forester-2024",
+  "hang": "Subaru",
+  "ten": "Forester",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": null,
+  "ghi_chu": "Đời mới dự kiến ra mắt VN tháng 11/2025 theo báo Tuổi Trẻ. Đợt triệu hồi kính cửa sổ trời 2026 là ở Mỹ; Subaru Việt Nam nói chưa có cơ sở xác định xe bán tại VN thuộc diện (VnFinance 7/6/2026). Thông số kỹ thuật chưa có nguồn chính thức đối chiếu được nên để trống.",
+  "nguon": [
+    "https://vietnamfinance.vn/subaru-viet-nam-noi-gi-ve-dot-trieu-hoi-loi-cua-so-troi-tren-forester-d145850.html",
+    "https://news.tuoitre.vn/subaru-forester-2025-set-to-debut-in-vietnam-in-november-103250918142837366.htm"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co",
+    "hop_so",
+    "dan_dong",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2008_Subaru_Forester_%28SH9_MY09%29_X_wagon_%282008-10-10%29_01.jpg/960px-2008_Subaru_Forester_%28SH9_MY09%29_X_wagon_%282008-10-10%29_01.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2008_Subaru_Forester_(SH9_MY09)_X_wagon_(2008-10-10)_01.jpg",
+    "ten_file": "2008 Subaru Forester (SH9 MY09) X wagon (2008-10-10) 01.jpg",
+    "tac_gia": "OSX",
+    "giay_phep": "Public domain"
+  }
+}

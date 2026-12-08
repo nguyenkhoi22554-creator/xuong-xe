@@ -1,0 +1,68 @@
+{
+  "id": "toyota-camry-2024",
+  "hang": "Toyota",
+  "ten": "Camry",
+  "doi": "2024–nay",
+  "the_he": null,
+  "kieu": "Sedan",
+  "xuat_xu": "Nhập khẩu Thái Lan",
+  "dong_co": [
+    {
+      "ma": "A25A-FXS",
+      "dung_tich_cc": 2487,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": true,
+      "dan_dong_cam": null,
+      "phien_ban": "HEV Luxury, HEV Premium"
+    }
+  ],
+  "hop_so": [
+    "e-CVT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Tuổi Trẻ (qua tìm kiếm) ghi xe ra mắt VN khoảng tháng 10/2024. Bảng giá Toyota VN T6/2026 và trang Toyota VN 2026 chỉ còn bản HEV: HEV Luxury 1.460.000.000 VNĐ, HEV Premium 1.320.000.000 VNĐ; trang Toyota VN ghi E-CVT, 5 chỗ, 2487 cc, xuất xứ Thái Lan. Trang Toyota VN gọi hệ thống hybrid là thế hệ thứ 5. Công suất, mô-men, mã thế hệ và dẫn động chưa có nguồn đã kiểm chứng nên để trống.",
+  "nguon": [
+    "https://toyota.com.vn/camry",
+    "https://toyota.com.vn/corolla-altis",
+    "https://tuoitre.vn/toyota-camry-bo-bot-phien-ban-o-viet-nam-chi-con-dong-co-hybrid-100260624100252129.htm",
+    "https://en.wikipedia.org/wiki/Toyota_Dynamic_Force_engine"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "dong_co.ma (A25A-FXS theo Wikipedia, chưa có tài liệu Toyota VN)",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.tang_ap",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%28USA-Massachusetts%29_Private_Toyota_Camry_NJ-Z22UKZ_rear_2024-06-06.jpg/960px-%28USA-Massachusetts%29_Private_Toyota_Camry_NJ-Z22UKZ_rear_2024-06-06.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:(USA-Massachusetts)_Private_Toyota_Camry_NJ-Z22UKZ_rear_2024-06-06.jpg",
+    "ten_file": "(USA-Massachusetts) Private Toyota Camry NJ-Z22UKZ rear 2024-06-06.jpg",
+    "tac_gia": "S5A-0043",
+    "giay_phep": "CC BY 2.0"
+  }
+}

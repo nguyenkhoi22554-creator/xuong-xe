@@ -1,0 +1,67 @@
+{
+  "id": "toyota-wigo-2018",
+  "hang": "Toyota",
+  "ten": "Wigo",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1197,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Trang Toyota VN (đời mới) ghi động cơ 1.2 L, hộp số D-CVT và giá 405 triệu, không nêu rõ bản; trang này không có thông số đầy đủ, catalogue PDF chưa đối chiếu được. Thông số đời 2018–2019 chưa xác minh. Bản 1.0 L được trình làng tại VMS 2017 chưa xác minh là đã bán tại VN nên không đưa vào.",
+  "nguon": [
+    "https://toyota.com.vn/wigo"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co[0].ma",
+    "dong_co[0].cong_suat",
+    "dong_co[0].momen",
+    "dong_co[0].phun_xang",
+    "dong_co[0].dan_dong_cam",
+    "dong_co[0].phien_ban",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2021_Toyota_Wigo_1.0G_second_facelift_grey_front_view_in_Brunei_%28cropped%29.jpg/960px-2021_Toyota_Wigo_1.0G_second_facelift_grey_front_view_in_Brunei_%28cropped%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2021_Toyota_Wigo_1.0G_second_facelift_grey_front_view_in_Brunei_(cropped).jpg",
+    "ten_file": "2021 Toyota Wigo 1.0G second facelift grey front view in Brunei (cropped).jpg",
+    "tac_gia": "AIMHO'S REBELLION 8490s",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

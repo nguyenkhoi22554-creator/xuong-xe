@@ -1,0 +1,66 @@
+{
+  "id": "nissan-almera-2021",
+  "hang": "Nissan",
+  "ten": "Almera",
+  "doi": "2021–chưa rõ",
+  "the_he": null,
+  "kieu": "Sedan hạng B",
+  "xuat_xu": "Nhập khẩu Thái Lan",
+  "dong_co": [
+    {
+      "ma": "HRA0",
+      "dung_tich_cc": 999,
+      "cong_suat": "100 PS (Nissan ASEAN); 98 mã lực (oto.com.vn)",
+      "momen": "152 Nm tại 2.400–4.000 vòng/phút (Nissan ASEAN)",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Turbo MT, Turbo CVT, Turbo CVT Premium"
+    }
+  ],
+  "hop_so": [
+    "MT",
+    "CVT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 35,
+  "lop": [
+    "195/65R15 (bản CVT cao cấp theo oto.com.vn; các bản khác chưa xác minh)"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Ra mắt VN ngày 3/8/2021 (VAD) với 3 bản: Turbo MT 469 triệu, Turbo CVT 529 triệu, Turbo CVT Premium 579 triệu; bảo hành 5 năm hoặc 100.000 km. Nissan ASEAN ghi mã động cơ HRA0 và dung tích 999 cc. Bảng oto.com.vn (cột CVT cao cấp): 98 mã lực, phun xăng trực tiếp, hộp số CVT, cầu trước, bình xăng 35 L, lốp 195/65R15. Công suất hai nguồn lệch (100 PS và 98 mã lực) nên chưa chốt. Số cấp của hộp số sàn chưa có nguồn đã đọc.",
+  "nguon": [
+    "https://asean.nissannews.com/en/releases/all-new-nissan-almera-premieres-in-vietnam-dare-the-breakthrough",
+    "https://oto.com.vn/kinh-nghiem-mua-ban-xe/so-sanh-nhanh-toyota-vios-2021-v%C3%A0-nissan-almera-2021-articleid-5lo7b2j",
+    "https://www.marklines.com/en/news/257114"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "hop_so (số cấp của bản MT)",
+    "dong_co.cong_suat (100 PS hay 98 mã lực)",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "lop (các bản khác)",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2020_Nissan_Almera_VLT_Turbo_interior_%28Malaysia%29.png/960px-2020_Nissan_Almera_VLT_Turbo_interior_%28Malaysia%29.png",
+    "trang": "https://commons.wikimedia.org/wiki/File:2020_Nissan_Almera_VLT_Turbo_interior_(Malaysia).png",
+    "ten_file": "2020 Nissan Almera VLT Turbo interior (Malaysia).png",
+    "tac_gia": "Automachi",
+    "giay_phep": "CC BY 3.0"
+  }
+}

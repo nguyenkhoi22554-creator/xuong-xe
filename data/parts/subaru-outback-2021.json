@@ -1,0 +1,65 @@
+{
+  "id": "subaru-outback-2021",
+  "hang": "Subaru",
+  "ten": "Outback",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 2498,
+      "cong_suat": "169 PS tại 5.000–5.800 vòng/phút",
+      "momen": "252 Nm tại 3.800 vòng/phút",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.5i-Touring EyeSight (theo Subaru Việt Nam)"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": "AWD (4 bánh toàn thời gian)",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": null,
+  "ghi_chu": "Công suất, mô-men, hộp số Lineartronic CVT và dẫn động theo trang Subaru Việt Nam cho bản 2.5i-Touring EyeSight (ra mắt VN 15/11/2021); bản 2.5i-S chưa đối chiếu riêng. Dung tích 2498 cc theo brochure Subaru châu Á (bản Hong Kong). Bình xăng, lốp, dầu chưa có nguồn chính thức nên để trống.",
+  "nguon": [
+    "https://www.subaru.asia/vn/vi/news/293/subaru-outback-ho%C3%A0n-to%C3%A0n-m%E1%BB%9Bi-%C4%91%C6%B0%E1%BB%A3c-ch%C3%ADnh-th%E1%BB%A9c-gi%E1%BB%9Bi-thi%E1%BB%87u-t%E1%BA%A1i-vi%E1%BB%87t-nam",
+    "https://www.subaru.asia/brochures/outback_specs_hk.pdf"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.tang_ap",
+    "dong_co.dan_dong_cam",
+    "xang",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Subaru_Outback_2006.jpg/960px-Subaru_Outback_2006.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Subaru_Outback_2006.jpg",
+    "ten_file": "Subaru Outback 2006.jpg",
+    "tac_gia": "328cia",
+    "giay_phep": "Public domain"
+  }
+}

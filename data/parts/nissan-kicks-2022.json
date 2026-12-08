@@ -1,0 +1,69 @@
+{
+  "id": "nissan-kicks-2022",
+  "hang": "Nissan",
+  "ten": "Kicks e-POWER",
+  "doi": "2022–chưa rõ",
+  "the_he": null,
+  "kieu": "SUV/CUV cỡ B",
+  "xuat_xu": "Nhập khẩu Thái Lan",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": "Hệ thống e-POWER: 136 PS tại 3.410–9.697 vòng/phút (Nissan ASEAN; số liệu cho cả hệ thống)",
+      "momen": "280 Nm tại 0–3.410 vòng/phút (Nissan ASEAN; cả hệ thống)",
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": true,
+      "dan_dong_cam": null,
+      "phien_ban": "E, V"
+    }
+  ],
+  "hop_so": [
+    "Một cấp (e-POWER)"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [
+    "2025 (chương trình từ 8/5/2025 đến 8/5/2030, mã toàn cầu R24C7): 587 xe Kicks e-POWER sản xuất tại Thái Lan từ 18/5/2022 đến 12/5/2023, do lỗi phần mềm quản lý pin (VOH, 14/05/2025)."
+  ],
+  "ghi_chu": "Nissan ASEAN (3/11/2022): ra mắt tại Việt Nam tháng 11/2022 với 2 bản E và V, sản xuất tại Thái Lan, phân phối bởi VAD. Giá niêm yết E 789 triệu, V 858 triệu. Bảo hành 5 năm hoặc 100.000 km cho xe và pin. Động cơ xăng 1.2 L, 3 xi-lanh, DOHC 12 van chỉ đóng vai trò phát điện; mã động cơ và công suất riêng của động cơ xăng chưa có trong nguồn đã đọc. Không có nguồn đã đọc về dung tích bình xăng, lốp, dầu máy và dẫn động.",
+  "nguon": [
+    "https://asean.nissannews.com/en/releases/all-new-nissan-kicks-e-power-premieres-in-vietnam-kick-off-the-future",
+    "https://voh.com.vn/xe/trieu-hoi-gan-600-xe-nissan-kicks-tai-viet-nam-do-loi-phan-mem-quan-ly-pin-594135.html"
+  ],
+  "chua_xac_minh": [
+    "the_he (P15 chưa có nguồn)",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.phun_xang",
+    "dong_co.tang_ap",
+    "dong_co.dan_dong_cam",
+    "dong_co.cong_suat (riêng động cơ xăng)",
+    "hop_so (mô tả, chưa có mã)",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi (chưa đủ)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2022_Nissan_Kicks_e-Power_AUTECH_%28Cockpit%29.jpg/960px-2022_Nissan_Kicks_e-Power_AUTECH_%28Cockpit%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2022_Nissan_Kicks_e-Power_AUTECH_(Cockpit).jpg",
+    "ten_file": "2022 Nissan Kicks e-Power AUTECH (Cockpit).jpg",
+    "tac_gia": "Chanokchon",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

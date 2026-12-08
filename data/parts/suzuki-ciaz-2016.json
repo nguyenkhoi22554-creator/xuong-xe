@@ -1,0 +1,65 @@
+{
+  "id": "suzuki-ciaz-2016",
+  "hang": "Suzuki",
+  "ten": "Ciaz",
+  "doi": "2016–chưa rõ",
+  "the_he": null,
+  "kieu": "Sedan hạng B",
+  "xuat_xu": "Nhập khẩu nguyên chiếc Thái Lan",
+  "dong_co": [
+    {
+      "ma": "K14B",
+      "dung_tich_cc": 1373,
+      "cong_suat": "91 mã lực tại 6.000 vòng/phút (oto.com.vn 2019)",
+      "momen": "130 Nm tại 4.400 vòng/phút (oto.com.vn 2019)",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Một phiên bản duy nhất"
+    }
+  ],
+  "hop_so": [
+    "4AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 42,
+  "lop": [
+    "195/55R16"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bảng thông số oto.com.vn (bài 2019): chỉ phân phối một phiên bản, bình xăng 42 L, lốp 195/55R16, phun xăng đa điểm, hộp số 4AT. Vietnamnet (bài 2016) ghi 68 kW tại 6.000 vòng/phút và 130 Nm tại 4.000 vòng/phút, nên mô-men lệch vòng tua so với oto.com.vn. VnExpress (30/11/2020): xe nhập khẩu nguyên chiếc từ Thái Lan, giá niêm yết 529 triệu đồng. Năm kết thúc bán chưa xác minh.",
+  "nguon": [
+    "https://vietnamnet.vn/suzuki-ciaz-chot-gia-tai-viet-nam-i334656.html",
+    "https://oto.com.vn/thong-so-ky-thuat/xe-suzuki-ciaz-2019-kem-gia-lan-banh-moi-nhat-articleid-bp5o0hl",
+    "https://vnexpress.net/ciaz-moi-lua-chon-cho-doanh-nhan-4199088.html"
+  ],
+  "chua_xac_minh": [
+    "doi (năm kết thúc)",
+    "the_he",
+    "dong_co.momen (vòng tua lệch giữa hai nguồn)",
+    "dong_co.tang_ap",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Suzuki_Ciaz_2015_in_Punta_del_Este.JPG/960px-Suzuki_Ciaz_2015_in_Punta_del_Este.JPG",
+    "trang": "https://commons.wikimedia.org/wiki/File:Suzuki_Ciaz_2015_in_Punta_del_Este.JPG",
+    "ten_file": "Suzuki Ciaz 2015 in Punta del Este.JPG",
+    "tac_gia": "NaBUru38",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

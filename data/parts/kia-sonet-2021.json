@@ -1,0 +1,66 @@
+{
+  "id": "kia-sonet-2021",
+  "hang": "Kia",
+  "ten": "Sonet",
+  "doi": "2021–nay",
+  "the_he": null,
+  "kieu": "SUV cỡ A",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1498,
+      "cong_suat": "113 mã lực",
+      "momen": "144 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.5 MT, 1.5 Deluxe, 1.5 Luxury, 1.5 Premium"
+    }
+  ],
+  "hop_so": [
+    "6MT",
+    "CVT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 45,
+  "lop": [
+    "215/60R16"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Động cơ Smartstream 1.5L, 113 mã lực và 144 Nm (Doanh Nhân Plus, MyTour). Dung tích 1498 cc theo ZigWheels. Bản MT được xác nhận ở đời 2021, chưa xác minh 2022 trở đi. Bài VTC (25/01/2026) gọi hộp số là 'tự động 4 cấp', trái với CVT ở các nguồn khác.",
+  "nguon": [
+    "https://doanhnhanplus.vn/kia-sonet-2021-mo-ra-phan-khuc-a-suv-tai-thi-truong-o-to-viet-nam-571538.html",
+    "https://mytour.vn/vi/blog/bai-viet/kia-sonet-luxury-gia-ban-and-thong-so-ky-thuat-moi-hoan-toan.html",
+    "https://www.zigwheels.vn/en/new-cars/kia/sonet/deluxe?amp=1",
+    "https://vtcnews.vn/bang-gia-xe-kia-sonet-moi-nhat-thang-1-2026-ar999998.html"
+  ],
+  "chua_xac_minh": [
+    "ma",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "hop_so (bản MT từ 2022 trở đi)",
+    "dau_may",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "the_he",
+    "doi (năm kết thúc)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2022_Kia_Sonet_GLS_1.5AT_red_and_black_front_view_in_Brunei.jpg/960px-2022_Kia_Sonet_GLS_1.5AT_red_and_black_front_view_in_Brunei.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2022_Kia_Sonet_GLS_1.5AT_red_and_black_front_view_in_Brunei.jpg",
+    "ten_file": "2022 Kia Sonet GLS 1.5AT red and black front view in Brunei.jpg",
+    "tac_gia": "AIMHO'S REBELLION 8490s",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

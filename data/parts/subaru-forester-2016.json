@@ -1,0 +1,80 @@
+{
+  "id": "subaru-forester-2016",
+  "hang": "Subaru",
+  "ten": "Forester",
+  "doi": "2016–chưa rõ",
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": "Nhập khẩu Nhật Bản",
+  "dong_co": [
+    {
+      "ma": "FA20F",
+      "dung_tich_cc": null,
+      "cong_suat": "241 mã lực tại 5.600 vòng/phút",
+      "momen": "350 Nm",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0XT (AWD)"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": "150 mã lực",
+      "momen": "198 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0i-L (AWD)"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": "4 bánh toàn thời gian",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [
+    "2019 (tháng 3): công tắc đèn phanh bị dung dịch có silicone làm hỏng, Forester sản xuất 2014–2016 (đợt do Subaru Nhật thông báo, thị trường VN cũng bị ảnh hưởng).",
+    "2019 (tháng 10): đai ốc ống xả trước có thể siết chưa đủ lực, Forester 2.0L sản xuất 2015–2018, 168 xe tại VN; MIV kiểm tra và thay cụm ống xả nếu lỏng, miễn phí."
+  ],
+  "ghi_chu": "Bản bán chính thức tại VN (VnExpress và Autopro, 2016): 2.0i-L hút khí tự nhiên 150 mã lực, 198 Nm, và 2.0XT tăng áp 241 mã lực, 350 Nm; cả hai nhập khẩu từ Nhật Bản, AWD, hộp số CVT. Mã FA20F của 2.0XT theo Wikipedia (Subaru FA engine). Mã máy 2.0i-L, dung tích cc, lốp, bình xăng và dầu máy chưa có nguồn đã đọc. Đời (SJ hoặc khác) và năm bắt đầu, kết thúc bán chưa xác định trên nguồn.",
+  "nguon": [
+    "https://vietnamfinance.vn/subaru-forester-ban-tai-thi-truong-viet-nam-tung-bi-khach-hang-phan-anh-loi-gi-d85425.html",
+    "https://vietnamfinance.vn/subaru-forester-tai-viet-nam-tung-bi-trieu-hoi-do-nhung-loi-gi-d53012.html",
+    "https://vnexpress.net/oto-xe-may/subaru-forester-2016-dau-tien-ve-viet-nam-gia-tu-1-4-ty-dong-3376229.html",
+    "https://autopro.com.vn/trong-nuoc/subaru-forester-2-0xt-2016-cap-ben-viet-nam-gia-tu-1-67-ty-dong-20160311141858574.chn",
+    "https://vnexpress.net/subaru-forester-2016-chao-dong-nam-a-3372658.html",
+    "https://en.wikipedia.org/wiki/Subaru_FA_engine"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "kieu",
+    "doi",
+    "dong_co[0].ma (FA20F theo Wikipedia)",
+    "dong_co[1].ma",
+    "dong_co.dung_tich_cc",
+    "dong_co[0].phun_xang (theo tên DIT)",
+    "dong_co[1].phun_xang",
+    "dong_co.dan_dong_cam",
+    "hop_so (CVT theo báo, chưa có brochure hãng)",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "benh",
+    "trieu_hoi (chưa đủ)"
+  ],
+  "anh": null
+}

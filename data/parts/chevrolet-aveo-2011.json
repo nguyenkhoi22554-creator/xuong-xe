@@ -1,0 +1,84 @@
+{
+  "id": "chevrolet-aveo-2011",
+  "hang": "Chevrolet",
+  "ten": "Aveo",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": "128 Nm tại 3.000 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.5MT, 1.5AT"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "4AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Khớp cầu (ball joint) bị lỗi, có thể nứt khi đang lái và làm người lái mất khả năng điều khiển hướng xe (đã triệu hồi năm 2016, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2016 (đợt 1, công bố khoảng 03/2016, theo DTiNews): 565 xe Aveo sản xuất 27/07–04/12/2015, lỗi khớp cầu; kiểm tra và thay khớp cầu khoảng 2 giờ/xe, hoàn thành 09/2016.",
+    "2016 (đợt 2, bài báo 13/09/2016; thực hiện 15/08/2016–15/02/2017): 1.240 xe Aveo sản xuất tại Việt Nam 01/07/2015–20/04/2016 (tiêu đề ghi 1.300); khớp cầu có thể nứt khi lái; kiểm tra và thay khớp cầu miễn phí, khoảng 4,2 giờ/xe tại đại lý GM Việt Nam."
+  ],
+  "ghi_chu": "Bản 1.5 SOHC MPI: VnExpress (17/9/2013) ghi 84 hp, VietNamNet (30/12/2013) ghi 86 hp; cả hai là bài đánh giá năm 2013 và không ghi đời 2011, nên để trống công suất. Entry động cơ thứ hai (1.4) chưa có nguồn Việt Nam nên để trống. Dung tích, dẫn động, dầu, lốp chưa có nguồn.",
+  "nguon": [
+    "https://dtinews.dantri.com.vn/print/20160913104134080.htm",
+    "https://en.vietstock.vn/2016/09/gm-recalls-1300-chevrolet-aveos-in-vietnam-970-243201.htm",
+    "https://vnexpress.net/chevrolet-aveo-tuyen-chien-voi-honda-city-2880410.html",
+    "https://infonet.vietnamnet.vn/chevrolet-aveo-xe-gia-re-khong-cau-ky-cho-nguoi-moi-lai-117149.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "dong_co.cong_suat"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/FSO_Chevrolet_Aveo_II_Sedan_front_-_PSM_2009.jpg/960px-FSO_Chevrolet_Aveo_II_Sedan_front_-_PSM_2009.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:FSO_Chevrolet_Aveo_II_Sedan_front_-_PSM_2009.jpg",
+    "ten_file": "FSO Chevrolet Aveo II Sedan front - PSM 2009.jpg",
+    "tac_gia": "Michge",
+    "giay_phep": "CC BY-SA 3.0"
+  }
+}

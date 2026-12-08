@@ -1,0 +1,79 @@
+{
+  "id": "mazda-3-2015",
+  "hang": "Mazda",
+  "ten": "Mazda3",
+  "doi": "2015–2019",
+  "the_he": "BM (thế hệ 3, có bản facelift 2017)",
+  "kieu": "Sedan hạng C (có Hatchback)",
+  "xuat_xu": "Lắp ráp trong nước (VinaMazda)",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1496,
+      "cong_suat": "110 mã lực tại 6.000 vòng/phút",
+      "momen": "144 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.5 (sedan và hatchback, facelift 2017)"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 1998,
+      "cong_suat": "153 mã lực tại 6.000 vòng/phút",
+      "momen": "200 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 (sedan, facelift 2017)"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": "2.0: 4,2 L có thay lọc (sổ tay Mỹ 2017); 1.5: chưa xác minh"
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [
+    "Đèn báo lỗi động cơ (check engine) sáng trên bản 1.5L, đã phải triệu hồi 10.100 xe tại VN năm 2016 (xem trieu_hoi).",
+    "Bơm nhiên liệu trong bình lỗi, có thể làm xe rung giật, khó nổ hoặc chết máy; đợt triệu hồi 2021 gồm xe Mazda3 sản xuất 10/2017–12/2019."
+  ],
+  "trieu_hoi": [
+    "2016 (tháng 6): VinaMazda triệu hồi 10.100 xe Mazda3 1.5L (7.740 sedan, 2.360 hatchback, sản xuất từ 09/12/2014) do đèn báo lỗi động cơ.",
+    "2016 (từ 16/11): triệu hồi 16.038 xe Mazda3 1.5L và 2.0L để cập nhật phần mềm điều khiển túi khí bên hông.",
+    "2021: THACO triệu hồi 61.517 xe Mazda (trong đó có Mazda3 sản xuất 10/2017–12/2019) để thay bơm nhiên liệu áp suất thấp."
+  ],
+  "ghi_chu": "Thông số 1.5 và 2.0 theo bài đánh giá Mazda3 2017 (bản facelift) trên oto.com.vn; đời 2015–2016 trước facelift chưa có nguồn VN. Sedan và hatchback dùng chung động cơ 1.5. Mã động cơ, kiểu phun và dẫn động cam chưa có nguồn; lốp, bình xăng và xăng để trống vì nguồn không ghi.",
+  "nguon": [
+    "https://www.mazdausa.com/static/manuals/2017/mazda3/contents/10020104.html",
+    "https://viettimes.vn/trieu-hoi-toan-bo-10100-xe-mazda-3-tai-viet-nam-post29164.html",
+    "https://viettimes.vn/trieu-hoi-hon-16000-xe-mazda-3-tai-viet-nam-post41151.html",
+    "https://news.tuoitre.vn/vietnams-thaco-recalls-over-61000-mazda-cars-over-faulty-fuel-pumps-10361056.htm",
+    "https://oto.com.vn/danh-gia-xe/mazda-3-2017-aaid581"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "dong_co",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Mazda_Mazda3_2014_%2814249083093%29.jpg/960px-Mazda_Mazda3_2014_%2814249083093%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Mazda_Mazda3_2014_(14249083093).jpg",
+    "ten_file": "Mazda Mazda3 2014 (14249083093).jpg",
+    "tac_gia": "Kārlis Dambrāns",
+    "giay_phep": "CC BY 2.0"
+  }
+}

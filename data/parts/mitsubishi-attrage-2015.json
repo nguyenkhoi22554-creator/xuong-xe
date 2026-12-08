@@ -1,0 +1,67 @@
+{
+  "id": "mitsubishi-attrage-2015",
+  "hang": "Mitsubishi",
+  "ten": "Attrage",
+  "doi": "2015–2025",
+  "the_he": "A10 (facelift 2019–2020)",
+  "kieu": "Sedan cỡ nhỏ",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "3A92",
+      "dung_tich_cc": 1193,
+      "cong_suat": "78 mã lực (57 kW) tại 6.000 vòng/phút",
+      "momen": "100 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Xích",
+      "phien_ban": "1.2 MT, 1.2 CVT Premium (theo hãng VN hiện tại)"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "CVT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 42,
+  "lop": [
+    "175/65R14",
+    "185/55R15"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Theo auto-data, đời 2015 thuộc A10 (2013–2019, facelift 2019); động cơ 3A92 và hộp số không đổi nên gộp một mục. Trang hãng VN (mitsubishi-motors.com.vn/en/attrage) ghi 78 PS, 100 Nm, 1.193 cc và bình 42 L; trang này ghi MT là 5 cấp nhưng phần mô tả bản MT lại ghi CVT, nên chưa chốt. Lốp 185/55R15 theo hãng (đời hiện tại); 175/65R14 theo auto-data, chưa rõ bản nào. Dây cam xích theo AutoPadre (động cơ 1.2 3 xi-lanh, 2014–2024; ghi 'trọn đời' nhưng khuyên kiểm tra định kỳ). Chưa tìm thấy triệu hồi tại VN và chưa có lỗi nào được nhiều chủ xe ghi nhận trong nguồn đã tra cứu.",
+  "nguon": [
+    "https://www.auto-data.net/en/mitsubishi-attrage-a10-1.2-mivec-78hp-cvt-48479",
+    "https://www.autopadre.com/belt-or-chain/mitsubishi-mirage",
+    "https://mitsubishi-motors.com.vn/en/attrage"
+  ],
+  "chua_xac_minh": [
+    "kieu",
+    "xuat_xu",
+    "dong_co.phun_xang",
+    "dong_co.phien_ban",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/2019_Mitsubishi_Attrage_GTS-LTD.jpg/960px-2019_Mitsubishi_Attrage_GTS-LTD.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2019_Mitsubishi_Attrage_GTS-LTD.jpg",
+    "ten_file": "2019 Mitsubishi Attrage GTS-LTD.jpg",
+    "tac_gia": "Chanokchon",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

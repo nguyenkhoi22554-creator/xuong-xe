@@ -1,0 +1,68 @@
+{
+  "id": "hyundai-santa-fe-2012",
+  "hang": "Hyundai",
+  "ten": "Santa Fe",
+  "doi": "2012–2018",
+  "the_he": "Thế hệ 3",
+  "kieu": "SUV (phân khúc chưa xác minh)",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "2.4 L (tên động cơ chưa ghi)",
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Đời 3 ra mắt VN 12/2012 qua Hyundai Thành Công. Bài ghi máy xăng 2.4L (đời 2013) nhưng không ghi tên và công suất. Năm 2019 nâng cấp lên Theta II 2.4 GDi (xem hyundai-santa-fe-2019). Bản dầu 2.2 không đưa vào file này.",
+  "nguon": [
+    "https://www.danhgiaxe.com/cac-doi-xe-hyundai-santafe-lich-su-hinh-thanh-cac-the-he-tren-the-gioi-va-viet-nam-31151"
+  ],
+  "chua_xac_minh": [
+    "doi (năm kết thúc 2018 chưa có nguồn)",
+    "kieu (phân khúc chưa có nguồn)",
+    "xuat_xu",
+    "dong_co.ma (tên động cơ 2.4L chưa rõ)",
+    "dong_co.dung_tich_cc",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Additional_Controls_-_2014_Hyundai_Santa_Fe_Limited_%2816277731801%29.jpg/960px-Additional_Controls_-_2014_Hyundai_Santa_Fe_Limited_%2816277731801%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Additional_Controls_-_2014_Hyundai_Santa_Fe_Limited_(16277731801).jpg",
+    "ten_file": "Additional Controls - 2014 Hyundai Santa Fe Limited (16277731801).jpg",
+    "tac_gia": "Michael Sheehan",
+    "giay_phep": "CC BY 2.0"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "kia-sorento-2015",
+  "hang": "Kia",
+  "ten": "Sorento",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "Theta II 2.4L",
+      "dung_tich_cc": null,
+      "cong_suat": "174 mã lực tại 6.000 vòng/phút",
+      "momen": "227 Nm tại 3.750 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản dầu 2.2 CRDi đã loại theo phạm vi xăng. Bài Doanh Nhân Plus (khoảng 2019) nói Sorento bán tại VN dùng phun đa điểm (MPI), khác với bản GDI trong đợt triệu hồi Theta II ở Mỹ. Năm bắt đầu và kết thúc tại VN chưa rõ. Không tìm thấy triệu hồi tại VN; chưa đối chiếu được Cục Đăng kiểm. Công suất xăng 174 mã lực theo Thanh Nien; một số nguồn ghi 188 mã lực cho Theta II đời mới hơn, chưa xác minh cho đời 2015.",
+  "nguon": [
+    "https://doanhnhanplus.vn/truong-hai-va-hyundai-thanh-cong-xe-o-viet-nam-khong-co-nguy-co-chay-416690.html",
+    "https://thanhnien.vn/kia-sorento-doi-2015-xe-7-cho-gia-700-trieu-dong-con-lai-gi-1851269368.htm"
+  ],
+  "chua_xac_minh": [
+    "dong_co.dung_tich_cc",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "doi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/2007-2008_Kia_Sorento_%28BL%29_EX-L_CRDi_01.jpg/960px-2007-2008_Kia_Sorento_%28BL%29_EX-L_CRDi_01.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2007-2008_Kia_Sorento_(BL)_EX-L_CRDi_01.jpg",
+    "ten_file": "2007-2008 Kia Sorento (BL) EX-L CRDi 01.jpg",
+    "tac_gia": "OSX",
+    "giay_phep": "Public domain"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "honda-hr-v-2022",
+  "hang": "Honda",
+  "ten": "HR-V",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": "Nhập khẩu Thái Lan",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1498,
+      "cong_suat": "119 mã lực tại 6.600 vòng/phút (89 kW)",
+      "momen": "145 Nm tại 4.300 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "G, L"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 1498,
+      "cong_suat": "Động cơ xăng 105 mã lực tại 6.000–6.400 vòng/phút (78 kW); mô-tơ điện 129 mã lực tại 4.000–8.000 vòng/phút (96 kW)",
+      "momen": "Động cơ xăng 127 Nm tại 4.500–5.000 vòng/phút; mô-tơ điện 253 Nm tại 0–3.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": true,
+      "dan_dong_cam": null,
+      "phien_ban": "e:HEV RS"
+    }
+  ],
+  "hop_so": [
+    "CVT",
+    "E-CVT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 40,
+  "lop": [
+    "215/60R17 (G, L)",
+    "225/50R18 (e:HEV RS)"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Mối hàn thanh trượt ghế lái có thể làm ghế không khóa đúng vị trí khi va chạm (đã triệu hồi 2022, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "10/2022: 208 xe HR-V L và RS sản xuất 2022, nhập Thái Lan, mối hàn thanh trượt ghế lái; HVN thay khung đệm ghế miễn phí (Tuổi Trẻ, 05/10/2022)."
+  ],
+  "ghi_chu": "Số liệu G, L và e:HEV RS theo trang Honda Việt Nam (chi-tiet/21). Bản tăng áp L15C1 (L, RS 2022) không có trên trang này nên để trống. Trang không ghi mã động cơ, kiểu phun, dẫn động cam, dầu, octane hay áp suất lốp; các mục này chưa có nguồn.",
+  "nguon": [
+    "https://www.honda.com.vn/o-to/chi-tiet/21",
+    "https://tuoitre.vn/saigontimes/trieu-hoi-hon-400-xe-civic-va-hr-v-san-xuat-nam-2022/"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "dong_co[1]",
+    "dong_co.ma",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "ap_lop"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2015_Honda_HR-V.jpg/960px-2015_Honda_HR-V.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2015_Honda_HR-V.jpg",
+    "ten_file": "2015 Honda HR-V.jpg",
+    "tac_gia": "Jacek Halicki",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

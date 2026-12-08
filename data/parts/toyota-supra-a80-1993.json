@@ -1,0 +1,82 @@
+{
+  "id": "toyota-supra-a80-1993",
+  "nhom": "jdm",
+  "hang": "Toyota",
+  "ten": "Supra (A80)",
+  "doi": "1993–2002",
+  "the_he": "A80 (JZA80)",
+  "kieu": "Coupé thể thao 2 cửa",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "2JZ-GTE",
+      "dung_tich_cc": 2997,
+      "cong_suat": "280 PS (206 kW) tại 5.600 vòng/phút",
+      "momen": "44,0 kgf·m (431,5 N·m) tại 3.600 vòng/phút (1993–1997); 46,0 kgf·m (451,1 N·m) tại 3.600 vòng/phút (8/1997–8/1999)",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "RZ, GZ, GZ Aero Top"
+    },
+    {
+      "ma": "2JZ-GE",
+      "dung_tich_cc": 2997,
+      "cong_suat": "225 PS (165 kW) tại 6.000 vòng/phút",
+      "momen": "29,0 kgf·m (284,4 N·m) tại 4.800 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "SZ, SZ Aero Top"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "6MT",
+    "4AT"
+  ],
+  "dan_dong": "Cầu sau",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng không chì cao cấp (premium), theo catalogue Toyota",
+  "binh_xang_l": 70,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Catalogue Toyota đã xác minh các giai đoạn 5/1993–8/1994, 4/1996–8/1997 và 8/1997–8/1999; chưa có catalogue cho 1999–2002, năm kết thúc 2002 lấy theo đề bài. Mô-men 2JZ-GTE tăng từ 44,0 lên 46,0 kgf·m từ 8/1997, mã và công suất giữ nguyên. Bản 2JZ-GTE (RZ, GZ) và 2JZ-GE (SZ) cùng bán trong 1993–1994 nên gộp một mục. Hộp số: RZ có 6MT hoặc 4AT ECT-iS; GZ và GZ Aero Top 4AT ECT-iS; SZ có 5MT hoặc 4AT ECT-S; SZ Aero Top 4AT ECT-S. Mâm 16 inch là tiêu chuẩn nhưng catalogue không ghi cỡ lốp. Dây đai cam dựa trên blog bảo dưỡng của chủ xe (nguồn thứ cấp). Chưa thấy lỗi lặp lại ở nhiều nguồn độc lập nên để trống mục benh. Tìm kiếm chưa thấy đợt triệu hồi MLIT cho A80 nhưng chưa tra cứu theo khung xe.",
+  "nguon": [
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SUPRA/199305/1000910/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SUPRA/199305/1000907/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SUPRA/199305/1000913/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SUPRA/199305/1000917/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SUPRA/199305/1000916/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SUPRA/199305/1000918/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SUPRA/199305/1000911/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SUPRA/199305/1001011/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SUPRA/199305/1000971/",
+    "https://minkara.carview.co.jp/userid/637710/car/543570/2449454/note.aspx"
+  ],
+  "chua_xac_minh": [
+    "doi (năm kết thúc 2002 chưa có catalogue)",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/1993_Toyota_Supra_RZ.jpg/960px-1993_Toyota_Supra_RZ.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:1993_Toyota_Supra_RZ.jpg",
+    "ten_file": "1993 Toyota Supra RZ.jpg",
+    "tac_gia": "TTTNIS",
+    "giay_phep": "CC0"
+  }
+}

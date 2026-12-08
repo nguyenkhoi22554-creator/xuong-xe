@@ -1,0 +1,64 @@
+{
+  "id": "hyundai-creta-2022",
+  "hang": "Hyundai",
+  "ten": "Creta",
+  "doi": "2022–nay",
+  "the_he": null,
+  "kieu": "Crossover (phân khúc chưa xác minh)",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": "SmartStream G1.5",
+      "dung_tich_cc": 1497,
+      "cong_suat": "113 mã lực tại 6.300 vòng/phút",
+      "momen": "144 Nm tại 4.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.5 Tiêu chuẩn, 1.5 Đặc biệt"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 40,
+  "lop": [
+    "215/60R17"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Hai bài VnExpress (đều ghi 1.497 cc, 144 Nm) cùng ghi 113 mã lực. Một số bài khác ghi 115 PS, chưa đối chiếu được; tạm dùng 113. Bản Cao cấp chưa đối chiếu.",
+  "nguon": [
+    "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-creta-2022-1-5-tieu-chuan-469",
+    "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-creta-2022-1-5-dac-biet-470"
+  ],
+  "chua_xac_minh": [
+    "the_he (mã khung không có trong bài)",
+    "kieu (phân khúc chưa có nguồn)",
+    "dong_co.phun_xang",
+    "dong_co.cong_suat (115 PS hay 113 mã lực, chưa đối chiếu)",
+    "dong_co.dan_dong_cam",
+    "phien_ban (bản Cao cấp chưa đối chiếu)",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh (không tìm được nguồn đủ tin cậy)",
+    "trieu_hoi (không tìm thấy trong nguồn đã đọc)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2022_Hyundai_Creta_%28SU2%29_1.5AT_grey_interior_view_in_Brunei.jpg/960px-2022_Hyundai_Creta_%28SU2%29_1.5AT_grey_interior_view_in_Brunei.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Creta_(SU2)_1.5AT_grey_interior_view_in_Brunei.jpg",
+    "ten_file": "2022 Hyundai Creta (SU2) 1.5AT grey interior view in Brunei.jpg",
+    "tac_gia": "AIMHO'S REBELLION 8490s",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

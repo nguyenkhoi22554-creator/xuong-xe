@@ -1,0 +1,65 @@
+{
+  "id": "kia-optima-2015",
+  "hang": "Kia",
+  "ten": "Optima",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Chưa tìm được nguồn xác nhận cho đời 2015 nên thông số để trống. Đời 2016 trở đi xem kia-optima-2016.",
+  "nguon": [],
+  "chua_xac_minh": [
+    "ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "hop_so",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu"
+  ],
+  "anh": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/2004_Kia_Optima.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2004_Kia_Optima.jpg",
+    "ten_file": "2004 Kia Optima.jpg",
+    "tac_gia": "",
+    "giay_phep": "CC BY-SA 3.0"
+  }
+}

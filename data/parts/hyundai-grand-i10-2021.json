@@ -1,0 +1,70 @@
+{
+  "id": "hyundai-grand-i10-2021",
+  "hang": "Hyundai",
+  "ten": "Grand i10",
+  "doi": "2021–nay",
+  "the_he": null,
+  "kieu": "Hatchback hạng A và Sedan hạng A",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": "Kappa 1.2 MPi",
+      "dung_tich_cc": 1197,
+      "cong_suat": "83 mã lực tại 6.000 vòng/phút",
+      "momen": "114 Nm tại 4.000 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.2 MT Tiêu chuẩn, 1.2 AT Tiêu chuẩn, 1.2 AT"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "4AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 37,
+  "lop": [
+    "165/70R14",
+    "175/60R15"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Hộp số sàn khó vào số lùi, có tiếng 'kẹt kẹt' từ gầm xe, thường phải thử lại lần hai (phản ánh của người dùng)."
+  ],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản 2021 và bản 2024 (thiết kế và trang bị đổi nhẹ) cùng số liệu động cơ nên gộp một đời. Năm bắt đầu có thể sớm hơn 2021, chưa xác minh. Bảng giá ghi '1.2 AT Tiêu chuẩn' và '1.2 AT' lẫn lộn, chưa biết bản nào là MT.",
+  "nguon": [
+    "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-i10-2021-1-2-at-79",
+    "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-i10-2024-1-2-mt-tieu-chuan-77",
+    "https://oto.com.vn/thi-truong-o-to/thong-so-ky-thuat-xe-hyundai-grand-i10-2024-articleid-re70d9x",
+    "https://www.danhgiaxe.com/cac-loi-thuong-gap-tren-hyundai-grand-i10-28606"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "doi (năm bắt đầu)",
+    "dong_co.ma (chỉ có tên Kappa 1.2 MPi, chưa có mã động cơ)",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "lop (chưa tách theo bản)",
+    "trieu_hoi (chưa rà soát triệu hồi đời này)",
+    "benh (mới có 1 lỗi đủ nguồn)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Hyundai_Grand_i10_1.2_GL_Sedan_2020.jpg/960px-Hyundai_Grand_i10_1.2_GL_Sedan_2020.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Hyundai_Grand_i10_1.2_GL_Sedan_2020.jpg",
+    "ten_file": "Hyundai Grand i10 1.2 GL Sedan 2020.jpg",
+    "tac_gia": "RL GNZLZ",
+    "giay_phep": "CC BY-SA 2.0"
+  }
+}

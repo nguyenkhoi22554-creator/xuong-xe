@@ -1,0 +1,73 @@
+{
+  "id": "toyota-corolla-altis-2014",
+  "hang": "Toyota",
+  "ten": "Corolla Altis",
+  "doi": null,
+  "the_he": null,
+  "kieu": "Sedan hạng C",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1798,
+      "cong_suat": "138 mã lực tại 6.400 vòng/phút (Doanh Nhân Plus 2014, bản 1.8)",
+      "momen": "173 Nm tại 4.000 vòng/phút (Doanh Nhân Plus 2014, bản 1.8)",
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.8G số sàn, 1.8G CVT"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 1987,
+      "cong_suat": "143 mã lực tại 6.200 vòng/phút (Doanh Nhân Plus 2014, bản 2.0)",
+      "momen": "187 Nm tại 3.600 vòng/phút (Doanh Nhân Plus 2014, bản 2.0)",
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0V CVT-i"
+    }
+  ],
+  "hop_so": [
+    "CVT",
+    "5MT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "RON 95 trở lên (Doanh Nhân Plus 2014)",
+  "binh_xang_l": null,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [
+    "2018: 16 xe Corolla Altis sản xuất 11–12/08/2017 do cụm giảm xóc sau lắp xoay sai vị trí (có thể va chạm chi tiết lân cận, gây tiếng ồn); thời hạn đến 15/03/2019 (VOV)."
+  ],
+  "ghi_chu": "Doanh Nhân Plus (23/09/2014) ghi ra mắt VN 09/2014 với 3 bản: 2.0V CVT-i, 1.8G CVT và 1.8G số sàn. Bài ghi số sàn 6 cấp trong phần mô tả nhưng 5 cấp trong bảng thông số; ghi theo bảng. Mã động cơ không có trong nguồn đã đọc nên để trống. Năm ngừng bán đời này chưa xác minh.",
+  "nguon": [
+    "https://doanhnhanplus.vn/corolla-altis-2014-tai-thi-truong-viet-nam-119098.html",
+    "https://english.vov.vn/en/economy/toyota-vietnam-recalls-corolla-altis-over-faulty-rear-shock-absorber-370887.vov",
+    "https://en.wikipedia.org/wiki/Toyota_ZR_engine"
+  ],
+  "chua_xac_minh": [
+    "doi (năm kết thúc)",
+    "the_he",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.tang_ap",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "hop_so (6 hay 5 cấp số sàn)",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh"
+  ],
+  "anh": null
+}

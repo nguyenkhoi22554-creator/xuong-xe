@@ -1,0 +1,63 @@
+{
+  "id": "vinfast-fadil-2018",
+  "hang": "VinFast",
+  "ten": "Fadil",
+  "doi": null,
+  "the_he": null,
+  "kieu": "Hatchback, 5 chỗ",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1399,
+      "cong_suat": "98 mã lực",
+      "momen": "128 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Tiêu chuẩn, Nâng cao, Cao cấp (1.4 CVT)"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 32,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Trang VinFast ghi kích thước 3676 x 1632 x 1495 mm, chiều dài cơ sở 2385 mm, gầm 150 mm, bình xăng 32 L, động cơ 1.4 L, 98 mã lực, 128 Nm, CVT, dẫn động cầu trước. Không tìm thấy đợt triệu hồi nào của Fadil tại Việt Nam trong các nguồn đã tra. Ngày 29/06/2019 VinFast công bố bổ sung miễn phí ốp chắn bùn sau cho xe đã bán và xe sắp xuất xưởng; đây không phải triệu hồi.",
+  "nguon": [
+    "https://shop.vinfastauto.com/vn_en/car-fadil.html",
+    "https://vnbusiness.vn/vinfast-bo-sung-op-chan-bun-mien-phi-cho-xe-fadil.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "xuat_xu",
+    "dong_co[0].ma",
+    "dong_co[0].phun_xang",
+    "dong_co[0].dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2020_VinFast_Fadil_interior_%28Vietnam%29.png/960px-2020_VinFast_Fadil_interior_%28Vietnam%29.png",
+    "trang": "https://commons.wikimedia.org/wiki/File:2020_VinFast_Fadil_interior_(Vietnam).png",
+    "ten_file": "2020 VinFast Fadil interior (Vietnam).png",
+    "tac_gia": "Autovietnam",
+    "giay_phep": "CC BY 3.0"
+  }
+}

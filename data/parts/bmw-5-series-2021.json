@@ -1,0 +1,70 @@
+{
+  "id": "bmw-5-series-2021",
+  "hang": "BMW",
+  "ten": "5 Series",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "520i Luxury, 520i M Sport"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "530i M Sport"
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": null,
+  "ghi_chu": "Dầu: chưa xác minh bằng sách hướng dẫn BMW; nguồn phụ tùng ghi LL-17 FE+ 0W-20 cho B48, cần đối chiếu. Thông số động cơ, hộp số, bình xăng, lốp chưa có nguồn chính thức để đối chiếu nên để trống. Số năm bán ở VN 2021–2024 chưa xác minh.",
+  "nguon": [],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "hop_so",
+    "dan_dong",
+    "xang",
+    "binh_xang_l",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

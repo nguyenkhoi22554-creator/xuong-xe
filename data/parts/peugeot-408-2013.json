@@ -1,0 +1,66 @@
+{
+  "id": "peugeot-408-2013",
+  "hang": "Peugeot",
+  "ten": "408",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": "139 mã lực tại 6.000 vòng/phút",
+      "momen": "200 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 (bản duy nhất khi lắp ráp tại VN)"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": null,
+  "ghi_chu": "Thông số 2.0 I4 DOHC, 139 mã lực, 200 Nm và hộp số tự động 6 cấp theo VnExpress (bài 20/12/2013), xe lắp ráp tại VN (THACO). Chưa tìm được dung tích cc chính xác, mã động cơ, phun xăng, dẫn động, bình xăng, lốp, dầu nhớt cho đời này trên nguồn đã mở; tương tự không ghi tăng áp. Năm kết thúc bán chưa rõ. Không tìm được triệu hồi cho Peugeot 408 tại VN. Thế hệ 2023 nằm trong file peugeot-408-2023.json.",
+  "nguon": [
+    "https://vnexpress.net/oto-xe-may/peugeot-408-tham-vong-kieu-phap-o-viet-nam-2926345.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "dan_dong",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "benh",
+    "trieu_hoi",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.phun_xang",
+    "dong_co.tang_ap",
+    "dong_co.dan_dong_cam"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Peugeot_408_02_China_2012-04-15.JPG/960px-Peugeot_408_02_China_2012-04-15.JPG",
+    "trang": "https://commons.wikimedia.org/wiki/File:Peugeot_408_02_China_2012-04-15.JPG",
+    "ten_file": "Peugeot 408 02 China 2012-04-15.JPG",
+    "tac_gia": "Navigator84",
+    "giay_phep": "CC BY-SA 3.0"
+  }
+}

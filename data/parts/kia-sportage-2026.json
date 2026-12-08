@@ -1,0 +1,75 @@
+{
+  "id": "kia-sportage-2026",
+  "hang": "Kia",
+  "ten": "Sportage",
+  "doi": "2026–nay",
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1999,
+      "cong_suat": "154 mã lực",
+      "momen": "192 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Deluxe 2.0G, Luxury 2.0G, Premium 2.0G"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 1591,
+      "cong_suat": "178 mã lực",
+      "momen": "265 Nm",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Signature 1.6T AWD"
+    }
+  ],
+  "hop_so": [
+    "6AT",
+    "7DCT"
+  ],
+  "dan_dong": "Cầu trước / AWD tùy bản",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Thông số theo bài baolamdong.vn 2026: 2.0G cầu trước 6AT, 1.6T AWD 7DCT. Bài này ghi chưa có biến thể hybrid nên bản HEV đã bỏ khỏi mục. Bản diesel đã loại theo phạm vi. Bình xăng, lốp (bài không ghi cỡ lốp) và mã động cơ chưa xác minh.",
+  "nguon": [
+    "https://baolamdong.vn/kia-sportage-2026-danh-gia-chi-tiet-cuv-han-quoc-giau-cong-nghe-uu-dai-50-trieu-dong-455803.html"
+  ],
+  "chua_xac_minh": [
+    "ma (cả hai động cơ)",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.dung_tich_cc (cc theo liter)",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "the_he",
+    "kieu",
+    "xuat_xu"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/2025_Kia_Sportage_%28NQ5%29_Automesse_Ludwigsburg_2025_DSC_2539.jpg/960px-2025_Kia_Sportage_%28NQ5%29_Automesse_Ludwigsburg_2025_DSC_2539.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2025_Kia_Sportage_(NQ5)_Automesse_Ludwigsburg_2025_DSC_2539.jpg",
+    "ten_file": "2025 Kia Sportage (NQ5) Automesse Ludwigsburg 2025 DSC 2539.jpg",
+    "tac_gia": "Alexander Migl",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

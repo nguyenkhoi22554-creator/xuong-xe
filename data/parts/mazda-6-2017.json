@@ -1,0 +1,74 @@
+{
+  "id": "mazda-6-2017",
+  "hang": "Mazda",
+  "ten": "Mazda6",
+  "doi": "2017–nay",
+  "the_he": "GJ1/GL (thế hệ 3)",
+  "kieu": "Sedan hạng D",
+  "xuat_xu": "Lắp ráp trong nước (THACO, từ 01/2017)",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1998,
+      "cong_suat": "153 mã lực tại 6.000 vòng/phút",
+      "momen": "200 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 Deluxe, 2.0 Luxury, 2.0 Premium"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 2488,
+      "cong_suat": "185 mã lực tại 5.700 vòng/phút",
+      "momen": "250 Nm tại 3.250 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.5 Premium (2019); 2.5 Signature Premium (2024)"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": "2.5: 5W-30 (sổ tay bản ngoài Mỹ/Canada; bản Mỹ/Canada ghi 0W-20)",
+    "dung_tich": "2.5: 4,5 L có thay lọc; 2.0: chưa xác minh"
+  },
+  "xang": null,
+  "binh_xang_l": 62,
+  "lop": [
+    "225/55R17",
+    "225/45R19"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Bơm nhiên liệu trong bình lỗi, có thể làm xe rung giật, khó nổ hoặc chết máy; đợt triệu hồi 2021 gồm Mazda6 sản xuất 10/2017–12/2019 (xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2021: THACO triệu hồi 61.517 xe Mazda (có Mazda6 sản xuất 10/2017–12/2019) để thay bơm nhiên liệu áp suất thấp. Một bản báo tiếng Anh ghi nhóm 2019 chỉ có CX-8, không khớp bản tin Tuổi Trẻ."
+  ],
+  "ghi_chu": "Hai động cơ: 2.0 (153 mã lực) và 2.5 (185 mã lực). Zigwheels ghi bản 2.0 phun đa điểm (MPFI), chưa đối chiếu với hãng nên để null. Một nguồn ghi năm bắt đầu thế hệ là 2012 nhưng cũng ghi thế hệ 3 từ 2017, nên dùng năm 2017 theo mytour. Mã động cơ không có trên trang hãng nên để null. Trang chủ mazdamotors.vn không liệt kê Mazda6, nên thông số chưa đối chiếu với hãng; cần kiểm tra còn bán tại VN không. Đời 2024 có thêm bản 2.0 Premium GTCCC và 2.5 Signature Premium; chưa xác minh động cơ có đổi không. Lốp: zigwheels ghi 255/55R17, có thể là lỗi in; chưa gắn lốp với bản nào. Sổ tay Mỹ 2018 ghi 0W-20 cho Mỹ/Canada và 5W-30 cho khu vực khác.",
+  "nguon": [
+    "https://zigwheels.vn/new-cars/mazda/6/specifications",
+    "https://www.mazdausa.com/static/manuals/2018/mazda6/contents/10020104.html",
+    "https://www.mazdausa.com/static/manuals/2018/mazda6/contents/07030402.html",
+    "https://news.tuoitre.vn/vietnams-thaco-recalls-over-61000-mazda-cars-over-faulty-fuel-pumps-10361056.htm",
+    "https://mytour.vn/vi/blog/bai-viet/kham-pha-thong-so-ky-thuat-dac-sac-cua-mazda-6-2020-tai-viet-nam.html",
+    "https://cafef.vn/mazda6-nay-co-5-phien-ban-bang-so-sanh-nay-se-cho-thay-chenh-lon-nhat-130-trieu-mang-lai-dieu-gi-188240811132237917.chn"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "dong_co",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "lop",
+    "ap_lop",
+    "benh"
+  ],
+  "anh": null
+}

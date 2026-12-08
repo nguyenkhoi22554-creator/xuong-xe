@@ -1,0 +1,65 @@
+{
+  "id": "honda-s2000-ap2-2005",
+  "nhom": "jdm",
+  "hang": "Honda",
+  "ten": "S2000",
+  "doi": "2005–2009",
+  "the_he": "AP2 (ABA-AP2)",
+  "kieu": "Roadster 2 chỗ",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "F22C",
+      "dung_tich_cc": 2156,
+      "cong_suat": "242 PS (net) tại 7.800 vòng/phút",
+      "momen": "22,5 kgm (net) tại 6.500–7.500 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Xích",
+      "phien_ban": "6MT (ABA-AP2, catalogue 09/2007)"
+    }
+  ],
+  "hop_so": [
+    "6MT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 50,
+  "lop": [
+    "215/45R17 87W (trước), 245/40R17 91W (sau)"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Hộp trợ lực phanh (master power): vỏ bị ép mép sai vị trí, phớt giữ chân không có thể xê dịch, phanh ăn kém hơn dự kiến (đã triệu hồi, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2013: Honda thu hồi ABA-AP2 (đơn 3172, 13/06/2013; 1.034 xe sản xuất 20/01/2006–17/11/2006): kiểm tra và thay hộp trợ lực phanh (master power) không đạt chuẩn."
+  ],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Số liệu theo catalogue 09/2007 (ABA-AP2, bán từ 11/2005); bản 2007–2009 chưa đối chiếu được.",
+  "nguon": [
+    "https://www.honda.co.jp/auto-archive/s2000/2007/shogen.html",
+    "https://www.honda.co.jp/auto-archive/s2000/2009/",
+    "https://www.honda.co.jp/recall/auto/info/130613_3172.html"
+  ],
+  "chua_xac_minh": [
+    "dong_co",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2004_Honda_S2000_5.jpg/960px-2004_Honda_S2000_5.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2004_Honda_S2000_5.jpg",
+    "ten_file": "2004 Honda S2000 5.jpg",
+    "tac_gia": "Calreyn88",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "vinfast-lux-a20-2019",
+  "hang": "VinFast",
+  "ten": "Lux A2.0",
+  "doi": null,
+  "the_he": null,
+  "kieu": "Sedan",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1998,
+      "cong_suat": "174 mã lực",
+      "momen": "300 Nm",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Base 2.0 AT, Advanced 2.0 AT"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 1998,
+      "cong_suat": "228 mã lực",
+      "momen": "350 Nm",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Premium 2.0 AT"
+    }
+  ],
+  "hop_so": [
+    "8AT (ZF)"
+  ],
+  "dan_dong": "Cầu sau",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 70,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Trang VinFast ghi động cơ 2.0 L tăng áp, hộp số ZF 8 cấp, dẫn động cầu sau, bình xăng 70 L; Base và Advanced 174 mã lực/300 Nm, Premium 228 mã lực/350 Nm. Mã động cơ và kiểu phun xăng chưa có nguồn hãng. Chưa tìm thấy đợt triệu hồi nào của Lux A2.0 tại Việt Nam trong các nguồn đã tra.",
+  "nguon": [
+    "https://shop.vinfastauto.com/vn_en/o-to-vinfast-lux-a.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co[*].ma",
+    "dong_co[*].phun_xang",
+    "dong_co[*].dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/VinFast_LUX_A2.0_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg/960px-VinFast_LUX_A2.0_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:VinFast_LUX_A2.0_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg",
+    "ten_file": "VinFast LUX A2.0 - Mondial de l'Automobile de Paris 2018 - 001.jpg",
+    "tac_gia": "Thesupermat",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

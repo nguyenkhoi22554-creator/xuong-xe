@@ -1,0 +1,71 @@
+{
+  "id": "mazda-cx-5-2012",
+  "hang": "Mazda",
+  "ten": "CX-5",
+  "doi": "2012–2019",
+  "the_he": "KE (thế hệ 1, bao gồm bản facelift 2016)",
+  "kieu": "SUV/CUV cỡ C",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1998,
+      "cong_suat": "153 mã lực tại 6.000 vòng/phút",
+      "momen": "200 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 2WD (2016)"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 2488,
+      "cong_suat": "185 mã lực tại 5.700 vòng/phút",
+      "momen": "250 Nm tại 3.250 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.5 2WD, 2.5 AWD (2016)"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": "Cầu trước / AWD tùy bản",
+  "dau_may": {
+    "cap": "5W-30 (sổ tay bản ngoài Mỹ/Canada; bản Mỹ/Canada ghi 0W-20)",
+    "dung_tich": "2.0: 4,2 L có thay lọc; 2.5: 4,5 L có thay lọc"
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Đèn chiếu sáng ban ngày dạng LED dễ ố vàng, chập chờn hoặc mờ một bên; hãng Mỹ triệu hồi hơn 36.000 xe CX-5 đời 2016 để thay cụm đèn.",
+    "Nắp quy-lát bị nứt ở một số xe đời 2014, gây rò dầu nghiêm trọng (dữ liệu khiếu nại CarComplaints, chưa có đợt triệu hồi tại VN)."
+  ],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản 2.0 ghi 153 mã lực và 200 Nm theo doanhnhanplus.vn, tương đương 114 kW; trường công suất chỉ dùng mã lực. Bản 2.5 (185 mã lực tại 5.700 vòng/phút, 250 Nm tại 3.250 vòng/phút) theo autopro.com.vn (bài CX-5 2.5L AWD 2016); bình xăng và cỡ lốp của đời KE cũng chưa xác minh. Mazda VN giới thiệu CX-5 đầu tiên năm 2012 và thay bằng thế hệ KF năm 2019. Sổ tay Mỹ 2016 ghi nhớt 0W-20 (Mỹ/Canada) và 5W-30 (khu vực khác); bản VN chưa đối chiếu. Chưa tìm được đợt triệu hồi VN cho đời KE; đợt 2021 chỉ áp dụng xe sản xuất từ 10/2017.",
+  "nguon": [
+    "https://www.sggp.org.vn/mazda-cx-5-moi-san-pham-the-he-65-cua-mazda-da-chinh-thuc-ra-mat-tai-viet-nam-post526625.html",
+    "https://doanhnhanplus.vn/?p=150027",
+    "https://www.mazdausa.com/static/manuals/2016/cx5/contents/10020104.html",
+    "https://www.mazdausa.com/static/manuals/2016/cx5/contents/07030402.html",
+    "https://vietnamnet.vn/diem-mat-nhung-loi-thuong-gap-tren-mazda-cx-5-nguoi-dung-viet-can-luu-y-2540224.html",
+    "https://autopro.com.vn/trong-nuoc/can-canh-mazda-cx-5-2-5l-awd-2016-tai-dai-ly-o-viet-nam-20160224114712649.chn"
+  ],
+  "chua_xac_minh": [
+    "xuat_xu",
+    "kieu",
+    "dong_co",
+    "dau_may.cap",
+    "xang",
+    "ap_lop",
+    "lop",
+    "binh_xang_l",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "hyundai-tucson-2015",
+  "hang": "Hyundai",
+  "ten": "Tucson",
+  "doi": "2015–2018",
+  "the_he": null,
+  "kieu": "CUV cỡ C",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "Nu 2.0L",
+      "dung_tich_cc": null,
+      "cong_suat": "156 mã lực",
+      "momen": "196 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Tiêu chuẩn, Đặc biệt"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [
+    "2021 (tháng 5): Hyundai Thành Công triệu hồi 23.587 xe Tucson 2.0 xăng và 2.0 dầu (nhập khẩu và lắp ráp); cầu chì 40A bảo vệ bộ ABS (HECU) có thể gây chập, cháy; thay cầu chì 25A/30A và cập nhật phần mềm ESC, miễn phí. Bài không ghi năm đời."
+  ],
+  "ghi_chu": "Bài VnExpress 25/11/2015: chỉ có Nu 2.0L xăng, số tự động 6 cấp, 156 mã lực, 196 Nm. Bài 2019 ghi cùng máy là 155 mã lực, 192 Nm. Bản dầu 2.0 không nằm trong file này.",
+  "nguon": [
+    "https://vnexpress.net/oto-xe-may/hyundai-tucson-2016-chut-khac-biet-tai-viet-nam-3317792.html",
+    "https://www.danhgiaxe.com/hyundai-thanh-cong-trieu-hoi-tucson-tai-viet-nam-30171"
+  ],
+  "chua_xac_minh": [
+    "doi (năm kết thúc; đời facelift bắt đầu 2019)",
+    "the_he",
+    "xuat_xu",
+    "dong_co.ma (chưa có mã động cơ đầy đủ)",
+    "dong_co.dung_tich_cc (bài chỉ ghi 2.0L)",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh (bài tổng hợp chỉ có mục phanh tay điện tử của bản 2016, do chuyên gia nêu, chưa đủ nguồn)"
+  ],
+  "anh": null
+}

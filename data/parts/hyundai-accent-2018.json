@@ -1,0 +1,70 @@
+{
+  "id": "hyundai-accent-2018",
+  "hang": "Hyundai",
+  "ten": "Accent",
+  "doi": "2018–2020",
+  "the_he": "Thế hệ 5 (đời thứ 5)",
+  "kieu": "Sedan hạng B",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": "Kappa 1.4",
+      "dung_tich_cc": null,
+      "cong_suat": "98 mã lực",
+      "momen": "132 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.4 MT, 1.4 AT, 1.4 AT Đặc biệt"
+    }
+  ],
+  "hop_so": [
+    "6MT",
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [
+    "185/65R15",
+    "195/55R16"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Trục lái kêu 'lọc cọc', 'cạch cạch' khi qua ổ gà hoặc đánh lái; TC Motor xác nhận tháng 11/2020 (theo bài, không ảnh hưởng vận hành hoặc an toàn), bài không ghi đợt triệu hồi."
+  ],
+  "trieu_hoi": [],
+  "ghi_chu": "Đời 5 ra mắt VN tháng 4/2018, lắp ráp tại Ninh Bình. Tách bản 2021 vì bài 2021 ghi 100 mã lực và 1.368 cc (bài 2020 ghi 98 mã lực).",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-accent-moi-nhat-articleid-bcwv243",
+    "https://www.danhgiaxe.com/cac-doi-xe-hyundai-accent-lich-su-hinh-thanh-cac-the-he-tren-the-gioi-va-viet-nam-31144",
+    "https://oto.com.vn/kinh-nghiem-mua-ban-xe/nhung-loi-thuong-gap-tren-hyundai-accent-cu-articleid-dcwhx6m"
+  ],
+  "chua_xac_minh": [
+    "kieu (phân khúc hạng B chưa có trong bài)",
+    "dong_co.ma (chỉ có tên Kappa 1.4)",
+    "dong_co.dung_tich_cc (bài 2020 chỉ ghi 1.4 L)",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "ap_lop",
+    "trieu_hoi (chưa thấy đợt triệu hồi trong nguồn đã đọc)",
+    "benh (mới có 1 lỗi đủ nguồn)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/2019_Hyundai_Accent_1.6_GL_taxicab%2C_front_right.jpg/960px-2019_Hyundai_Accent_1.6_GL_taxicab%2C_front_right.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2019_Hyundai_Accent_1.6_GL_taxicab,_front_right.jpg",
+    "ten_file": "2019 Hyundai Accent 1.6 GL taxicab, front right.jpg",
+    "tac_gia": "Ethan Llamas",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

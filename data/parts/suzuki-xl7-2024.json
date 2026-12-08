@@ -1,0 +1,66 @@
+{
+  "id": "suzuki-xl7-2024",
+  "hang": "Suzuki",
+  "ten": "XL7",
+  "doi": "2024–nay",
+  "the_he": null,
+  "kieu": "SUV/CUV 7 chỗ, cỡ B",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "K15B",
+      "dung_tich_cc": 1462,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": true,
+      "dan_dong_cam": "Xích",
+      "phien_ban": "GL, GLX (theo trang hãng VN)"
+    }
+  ],
+  "hop_so": [
+    "4AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản mild hybrid (SHVS, máy phát khởi động tích hợp, pin lithium-ion). Trang hãng Suzuki VN (suzuki.com.vn/xl7) ghi động cơ K15B, hộp số tự động 4 cấp và mức tiêu thụ từ 5,20 L/100 km (GL, ngoài đô thị). Tài liệu Maruti gắn hệ Smart Hybrid với K15C trên Ertiga và XL6, nên mã động cơ hybrid của XL7 chưa xác minh. Công suất, momen, bình xăng và lốp chưa có nguồn đáng tin, nên để trống. Chưa tra cứu triệu hồi và lỗi thường gặp của XL7 do hết ngân sách tìm kiếm trong phiên này.",
+  "nguon": [
+    "https://suzuki.com.vn/xl7",
+    "https://marutisuzuki.com/engage/technology/next-generation-powersystem/k15-series.html"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "kieu",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "dan_dong",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Suzuki_XL7_2023_%282%29.jpg/960px-Suzuki_XL7_2023_%282%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Suzuki_XL7_2023_(2).jpg",
+    "ten_file": "Suzuki XL7 2023 (2).jpg",
+    "tac_gia": "Captainmorlypogi1959",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

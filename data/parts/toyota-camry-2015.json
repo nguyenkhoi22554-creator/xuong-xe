@@ -1,0 +1,73 @@
+{
+  "id": "toyota-camry-2015",
+  "hang": "Toyota",
+  "ten": "Camry",
+  "doi": null,
+  "the_he": null,
+  "kieu": "Sedan",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "6AR-FSE",
+      "dung_tich_cc": 1998,
+      "cong_suat": "165 mã lực",
+      "momen": "199 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0E"
+    },
+    {
+      "ma": "2AR-FE",
+      "dung_tich_cc": 2494,
+      "cong_suat": "178 mã lực",
+      "momen": "231 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.5Q, 2.5G"
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Ra mắt VN 21/04/2015 với 3 bản: 2.0E (1,078 tỷ), 2.5G (1,214 tỷ), 2.5Q (1,359 tỷ) theo báo Doanh nhân. Mã động cơ, công suất và momen lấy từ báo Doanh nhân (02/05/2015); chưa có nguồn hãng. Hộp số, dẫn động, bình xăng và lốp chưa xác minh.",
+  "nguon": [
+    "https://doanhnhanplus.vn/toyota-camry-2015-xuat-hien-voi-gia-tu-1078-ti-dong-144523.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "xuat_xu",
+    "dong_co[*].phun_xang",
+    "dong_co[*].dan_dong_cam",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2007_Toyota_Camry_%28ACV40R%29_Sportivo_sedan_%282007-10-12%29_03.jpg/960px-2007_Toyota_Camry_%28ACV40R%29_Sportivo_sedan_%282007-10-12%29_03.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2007_Toyota_Camry_(ACV40R)_Sportivo_sedan_(2007-10-12)_03.jpg",
+    "ten_file": "2007 Toyota Camry (ACV40R) Sportivo sedan (2007-10-12) 03.jpg",
+    "tac_gia": "OSX",
+    "giay_phep": "Public domain"
+  }
+}

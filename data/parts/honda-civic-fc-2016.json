@@ -1,0 +1,67 @@
+{
+  "id": "honda-civic-fc-2016",
+  "hang": "Honda",
+  "ten": "Civic",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": "Nhập khẩu Thái Lan (lô sản xuất 12/2016)",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Ống nối ba chạc của hệ thống làm mát (lô xe sản xuất tháng 12/2016) có thể hẹp, gây quá nhiệt và bật đèn MIL; đã triệu hồi, xem trieu_hoi."
+  ],
+  "trieu_hoi": [
+    "2017: 300 Civic nhập Thái Lan (sản xuất 9–20/12/2016), ống nối ba chạc làm mát có thể hẹp gây quá nhiệt, hỏng động cơ trong trường hợp xấu nhất; Honda Việt Nam thay miễn phí, chiến dịch đến 13/4/2018."
+  ],
+  "ghi_chu": "Trang Honda Việt Nam chỉ có thông số đời hiện hành (từ đời FE), không có đời FC, nên thông số động cơ, hộp số, bình xăng và lốp để trống. Mục triệu hồi và lỗi ống nối lấy từ báo Đầu Tư (2017), áp dụng cho lô 300 xe nhập Thái Lan sản xuất 9–20/12/2016.",
+  "nguon": [
+    "https://baodautu.vn/trieu-hoi-300-honda-civic-moi-ve-viet-nam-dinh-loi-co-the-dan-toi-hong-dong-co-d62540.html"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "doi",
+    "kieu",
+    "dong_co",
+    "hop_so",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop"
+  ],
+  "anh": null
+}

@@ -1,0 +1,56 @@
+{
+  "id": "honda-civic-fe-2022",
+  "hang": "Honda",
+  "ten": "Civic",
+  "doi": null,
+  "the_he": null,
+  "kieu": "Sedan hạng C",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1498,
+      "cong_suat": "176 mã lực tại 6.000 vòng/phút (131 kW)",
+      "momen": "240 Nm tại 1.700–4.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "G 1.5, RS 1.5"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": "0W-20",
+    "dung_tich": "3,5 L (có thay lọc)"
+  },
+  "xang": "Xăng không chì, pump octane 87 trở lên (sổ tay Honda Mỹ, bản 1.5 CVT)",
+  "binh_xang_l": 47,
+  "lop": [
+    "215/50R17 (G 1.5)",
+    "235/40ZR18 (RS 1.5)"
+  ],
+  "ap_lop": "2,3 bar trước / 2,3 bar sau (lốp 215/50R17); 2,25 bar trước / 2,2 bar sau (lốp 235/40R18)",
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Động cơ, công suất, mô-men, hộp số, lốp và bình xăng theo trang Honda Việt Nam (chi-tiet/19) cho bản G và RS 1.5 VTEC Turbo. Dầu, octane và áp suất lốp theo sổ tay Honda Mỹ (Civic 1.5 L), chưa đối chiếu với nhãn cửa xe Việt Nam. Trang Honda Việt Nam cũng liệt kê Civic e:HEV RS (2.0 L hybrid), chưa đưa vào mục này. Mã động cơ, kiểu phun và dẫn động cam không có trên trang nên để trống.",
+  "nguon": [
+    "https://www.honda.com.vn/o-to/chi-tiet/19",
+    "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202323IOM/enu/details/131229047-16992.html"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "doi",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

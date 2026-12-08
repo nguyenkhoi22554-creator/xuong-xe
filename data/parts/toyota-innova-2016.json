@@ -1,0 +1,66 @@
+{
+  "id": "toyota-innova-2016",
+  "hang": "Toyota",
+  "ten": "Innova",
+  "doi": null,
+  "the_he": "AN140",
+  "kieu": "MPV 7 chỗ",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "1TR-FE",
+      "dung_tich_cc": 1998,
+      "cong_suat": "137 mã lực tại 5.600 vòng/phút",
+      "momen": "183 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "E, G, V"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Ra mắt VN năm 2016 (theo VnBusiness). Trang Toyota Việt Nam đang hiển thị \"Coming soon\" và bảng giá T6/2026 không liệt kê Innova, nên chưa đối chiếu được thông số hãng và tình trạng bán mới. VnBusiness ghi 137 mã lực tại 5.600 vòng/phút và 183 Nm tại 4.000 vòng/phút; bản E số sàn 5 cấp 8 chỗ, bản G số tự động 6 cấp 8 chỗ, bản V số tự động 6 cấp 7 chỗ. VnBusiness xác nhận 137 mã lực, 183 Nm (đã kiểm tra); 136 mã lực không có nguồn nên đã bỏ. Dẫn động, bình xăng, lốp chưa xác minh. Đời trước là MK1 nâng cấp (xem toyota-innova-2015).",
+  "nguon": [
+    "https://oto.com.vn/kinh-nghiem-mua-ban-xe/cach-nhan-biet-cac-doi-toyota-innova-tung-tai-viet-nam-articleid-ainffx7",
+    "https://vnbusiness.vn/ra-mat-toyota-innova-2016-gia-gan-1-ty-dong.html",
+    "https://toyota.com.vn/innova"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "xuat_xu",
+    "dong_co[0].phun_xang",
+    "dong_co[0].dan_dong_cam",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2013_Toyota_Innova_%28KUN40%29_2.5E_wagon_%288965685192%29.jpg/960px-2013_Toyota_Innova_%28KUN40%29_2.5E_wagon_%288965685192%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2013_Toyota_Innova_(KUN40)_2.5E_wagon_(8965685192).jpg",
+    "ten_file": "2013 Toyota Innova (KUN40) 2.5E wagon (8965685192).jpg",
+    "tac_gia": "Manila Rent a Car",
+    "giay_phep": "CC BY 2.0"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "ford-explorer-2022",
+  "hang": "Ford",
+  "ten": "Explorer",
+  "doi": "2022–chưa rõ",
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": "Nhập khẩu nguyên chiếc từ Mỹ",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Camera 360 độ lỗi khiến màn hình SYNC chuyển xanh hoặc đen toàn màn hình khi lùi xe, có thể lặp lại ở các lần khởi động sau (đã triệu hồi 178 xe, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2025 (bài báo VOH ngày 04/07/2025, Cục Đăng kiểm Việt Nam công bố): 178 xe Explorer sản xuất 20/01/2019–25/07/2023 tại Chicago, lỗi camera 360 độ và phần mềm xử lý hình ảnh (module IPMB); cập nhật phần mềm và hiệu chỉnh camera miễn phí tại đại lý, chiến dịch đến 12/05/2030."
+  ],
+  "ghi_chu": "Ra mắt Việt Nam ngày 11/01/2022 (thế hệ thứ 6, nhập nguyên chiếc từ Mỹ, giá 2,366 tỷ đồng gồm VAT). Thông số động cơ, hộp số, dẫn động và lốp chưa có nguồn hợp lệ nên để trống; tình trạng còn bán chưa xác minh.",
+  "nguon": [
+    "https://thitruongtaichinhtiente.vn/print/38748.html",
+    "https://voh.com.vn/xe/ford-viet-nam-trieu-hoi-178-xe-explorer-do-loi-camera-360-do-603231.html",
+    "https://oto.com.vn/thi-truong-o-to/ford-explorer-tai-viet-nam-tiep-tuc-bi-trieu-hoi-do-loi-camera-360-do-articleid-0n53ug4"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "kieu",
+    "doi",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.tang_ap",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop"
+  ],
+  "anh": null
+}

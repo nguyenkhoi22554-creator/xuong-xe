@@ -1,0 +1,57 @@
+{
+  "id": "hyundai-accent-2021",
+  "hang": "Hyundai",
+  "ten": "Accent",
+  "doi": "2021–2024",
+  "the_he": "Thế hệ 5 (nâng cấp 2021)",
+  "kieu": "Sedan hạng B",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": "Kappa 1.4 MPi",
+      "dung_tich_cc": 1368,
+      "cong_suat": "100 mã lực tại 6.000 vòng/phút",
+      "momen": "132 Nm tại 4.000 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.4 MT, 1.4 AT, 1.4 AT Đặc biệt"
+    }
+  ],
+  "hop_so": [
+    "6MT",
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 45,
+  "lop": [
+    "195/55R16"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bài 2021 ghi 100 mã lực và 1.368 cc, bài 2020 ghi 98 mã lực. Bài 2021 không nói có đổi động cơ, nên chưa rõ là đổi máy hay chỉnh công suất. Số cấp số sàn 6MT lấy từ bài 2020.",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-accent-2021-articleid-krft24s",
+    "https://www.danhgiaxe.com/cac-doi-xe-hyundai-accent-lich-su-hinh-thanh-cac-the-he-tren-the-gioi-va-viet-nam-31144"
+  ],
+  "chua_xac_minh": [
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "lop (bài chỉ ghi một cỡ lốp, chưa tách theo bản)",
+    "hop_so (số cấp số sàn 2021 không ghi trong bài)",
+    "trieu_hoi (chưa rà soát đời này)",
+    "benh (chưa có lỗi đủ nguồn cho đời này)"
+  ],
+  "anh": null
+}

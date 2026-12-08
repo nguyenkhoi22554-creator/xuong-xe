@@ -1,0 +1,63 @@
+{
+  "id": "honda-hr-v-ru-2015",
+  "hang": "Honda",
+  "ten": "HR-V",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Bơm nhiên liệu có cánh bơm lỗi, có thể nứt, làm xe khó nổ hoặc chết máy khi đang chạy (đã triệu hồi 2021, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2021: 3.630 xe HR-V đời 2019 bị lỗi bơm nhiên liệu (cánh bơm), có thể khó nổ máy hoặc chết máy; thay bơm miễn phí khi có phụ tùng (VnExpress, 02/05/2021)."
+  ],
+  "ghi_chu": "Trang Honda Việt Nam hiện tại chỉ có thông số HR-V đời hiện hành, không có đời RU, nên thông số kỹ thuật, năm bán và xuất xứ để trống. Mục triệu hồi bơm nhiên liệu 2021 lấy từ VnExpress; bài không nêu riêng cho đời RU.",
+  "nguon": [
+    "https://e.vnexpress.net/news/business/companies/honda-vietnam-to-recall-cars-over-fuel-pump-issue-4271769.html"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "doi",
+    "kieu",
+    "xuat_xu",
+    "dong_co",
+    "hop_so",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2015_Honda_HR-V.jpg/960px-2015_Honda_HR-V.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2015_Honda_HR-V.jpg",
+    "ten_file": "2015 Honda HR-V.jpg",
+    "tac_gia": "Jacek Halicki",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "toyota-celica-st205-1994",
+  "nhom": "jdm",
+  "hang": "Toyota",
+  "ten": "Celica GT-Four (ST205)",
+  "doi": "1994–1999",
+  "the_he": "ST205 (E-ST205)",
+  "kieu": "Coupé 3 cửa, 5 chỗ",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "3S-GTE",
+      "dung_tich_cc": 1998,
+      "cong_suat": "255 PS (188 kW) tại 6.000 vòng/phút",
+      "momen": "31,0 kgf·m (304,0 N·m) tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "GT-FOUR"
+    }
+  ],
+  "hop_so": [
+    "5MT"
+  ],
+  "dan_dong": "4 bánh toàn thời gian",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng không chì cao cấp (premium, ハイオク), theo catalogue Toyota và response.jp",
+  "binh_xang_l": 68,
+  "lop": [
+    "215/50R16"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Catalogue Toyota cho 2/1994–9/1999 ghi cùng 3S-GTE, 255 PS và 31,0 kgf·m ở mọi đợt, chỉ có hộp số sàn 5MT. Lốp 215/50R16 lấy từ catalogue response.jp (đợt 2/1994–7/1995); trang Toyota chỉ ghi mâm 16 inch nên chưa xác minh cho các đợt sau. Dây đai cam chỉ có nguồn thứ cấp (hướng dẫn mua xe), chưa có tài liệu kỹ thuật chính thức. Gợi ý lỗi chưa xác minh từ nguồn thứ cấp, chưa đủ nhiều nguồn độc lập: gioăng quy lát khi quá nhiệt (JDM101), tăng áp do van xả turbo nhỏ (TorqueNews), mòn vi sai trung tâm và khớp nối nhớt 4WD (JDM101). Không tìm thấy triệu hồi MLIT cho ST205 trong tìm kiếm, chưa tra theo khung xe.",
+  "nguon": [
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CELICA/199402/1002193/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CELICA/199606/1002207/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CELICA/199712/1008854/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CELICA/199901/1002206/",
+    "https://response.jp/assistance/catalog/model/TO/S091/F002/M001/G009/",
+    "https://www.jdm101.com/cars/toyota-celica-gt-four",
+    "https://www.torquenews.com/17992/dangers-buying-iconic-toyota-sports-car-1990s"
+  ],
+  "chua_xac_minh": [
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/1994_Toyota_Celica_GT-4_2.0.jpg/960px-1994_Toyota_Celica_GT-4_2.0.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:1994_Toyota_Celica_GT-4_2.0.jpg",
+    "ten_file": "1994 Toyota Celica GT-4 2.0.jpg",
+    "tac_gia": "Vauxford",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "peugeot-3008-2017",
+  "hang": "Peugeot",
+  "ten": "3008",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1599,
+      "cong_suat": "165 mã lực tại 6.000 vòng/phút",
+      "momen": "245 Nm tại 1.400–4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Allure, GT, Premium (1.6 AT, cầu trước)"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 53,
+  "lop": [
+    "235/50R19 (GT)"
+  ],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": [
+    "2021 (tháng 8): lỗi động cơ có thể làm xe chết máy khi chạy tốc độ cao và không khởi động lại được, tăng nguy cơ tai nạn; bài báo không nêu số lượng và chưa rõ có áp dụng cho xe lắp ráp tại VN.",
+    "12/2023: triệu hồi toàn cầu Stellantis, 134.722 xe gồm 208, 308, 3008, 5008 (sản xuất tại Pháp 4/2022–9/2023), lỗi phần mềm ECU làm NOx vượt ngưỡng; THACO nói 3008 lắp ráp Chu Lai không thuộc diện, xe nhập khẩu chưa rõ."
+  ],
+  "ghi_chu": "Động cơ, hộp số, dẫn động, bình xăng 53 L và lốp 235/50R19 (GT) theo trang THACO bản GT đời hiện tại (NEW PEUGEOT 3008 GT); áp dụng cho đời 2017–2024 chưa xác minh. Bản Allure, Premium chưa đối chiếu được lốp. Bản mới (STLA Medium) ra mắt VN 5/2026, không thuộc mục này.",
+  "nguon": [
+    "https://thacoauto.vn/en/booking-online/new-peugeot-3008-gt",
+    "https://vietnamfinance.vn/trieu-hoi-peugeot-3008-va-5008-loi-ecu-tren-toan-cau-thi-truong-viet-nam-co-bi-anh-huong-d105082.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "xang",
+    "ap_lop",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "lop",
+    "benh"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Peugeot_3008_CN_01_China_2013-03-04.jpg/960px-Peugeot_3008_CN_01_China_2013-03-04.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Peugeot_3008_CN_01_China_2013-03-04.jpg",
+    "ten_file": "Peugeot 3008 CN 01 China 2013-03-04.jpg",
+    "tac_gia": "Navigator84",
+    "giay_phep": "CC BY-SA 3.0"
+  }
+}

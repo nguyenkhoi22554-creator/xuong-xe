@@ -1,0 +1,66 @@
+{
+  "id": "suzuki-ertiga-2022",
+  "hang": "Suzuki",
+  "ten": "Ertiga",
+  "doi": "2022–2024",
+  "the_he": "Thế hệ 2 (nâng cấp hybrid, mã NC)",
+  "kieu": "MPV 7 chỗ",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1462,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": true,
+      "dan_dong_cam": "Xích",
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản mild hybrid (động cơ kiêm máy phát khởi động tích hợp, SHVS). Tài liệu Maruti gắn Smart Hybrid của Ertiga với mã K15C, không phải K15B, nên mã động cơ để trống. Mốc ngừng bán chưa chắc theo bài oto.com.vn về việc ngừng bán tại VN. Dây cam xích theo bảng linh kiện Maruti. Chưa tìm thấy triệu hồi tại VN.",
+  "nguon": [
+    "https://marutisuzuki.com/engage/technology/next-generation-powersystem/k15-series.html",
+    "https://www.marutisuzuki.com/genuine-parts/chain-timing/12761m58m00",
+    "https://oto.com.vn/thi-truong-o-to/suzuki-ertiga-ngung-ban-tai-viet-nam-articleid-slkzouh"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "dong_co.ma",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.phien_ban",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "xuat_xu",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/2021_Suzuki_Ertiga_1.5_manual_white_interior_view_in_Brunei.jpg/960px-2021_Suzuki_Ertiga_1.5_manual_white_interior_view_in_Brunei.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2021_Suzuki_Ertiga_1.5_manual_white_interior_view_in_Brunei.jpg",
+    "ten_file": "2021 Suzuki Ertiga 1.5 manual white interior view in Brunei.jpg",
+    "tac_gia": "AIMHO'S REBELLION 8490s",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

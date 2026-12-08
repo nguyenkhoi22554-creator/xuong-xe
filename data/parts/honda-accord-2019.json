@@ -1,0 +1,68 @@
+{
+  "id": "honda-accord-2019",
+  "hang": "Honda",
+  "ten": "Accord",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Bơm nhiên liệu có thể nứt hoặc cong cánh bơm khi dùng, khiến xe khó nổ hoặc chết máy (mô tả của đợt triệu hồi 2021, chưa xác nhận riêng cho Accord đời 10)."
+  ],
+  "trieu_hoi": [
+    "05/2021: 442 xe Accord đời 2019 bị lỗi bơm nhiên liệu (VnExpress, 02/05/2021); bài không nêu thế hệ của số xe này nên chưa xác nhận thuộc đời 10."
+  ],
+  "ghi_chu": "Honda Việt Nam nhận đặt hàng Accord đời 10 (mã CV1) từ 23/09/2019 (Đầu Tư). VAMA ghi 42 xe bán trong năm 2025 (VnBusiness, 21/01/2026); đầu 2026 xe không còn trong danh mục sản phẩm Honda Việt Nam (Thương hiệu Cộng đồng, 17/01/2026), chưa có thông báo chính thức. Thông số kỹ thuật chưa có nguồn chính thức nên để trống.",
+  "nguon": [
+    "https://baodautu.vn/honda-accord-the-he-thu-10-bat-dau-nhan-dat-hang-d107782.html",
+    "https://vnbusiness.vn/ca-nam-ban-vai-chuc-xe-sedan-tung-mot-thoi-lam-mua-nay-lang-le-roi-san-choi-viet.html",
+    "https://thuonghieucongluan.com.vn/honda-accord-bien-mat-khoi-danh-muc-san-pham-tai-viet-nam-a300745.html",
+    "https://e.vnexpress.net/news/business/companies/honda-vietnam-to-recall-cars-over-fuel-pump-issue-4271769.html"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "doi",
+    "kieu",
+    "xuat_xu",
+    "dong_co",
+    "hop_so",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/1992_Honda_Accord_%28CB7%29_EXi_sedan_%282009-09-17%29.jpg/960px-1992_Honda_Accord_%28CB7%29_EXi_sedan_%282009-09-17%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:1992_Honda_Accord_(CB7)_EXi_sedan_(2009-09-17).jpg",
+    "ten_file": "1992 Honda Accord (CB7) EXi sedan (2009-09-17).jpg",
+    "tac_gia": "OSX",
+    "giay_phep": "Public domain"
+  }
+}

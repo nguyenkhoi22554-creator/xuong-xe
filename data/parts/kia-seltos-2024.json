@@ -1,0 +1,77 @@
+{
+  "id": "kia-seltos-2024",
+  "hang": "Kia",
+  "ten": "Seltos",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": "113 mã lực",
+      "momen": "144 Nm",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.5 AT, 1.5 Deluxe, 1.5 Luxury, 1.5 Premium"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": "158 mã lực",
+      "momen": "253 Nm",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Deluxe 1.5 Turbo, Luxury 1.5 Turbo, GT-Line 1.5 Turbo"
+    }
+  ],
+  "hop_so": [
+    "CVT",
+    "7DCT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 50,
+  "lop": [
+    "215/60R17"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Động cơ 1.5 MPI và 1.5 Turbo theo oto.com.vn và chotot. Trim 1.5 Turbo gồm Deluxe, Luxury, GT-Line. Không tìm thấy triệu hồi hoặc lỗi thường gặp tại VN; chưa đối chiếu được Cục Đăng kiểm.",
+  "nguon": [
+    "https://oto.com.vn/bang-gia-xe-o-to-kia-seltos-moi-nhat",
+    "https://xe.chotot.com/kinh-nghiem/thong-so-ky-thuat-xe-kia-seltos.html"
+  ],
+  "chua_xac_minh": [
+    "ma (cả hai động cơ)",
+    "dong_co.dung_tich_cc",
+    "dong_co.phun_xang (bản Turbo)",
+    "dong_co.dan_dong_cam",
+    "dau_may",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "doi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2020_Kia_Seltos_SX_-_Interior_2.jpg/960px-2020_Kia_Seltos_SX_-_Interior_2.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2020_Kia_Seltos_SX_-_Interior_2.jpg",
+    "ten_file": "2020 Kia Seltos SX - Interior 2.jpg",
+    "tac_gia": "Areaseven",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

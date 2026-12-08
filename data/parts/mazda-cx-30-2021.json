@@ -1,0 +1,54 @@
+{
+  "id": "mazda-cx-30-2021",
+  "hang": "Mazda",
+  "ten": "CX-30",
+  "doi": "2021–nay",
+  "the_he": "DM (thế hệ 1)",
+  "kieu": "SUV/CUV cỡ C",
+  "xuat_xu": "Nhập khẩu Thái Lan (nguyên chiếc)",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1998,
+      "cong_suat": "153 mã lực tại 6.000 vòng/phút",
+      "momen": "200 Nm tại 4.000 vòng/phút",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 Luxury, 2.0 Premium"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": "5W-30 (sổ tay bản ngoài Mỹ/Canada; bản Mỹ/Canada ghi 0W-20)",
+    "dung_tich": "2.0: 4,2 L có thay lọc"
+  },
+  "xang": null,
+  "binh_xang_l": 51,
+  "lop": [
+    "215/55R18"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Chỉ có động cơ 2.0 cho bản Luxury và Premium. Trang hãng mazdamotors.vn ghi 153 mã lực và 200 Nm, bình 51 L, lốp 215/55R18; đây là số liệu chính. Lệch nguồn: mytour (2024) ghi 163 mã lực và 213 Nm ở phần động cơ nhưng 153 mã lực và 200 Nm ở bảng thông số. Chưa rõ bản 2024 có đổi công suất không. Mã động cơ không có trên trang hãng nên để null. Chưa tìm được đợt triệu hồi hay phản ánh lỗi thường gặp tại VN.",
+  "nguon": [
+    "https://mazdamotors.vn/vehicles/mazda-cx-30/grades/",
+    "https://mytour.vn/vi/blog/bai-viet/latest-prices-and-promotions-for-mazda-cx-30-in-march-2024.html",
+    "https://www.mazdausa.com/static/manuals/2021/cx-30/contents/10020104.html",
+    "https://www.mazdausa.com/static/manuals/2021/cx-30/contents/07030402.html"
+  ],
+  "chua_xac_minh": [
+    "dong_co",
+    "dau_may.cap",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

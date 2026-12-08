@@ -1,0 +1,90 @@
+{
+  "id": "mazda-rx7-fd3s-1991",
+  "nhom": "jdm",
+  "hang": "Mazda",
+  "ten": "RX-7",
+  "doi": "1991–2002",
+  "the_he": "FD3S (thế hệ 3)",
+  "kieu": "Coupe thể thao (2 hoặc 4 chỗ tùy bản)",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "13B-REW",
+      "dung_tich_cc": null,
+      "cong_suat": "280 PS (net) tại 6.500 vòng/phút",
+      "momen": "32,0 kgm (net) tại 5.000 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Type RS / Type R (5MT, từ 12/1998)"
+    },
+    {
+      "ma": "13B-REW",
+      "dung_tich_cc": null,
+      "cong_suat": "265 PS (net) tại 6.500 vòng/phút",
+      "momen": "30,0 kgm (net) tại 5.000 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Type RB (5MT)"
+    },
+    {
+      "ma": "13B-REW",
+      "dung_tich_cc": null,
+      "cong_suat": "255 PS (net) tại 6.500 vòng/phút",
+      "momen": "30,0 kgm (net) tại 5.000 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Type RB (4AT) / Spirit R Type C (4AT)"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "4AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [
+    "235/45ZR17 (trước), 255/40ZR17 (sau), bản RS (catalogue 12/1998)",
+    "225/50R16 92V, bản RB, chưa tách rõ theo bản"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [
+    "2000: Mazda thu hồi E-FD3S (đơn 691, 21/11/2000; 269 xe sản xuất 19/10/1991–25/08/2000) lắp capo nhựa Mazdaspeed: mối hàn striker khóa capo có thể bong, capo mở khi chạy; thay striker.",
+    "2003: Mazda thu hồi E-FD3S (đơn 1011, 27/11/2003; 245 xe sản xuất 19/10/1991–26/08/2002) cánh gió sau Mazdaspeed bán tại đại lý: hình dạng không đạt quy định an toàn; thay cánh gió sau.",
+    "2005: Mazda thu hồi E-FD3S (đơn 1476, 13/07/2005; 424 xe sản xuất 19–31/01/1996): mối hàn striker khóa capo không đủ, capo có thể mở khi chạy; thay capo."
+  ],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Động cơ Wankel 13B-REW không dùng xích hay curoa cam (dan_dong_cam để trống). Số liệu công suất theo catalogue 12/1998 trở đi; mức 1991 chưa xác minh.",
+  "nguon": [
+    "https://newsroom.mazda.com/ja/publicity/release/1998/9812/981215b.html",
+    "https://newsroom.mazda.com/ja/publicity/release/2002/200203/0325.html",
+    "https://www2.mazda.co.jp/service/recall/ra/20001121111/",
+    "https://www2.mazda.co.jp/service/recall/ra/20031127111/",
+    "https://www2.mazda.co.jp/service/recall/ra/20050713111/"
+  ],
+  "chua_xac_minh": [
+    "dong_co.dung_tich_cc",
+    "dong_co.phun_xang",
+    "dong_co.momen",
+    "dong_co",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "lop",
+    "binh_xang_l",
+    "benh"
+  ],
+  "anh": null
+}

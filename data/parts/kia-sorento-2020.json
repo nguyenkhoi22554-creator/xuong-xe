@@ -1,0 +1,90 @@
+{
+  "id": "kia-sorento-2020",
+  "hang": "Kia",
+  "ten": "Sorento",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": true,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": true,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản dầu 2.2 đã loại theo phạm vi. Thông số các bản hybrid (HEV, PHEV) và bản 2.5 chưa xác minh từ nguồn đã đối chiếu. Triệu hồi Sorento tìm thấy là ở Mỹ (bàn đạp ga, 2015) hoặc chưa rõ thị trường (cần số, 2022), chưa xác nhận cho xe VN.",
+  "nguon": [
+    "https://vtcnews.vn/tieu-diem/trieu-hoi-kia-sorento.html",
+    "https://baodautu.vn/kia-trieu-hoi-hon-12300-chiec-sorento-loi-chan-ga-d12483.html"
+  ],
+  "chua_xac_minh": [
+    "ma (cả ba động cơ)",
+    "dong_co.dung_tich_cc",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "hop_so",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "doi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/2007-2008_Kia_Sorento_%28BL%29_EX-L_CRDi_01.jpg/960px-2007-2008_Kia_Sorento_%28BL%29_EX-L_CRDi_01.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2007-2008_Kia_Sorento_(BL)_EX-L_CRDi_01.jpg",
+    "ten_file": "2007-2008 Kia Sorento (BL) EX-L CRDi 01.jpg",
+    "tac_gia": "OSX",
+    "giay_phep": "Public domain"
+  }
+}

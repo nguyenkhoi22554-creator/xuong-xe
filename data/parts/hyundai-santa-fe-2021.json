@@ -1,0 +1,59 @@
+{
+  "id": "hyundai-santa-fe-2021",
+  "hang": "Hyundai",
+  "ten": "Santa Fe",
+  "doi": "2021–2024",
+  "the_he": "Thế hệ 4 (nâng cấp 2021)",
+  "kieu": "SUV (phân khúc chưa xác minh)",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": "Smartstream Theta III 2.5 (G4KM)",
+      "dung_tich_cc": null,
+      "cong_suat": "180 mã lực tại 6.000 vòng/phút",
+      "momen": "232 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [
+    "2023 (tháng 2; bài VnExpress ngày 22/2/2023): Hyundai Thành Công triệu hồi 17.670 xe Santa Fe lắp ráp trong nước (đời 2021–2022); bộ căng đai ghế trước (bộ tạo khí) có thể bung mạnh khi va chạm; thêm nắp bảo vệ, miễn phí, khoảng 40 phút/xe."
+  ],
+  "ghi_chu": "Nâng cấp 2021 dùng Smartstream Theta III 2.5 (G4KM), 180 mã lực, 232 Nm, 6AT (theo bài danhgiaxe). Bản dầu D2.2 không đưa vào file này. Đời 2024 đổi sang máy 2.5 khác, xem hyundai-santa-fe-2024.",
+  "nguon": [
+    "https://www.danhgiaxe.com/cac-doi-xe-hyundai-santafe-lich-su-hinh-thanh-cac-the-he-tren-the-gioi-va-viet-nam-31151",
+    "https://vnexpress.net/trieu-hoi-gan-18-000-xe-hyundai-santa-fe-tai-viet-nam-loi-day-an-toan-4549661.html"
+  ],
+  "chua_xac_minh": [
+    "kieu (phân khúc chưa có nguồn)",
+    "dong_co.dung_tich_cc",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh (chưa có lỗi đủ nguồn)"
+  ],
+  "anh": null
+}

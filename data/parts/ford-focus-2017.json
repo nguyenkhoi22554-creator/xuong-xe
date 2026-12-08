@@ -1,0 +1,66 @@
+{
+  "id": "ford-focus-2017",
+  "hang": "Ford",
+  "ten": "Focus",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [
+    "6AT (SelectShift)"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [
+    "2016 (theo bài báo 06/06/2017, ghi là 'năm ngoái'; năm sản xuất không nêu): 2.010 xe Focus lắp ráp tại Việt Nam nằm trong đợt triệu hồi 8.355 xe; lỗi mạch điện bộ điều khiển hộp số (TCM), khắc phục bằng cập nhật phần mềm."
+  ],
+  "ghi_chu": "Theo bài báo 2017, lỗi PowerShift chủ yếu ghi nhận ở Focus đời 2012–2016 (số liệu Mỹ); đời này dùng SelectShift. Thông số động cơ, dẫn động, lốp và mốc bán hàng chưa có nguồn hợp lệ nên để trống.",
+  "nguon": [
+    "https://doanhnhanplus.vn/ford-viet-nam-ra-mat-hai-mau-xe-focus-va-everest-tai-vms-2015-172652.html",
+    "https://baodautu.vn/ford-dinh-khieu-kien-vi-hop-so-ly-hop-kep-powershift-tren-fiesta-focus-dinh-loi-d64631.html",
+    "https://viettimes.vn/xe-ford-bi-loi-hop-so-nguoi-kien-va-hang-da-tim-duoc-tieng-noi-chung-299926.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.tang_ap",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop"
+  ],
+  "anh": null
+}

@@ -1,0 +1,57 @@
+{
+  "id": "vinfast-president-2020",
+  "hang": "VinFast",
+  "ten": "President",
+  "doi": null,
+  "the_he": null,
+  "kieu": "SUV cỡ lớn, 5 chỗ",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 6162,
+      "cong_suat": "420 mã lực",
+      "momen": "624 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "6.2 V8"
+    }
+  ],
+  "hop_so": [
+    "8AT (ZF)"
+  ],
+  "dan_dong": "4 bánh toàn thời gian",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 85,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản giới hạn 500 xe (trang VinFast ghi 'LIMITED-RUN EDITION OF 500 UNITS'). Trang VinFast ghi động cơ V8 6.2 L, 420 mã lực, 624 Nm, hộp số ZF 8 cấp, AWD, bình xăng 85 L, kích thước 5146 x 1987 x 1760 mm, chiều dài cơ sở 3133 mm. Trang VinFast có một chỗ ghi 480 mã lực (ảnh minh họa), chưa thống nhất với 420 mã lực. Lốp chưa có nguồn hãng. Chưa tìm thấy đợt triệu hồi nào tại Việt Nam trong các nguồn đã tra.",
+  "nguon": [
+    "https://shop.vinfastauto.com/vn_en/car-president.html"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "doi",
+    "xuat_xu",
+    "dong_co[0].ma",
+    "dong_co[0].phun_xang",
+    "dong_co[0].tang_ap",
+    "dong_co[0].dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

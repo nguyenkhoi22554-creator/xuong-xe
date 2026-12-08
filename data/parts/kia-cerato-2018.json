@@ -1,0 +1,77 @@
+{
+  "id": "kia-cerato-2018",
+  "hang": "Kia",
+  "ten": "Cerato",
+  "doi": "2018–2021",
+  "the_he": "BD (thế hệ 3)",
+  "kieu": "Sedan hạng C",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "G4NA",
+      "dung_tich_cc": 1999,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 AT (trước nâng cấp); 2.0 AT Premium (nâng cấp 2021, công suất chưa xác minh)"
+    },
+    {
+      "ma": "G4FG",
+      "dung_tich_cc": 1591,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.6 MT, 1.6 SMT, 1.6 AT Deluxe, 1.6 AT Luxury"
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Úc (thông báo 08/2025): thu hồi 9.534 xe Cerato BD và Seltos SP2 đời sản xuất 2020–2022 do vòng piston động cơ 2.0 không đạt chuẩn, có thể làm máy hỏng hoặc chết máy; chưa xác nhận cho xe lắp ráp tại VN."
+  ],
+  "trieu_hoi": [],
+  "ghi_chu": "Có trang thông số 'Cerato 2021' vẫn dùng tên Cerato, nên mốc 2021 là điểm dừng; mốc chuyển sang K3 tại VN chưa đối chiếu. Số liệu công suất và mô-men của hai bản 2.0 mâu thuẫn giữa các nguồn nên để trống. Mã G4NA và G4FG lấy từ drom (Nga), không phải hãng. Tìm kiếm không thấy triệu hồi tại VN; chưa đối chiếu được Cục Đăng kiểm.",
+  "nguon": [
+    "https://www.drom.ru/catalog/kia/cerato/g_2018_8408/",
+    "https://www.carsguide.com.au/kia/cerato/problems/recall"
+  ],
+  "chua_xac_minh": [
+    "dong_co.ma (xác nhận bởi hãng)",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "hop_so",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "xuat_xu",
+    "ap_lop",
+    "lop",
+    "trieu_hoi",
+    "benh (chỉ 1 mục, nguồn Úc)",
+    "doi (năm kết thúc tại VN)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2019_Kia_Cerato_1.6_SX_%2814%29.jpg/960px-2019_Kia_Cerato_1.6_SX_%2814%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2019_Kia_Cerato_1.6_SX_(14).jpg",
+    "ten_file": "2019 Kia Cerato 1.6 SX (14).jpg",
+    "tac_gia": "Bindydad123",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "hyundai-custin-2023",
+  "hang": "Hyundai",
+  "ten": "Custin",
+  "doi": "2023–nay",
+  "the_he": null,
+  "kieu": "MPV 7 chỗ",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": "Smartstream 1.5T-GDi (G4FS)",
+      "dung_tich_cc": 1497,
+      "cong_suat": "170 mã lực tại 5.500 vòng/phút",
+      "momen": "253 Nm tại 1.500–4.000 vòng/phút",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.5T-GDi Tiêu chuẩn, 1.5T-GDi Đặc biệt"
+    },
+    {
+      "ma": "Smartstream 2.0T-GDi (G4NN)",
+      "dung_tich_cc": 1975,
+      "cong_suat": "236 mã lực tại 6.000 vòng/phút",
+      "momen": "353 Nm tại 1.500–4.000 vòng/phút",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0T-GDi Cao cấp"
+    }
+  ],
+  "hop_so": [
+    "8AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 58,
+  "lop": [
+    "225/60R17",
+    "225/55R18"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bảng VnExpress ghi 1.5T là Smartstream 1.5T-GDi, còn bài oto (9/2023) ghi 'Turbo-GDi Gamma II' mã G4FS (1.5T) và G4NN (2.0T): tên họ động cơ khác nhau, mã và số liệu thống nhất. Bài ghi tất cả bản dùng hộp số 8 cấp; bản Cao cấp dùng 2.0T. Chỉ có bản xăng, không có bản dầu.",
+  "nguon": [
+    "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-custin-2023-1-5-tieu-chuan-727",
+    "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-custin-articleid-3rjke8r"
+  ],
+  "chua_xac_minh": [
+    "dong_co.dan_dong_cam",
+    "dan_dong (bài chưa tách theo bản)",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh (không tìm được lỗi có nguồn)",
+    "trieu_hoi (chưa tìm thấy đợt nào trong nguồn đã đọc)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Hyundai_Custin_1.5_T-GDI_GLS_2024_%282%29.jpg/960px-Hyundai_Custin_1.5_T-GDI_GLS_2024_%282%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Hyundai_Custin_1.5_T-GDI_GLS_2024_(2).jpg",
+    "ten_file": "Hyundai Custin 1.5 T-GDI GLS 2024 (2).jpg",
+    "tac_gia": "Ethan Llamas",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

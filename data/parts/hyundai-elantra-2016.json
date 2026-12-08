@@ -1,0 +1,82 @@
+{
+  "id": "hyundai-elantra-2016",
+  "hang": "Hyundai",
+  "ten": "Elantra",
+  "doi": "2016–chưa rõ",
+  "the_he": null,
+  "kieu": "Sedan hạng C",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1591,
+      "cong_suat": "128 mã lực (Doanh Nhân Plus 2016, bản Gamma II 1.6; không ghi vòng tua)",
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.6 MT, 1.6 AT"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": "156 mã lực tại 6.200 vòng/phút (Tiền Phong 2016; Doanh Nhân Plus cũng ghi 156 mã lực)",
+      "momen": "196 Nm tại 4.000 vòng/phút (Tiền Phong 2016)",
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 AT"
+    }
+  ],
+  "hop_so": [
+    "6MT",
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Elantra thế hệ AD ra mắt VN năm 2016 với 3 bản 1.6 MT, 1.6 AT và 2.0 AT, giá 615–739 triệu (Tiền Phong). Động cơ 1.6 Gamma II 128 mã lực (Doanh Nhân Plus) và 2.0 Nu 156 mã lực, 196 Nm (Tiền Phong). Hộp số 6 cấp, số sàn hoặc tự động (Doanh Nhân Plus). Chưa tra cứu lỗi, triệu hồi và xuất xứ; năm kết thúc bán chưa xác minh.",
+  "nguon": [
+    "https://doanhnhanplus.vn/hyundai-thanh-cong-bung-no-voi-man-ra-mat-elantra-2016-199292.html",
+    "https://tienphong.vn/danh-gia-hyundai-elantra-2016-van-hanh-the-nao-post899097.tpo"
+  ],
+  "chua_xac_minh": [
+    "doi (năm kết thúc)",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma (Gamma II và Nu là tên động cơ)",
+    "dong_co.momen (bản 1.6)",
+    "dong_co.cong_suat (vòng tua bản 1.6)",
+    "dong_co.tang_ap",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.dung_tich_cc (bản 2.0)",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2012_Hyundai_Elantra_%28MD2%29_Elite_sedan_%282015-07-03%29_01.jpg/960px-2012_Hyundai_Elantra_%28MD2%29_Elite_sedan_%282015-07-03%29_01.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2012_Hyundai_Elantra_(MD2)_Elite_sedan_(2015-07-03)_01.jpg",
+    "ten_file": "2012 Hyundai Elantra (MD2) Elite sedan (2015-07-03) 01.jpg",
+    "tac_gia": "OSX",
+    "giay_phep": "Public domain"
+  }
+}

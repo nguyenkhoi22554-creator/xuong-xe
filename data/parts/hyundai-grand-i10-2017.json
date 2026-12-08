@@ -1,0 +1,72 @@
+{
+  "id": "hyundai-grand-i10-2017",
+  "hang": "Hyundai",
+  "ten": "Grand i10",
+  "doi": "2017–2018",
+  "the_he": null,
+  "kieu": "Hatchback hạng A và Sedan hạng A",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": "Kappa 1.2",
+      "dung_tich_cc": 1197,
+      "cong_suat": "87 mã lực tại 6.000 vòng/phút",
+      "momen": "120 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.2 AT"
+    }
+  ],
+  "hop_so": [
+    "4AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [
+    "165/65R14"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Bu lông bắt puli trục khuỷu có thể gãy, gây chết máy đột ngột (đã triệu hồi, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2018 (tháng 5): 178 xe 1.2 AT (sản xuất 21–30/3/2018) lắp nhầm phanh đĩa sau thay vì tang trống; Hyundai Thành Công sửa miễn phí (một số nguồn ghi gần 200 xe).",
+    "2018 (tháng 10): 11.540 xe 1.2 (sản xuất 7/6/2017–31/3/2018, 6 phiên bản) do bu lông bắt puli trục khuỷu có thể gãy; thay puli trục khuỷu, khoảng 1 giờ/xe."
+  ],
+  "ghi_chu": "Bản lắp ráp đầu tiên (bài VnExpress 30/8/2017) có 87 mã lực, khác 83 mã lực của đời 2021 nên tách riêng. Năm kết thúc đời này chưa xác minh.",
+  "nguon": [
+    "https://vnexpress.net/hyundai-grand-i10-lap-o-viet-nam-nhung-khac-biet-voi-ban-nhap-khau-3631161.html",
+    "https://oto.com.vn/thi-truong-o-to/toan-canh-vu-viec-hyundai-grand-i10-gap-loi-lien-tiep-tai-viet-nam-articleid-fsm7hy3",
+    "https://www.danhgiaxe.com/cac-loi-thuong-gap-tren-hyundai-grand-i10-28606"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "doi (năm kết thúc)",
+    "dong_co.ma (chỉ có tên Kappa 1.2)",
+    "dong_co.dung_tich_cc (bài chỉ ghi 1,2 L; 1197 cc theo đời 2021)",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "hop_so (chưa rõ có bản MT không)",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "ap_lop",
+    "benh (mới có 1 lỗi đủ nguồn)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2017_Hyundai_Grand_i10_Sedan.jpg/960px-2017_Hyundai_Grand_i10_Sedan.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2017_Hyundai_Grand_i10_Sedan.jpg",
+    "ten_file": "2017 Hyundai Grand i10 Sedan.jpg",
+    "tac_gia": "RL GNZLZ",
+    "giay_phep": "CC BY-SA 2.0"
+  }
+}

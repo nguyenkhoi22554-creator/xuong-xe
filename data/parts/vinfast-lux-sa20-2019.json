@@ -1,0 +1,64 @@
+{
+  "id": "vinfast-lux-sa20-2019",
+  "hang": "VinFast",
+  "ten": "Lux SA2.0",
+  "doi": null,
+  "the_he": null,
+  "kieu": "SUV 5 chỗ",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1997,
+      "cong_suat": "228 mã lực",
+      "momen": "350 Nm",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Base, Advanced, Premium (phân bổ công suất theo bản chưa xác minh)"
+    }
+  ],
+  "hop_so": [
+    "8AT"
+  ],
+  "dan_dong": "Cầu sau",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 85,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Trang VinFast ghi động cơ 2.0 L tăng áp, 228 mã lực, 350 Nm, hộp số 8 cấp, bình xăng 85 L, dẫn động cầu sau; một bản có tùy chọn 4 bánh toàn thời gian (AWD), chưa xác minh bản nào. Trang VinFast ghi 5 chỗ. Đã bỏ mục 175 mã lực (công bố 2018) vì không có số liệu hãng. Mã động cơ, lốp và kiểu phun xăng chưa có nguồn hãng. Chưa tìm thấy đợt triệu hồi nào của Lux SA2.0 tại Việt Nam trong các nguồn đã tra.",
+  "nguon": [
+    "https://shop.vinfastauto.com/vn_en/o-to-vinfast-lux-sa.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "xuat_xu",
+    "dong_co[0].ma",
+    "dong_co[0].phun_xang",
+    "dong_co[0].dan_dong_cam",
+    "dong_co[0].phien_ban",
+    "dan_dong (bản AWD)",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/VinFast_LUX_SA2.0_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg/960px-VinFast_LUX_SA2.0_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:VinFast_LUX_SA2.0_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg",
+    "ten_file": "VinFast LUX SA2.0 - Mondial de l'Automobile de Paris 2018 - 001.jpg",
+    "tac_gia": "Thesupermat",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

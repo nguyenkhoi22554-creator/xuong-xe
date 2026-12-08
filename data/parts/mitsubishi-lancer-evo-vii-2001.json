@@ -1,0 +1,83 @@
+{
+  "id": "mitsubishi-lancer-evo-vii-2001",
+  "nhom": "jdm",
+  "hang": "Mitsubishi",
+  "ten": "Lancer Evolution VII",
+  "doi": "2001–2002",
+  "the_he": "CT9A (GH-CT9A)",
+  "kieu": "Sedan 4 cửa hiệu năng cao",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "4G63T",
+      "dung_tich_cc": 1997,
+      "cong_suat": "280 PS",
+      "momen": "39 kg·m tại 3.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "GSR, RS (2001–2002)"
+    },
+    {
+      "ma": "4G63T",
+      "dung_tich_cc": 1997,
+      "cong_suat": "272 PS",
+      "momen": "35 kg·m tại 3.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "GT-A (2002, hộp số tự động 5AT)"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "5AT"
+  ],
+  "dan_dong": "4 bánh toàn thời gian",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng cao cấp (ハイオク)",
+  "binh_xang_l": 48,
+  "lop": [
+    "235/45ZR17 (GSR)",
+    "225/45ZR17 (GT-A)",
+    "205/65R15 (RS)"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Cảm biến O2 có gia nhiệt dễ vỡ do khe thông hơi của nắp bảo vệ phần tử thiết kế chưa phù hợp: hơi nước khi khởi động nguội bám vào phần tử, có thể làm hỏng cảm biến và vượt chuẩn khí thải (đã triệu hồi, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2002 (đơn số 858, khai báo 20/08/2002): thay cảm biến O2 có gia nhiệt cho xe CT9A sản xuất 01–08/2001 và 01–04/2002."
+  ],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Số liệu lấy từ catalogue Nhật đăng lại trên Carsensor. Tách file vì hộp số đổi từ 5MT (VII) sang 6MT (VIII). Catalogue ghi mã 4G63 không có hậu tố T.",
+  "nguon": [
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/M001G001/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/M001G002/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/M002G001/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/M002G002/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/M002G003/",
+    "https://recall.mitsubishi-motors.co.jp/Recall/displayselect.do?orderno=10858"
+  ],
+  "chua_xac_minh": [
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "ap_lop",
+    "benh"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Mitsubishi_Lancer_Evolution_7_2002_%2850256707166%29.jpg/960px-Mitsubishi_Lancer_Evolution_7_2002_%2850256707166%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_Evolution_7_2002_(50256707166).jpg",
+    "ten_file": "Mitsubishi Lancer Evolution 7 2002 (50256707166).jpg",
+    "tac_gia": "RL GNZLZ from Chile",
+    "giay_phep": "CC BY-SA 2.0"
+  }
+}

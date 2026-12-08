@@ -1,0 +1,122 @@
+{
+  "id": "toyota-mr2-sw20-1989",
+  "nhom": "jdm",
+  "hang": "Toyota",
+  "ten": "MR2 (SW20)",
+  "doi": "1989–1999",
+  "the_he": "SW20 (E-SW20)",
+  "kieu": "Coupé 2 cửa, 2 chỗ, động cơ đặt giữa",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "3S-GTE",
+      "dung_tich_cc": 1998,
+      "cong_suat": "225 PS (165 kW) tại 6.000 vòng/phút",
+      "momen": "31,0 kgf·m (304,0 N·m) tại 3.200 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "GT, GT-S (10/1989–10/1993), 5MT"
+    },
+    {
+      "ma": "3S-GTE",
+      "dung_tich_cc": 1998,
+      "cong_suat": "245 PS (180 kW) tại 6.000 vòng/phút",
+      "momen": "31,0 kgf·m (304,0 N·m) tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "GT, GT-S (10/1993–8/1999), 5MT"
+    },
+    {
+      "ma": "3S-GE",
+      "dung_tich_cc": 1998,
+      "cong_suat": "165 PS (121 kW) tại 6.800 vòng/phút",
+      "momen": "19,5 kgf·m (191,2 N·m) tại 4.800 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "G, G Limited (10/1989–10/1993), 5MT hoặc 4AT"
+    },
+    {
+      "ma": "3S-GE",
+      "dung_tich_cc": 1998,
+      "cong_suat": "180 PS (132 kW) tại 7.000 vòng/phút",
+      "momen": "19,5 kgf·m (191,2 N·m) tại 4.800 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "G, G Limited (10/1993–12/1997), 5MT hoặc 4AT"
+    },
+    {
+      "ma": "3S-GE",
+      "dung_tich_cc": 1998,
+      "cong_suat": "200 PS (147 kW) tại 7.000 vòng/phút",
+      "momen": "21,0 kgf·m (205,9 N·m) tại 6.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "G (VVT-i), 12/1997–8/1999, 5MT hoặc 4AT"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "4AT"
+  ],
+  "dan_dong": "Cầu sau",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng không chì cao cấp (ハイオク), theo catalogue Toyota và response.jp",
+  "binh_xang_l": 54,
+  "lop": [
+    "195/55R15 (trước)",
+    "225/50R15 (sau)"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Rò rỉ dầu quanh nắp timing phía dưới và quanh bơm dầu/phốt trục bơm, được nhiều chủ xe ghi nhận trên diễn đàn (nguồn thứ cấp)."
+  ],
+  "trieu_hoi": [],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Đây là một mục gộp các đợt thay đổi công suất: 3S-GTE 225 PS (1989–1993) lên 245 PS (từ 10/1993); 3S-GE 165 PS (1989–1993), 180 PS (1993–1997), 200 PS VVT-i (từ 12/1997). Hộp số 4AT chỉ có ở bản G (3S-GE); bản GT và GT-S dùng 5MT. Lốp 195/55R15 và 225/50R15 lấy từ catalogue response.jp cho bản GT-S (các đợt 1991–1999); bản G chưa xác minh cỡ lốp. Dây đai cam và lỗi rò dầu chỉ có nguồn thứ cấp (diễn đàn chủ xe). Không tìm thấy triệu hồi MLIT cho SW20 trong tìm kiếm, chưa tra theo khung xe.",
+  "nguon": [
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-MR2/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-MR2/198910/1002259/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-MR2/198910/1002252/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-MR2/199112/1002269/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-MR2/199112/1002290/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-MR2/199310/1002279/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-MR2/199310/1002272/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-MR2/199606/1007046/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-MR2/199712/1002263/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-MR2/199712/1002258/",
+    "https://response.jp/assistance/catalog/model/TO/S028/F002/M003/G002/",
+    "https://response.jp/assistance/catalog/model/TO/S028/F002/M005/G002/",
+    "https://www.mr2oc.com/threads/timing-belt-replacement-questions.692712/",
+    "https://www.mr2.org.nz/phpbb3/viewtopic.php?t=15847"
+  ],
+  "chua_xac_minh": [
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/1993_Toyota_MR2_Turbo_Interior.jpg/960px-1993_Toyota_MR2_Turbo_Interior.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:1993_Toyota_MR2_Turbo_Interior.jpg",
+    "ten_file": "1993 Toyota MR2 Turbo Interior.jpg",
+    "tac_gia": "4AGZE",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

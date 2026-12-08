@@ -1,0 +1,81 @@
+{
+  "id": "mercedes-benz-c-class-2021",
+  "hang": "Mercedes-Benz",
+  "ten": "C-Class",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": true,
+      "dan_dong_cam": null,
+      "phien_ban": "C200 Avantgarde, C200 Avantgarde Plus (EQ Boost)"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": true,
+      "dan_dong_cam": null,
+      "phien_ban": "C300 AMG (EQ Boost)"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "C43 AMG 4MATIC (4 bánh)"
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": null,
+  "ghi_chu": "EQ Boost là hybrid nhẹ 48V. Bản C63 S E Performance (PHEV) không đưa vào vì chưa có nguồn chính thức. Dầu nhớt: chưa xác minh tiêu chuẩn MB (229.5 hay 229.71) theo động cơ từ sách hướng dẫn, để trống. Thông số động cơ, hộp số, bình xăng, lốp chưa có nguồn chính thức để đối chiếu nên để trống.",
+  "nguon": [],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "hop_so",
+    "dan_dong",
+    "xang",
+    "binh_xang_l",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

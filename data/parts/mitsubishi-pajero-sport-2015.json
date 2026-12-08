@@ -1,0 +1,66 @@
+{
+  "id": "mitsubishi-pajero-sport-2015",
+  "hang": "Mitsubishi",
+  "ten": "Pajero Sport",
+  "doi": "2015–2019",
+  "the_he": null,
+  "kieu": "SUV cỡ D, khung rời",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "6B31",
+      "dung_tich_cc": 2998,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Theo oto.com.vn, động cơ xăng bị bỏ hẳn khỏi Pajero Sport từ đợt nâng cấp 2020 (chỉ còn bản dầu). Dây cam curoa theo AutoPadre cho 3.0 V6 (ghi thay mỗi 105.000 dặm, khoảng 169.000 km). Đợt triệu hồi 2017 không gồm xe Pajero Sport nhập khẩu theo nguồn tra cứu. Trang Zigwheels VN ghi 2026 có bản xăng 4x4 nhưng thông số tự mâu thuẫn, chưa đưa vào. Công suất, momen, hộp số, lốp, bình xăng và xuất xứ chưa có nguồn đáng tin, nên để trống.",
+  "nguon": [
+    "https://www.autopadre.com/belt-or-chain/mitsubishi-outlander",
+    "https://oto.com.vn/thong-so-ky-thuat/xe-mitsubishi-pajero-sport-2020-moi-nhat-viet-nam-articleid-ef3l154",
+    "https://zigwheels.vn/new-cars/mitsubishi/pajero-sport/specifications"
+  ],
+  "chua_xac_minh": [
+    "kieu",
+    "the_he",
+    "xuat_xu",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.phien_ban",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mitsubishi_Pajero_Sport_II_China_2014-04-20.JPG/960px-Mitsubishi_Pajero_Sport_II_China_2014-04-20.JPG",
+    "trang": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Pajero_Sport_II_China_2014-04-20.JPG",
+    "ten_file": "Mitsubishi Pajero Sport II China 2014-04-20.JPG",
+    "tac_gia": "Navigator84",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

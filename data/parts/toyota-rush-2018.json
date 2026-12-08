@@ -1,0 +1,62 @@
+{
+  "id": "toyota-rush-2018",
+  "hang": "Toyota",
+  "ten": "Rush",
+  "doi": "2018–2022",
+  "the_he": null,
+  "kieu": "SUV 7 chỗ",
+  "xuat_xu": "Nhập khẩu (Indonesia; một nguồn ghi Thái Lan)",
+  "dong_co": [
+    {
+      "ma": "2NR-VE",
+      "dung_tich_cc": null,
+      "cong_suat": "102 mã lực tại 6.300 vòng/phút",
+      "momen": "134 Nm tại 4.200 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "S 1.5 AT (bản duy nhất)"
+    }
+  ],
+  "hop_so": [
+    "4AT"
+  ],
+  "dan_dong": "Cầu sau",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 45,
+  "lop": [
+    "215/60R17"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Ra mắt VN năm 2018 (các nguồn ghi tháng 3 hoặc 25/9/2018); bản S 1.5 AT giá 668 triệu khi ra mắt, mytour 04/2024 ghi 634 triệu. Ngừng bán mới khoảng tháng 4–5/2022 theo báo chí (không có thông báo chính thức). Bài oto.com.vn 06/2019 ghi 1,5 L, 2NR-VE, 102 mã lực tại 6.300 vòng/phút, 134 Nm tại 4.200 vòng/phút, 4AT, cầu sau, bình xăng 45 L, lốp 215/60R17, kích thước 4435 x 1695 x 1705 mm, chiều dài cơ sở 2685 mm. Các nguồn không thống nhất xuất xứ; bản G và bản MT chưa thấy trong nguồn đã kiểm.",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/toyota-rush-2019-kem-gia-lan-banh-moi-nhat-articleid-o2gjwew",
+    "https://oto.com.vn/thi-truong-o-to/toyota-rush-am-tham-roi-khoi-khach-viet-con-man-ma-xe-cu-articleid-8tblv6o"
+  ],
+  "chua_xac_minh": [
+    "xuat_xu",
+    "dong_co.dung_tich_cc",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Toyota_Rush_1.5_LEi_2017_%2833044367040%29_%282%29.jpg/960px-Toyota_Rush_1.5_LEi_2017_%2833044367040%29_%282%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Toyota_Rush_1.5_LEi_2017_(33044367040)_(2).jpg",
+    "ten_file": "Toyota Rush 1.5 LEi 2017 (33044367040) (2).jpg",
+    "tac_gia": "RL GNZLZ from Chile",
+    "giay_phep": "CC BY-SA 2.0"
+  }
+}

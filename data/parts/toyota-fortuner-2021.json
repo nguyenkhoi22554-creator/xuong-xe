@@ -1,0 +1,63 @@
+{
+  "id": "toyota-fortuner-2021",
+  "hang": "Toyota",
+  "ten": "Fortuner",
+  "doi": "2021–nay",
+  "the_he": "AN160 (All-new 2021, bản máy xăng 2.7 L)",
+  "kieu": "SUV 7 chỗ",
+  "xuat_xu": "Nhập khẩu Indonesia",
+  "dong_co": [
+    {
+      "ma": "2TR-FE",
+      "dung_tich_cc": 2694,
+      "cong_suat": "164 mã lực tại 5.200 vòng/phút",
+      "momen": "245 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.7AT 4x2; Legender 2.7AT 4x2; Legender 2.7AT 4x4 (bản xăng nhập khẩu)"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": "Cầu sau (bản 4x2)",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [
+    "265/50R20"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Chỉ liệt kê bản máy xăng 2.7 L (2TR-FE, Dual VVT-i). Bảng giá Toyota VN T6/2026: 2.7AT 4x2 1.155 tỷ, Legender 2.7AT 4x2 1.29 tỷ, Legender 2.7AT 4x4 1.395 tỷ (2694 cc, 6AT, 7 chỗ, nhập Indonesia). Bài mytour cập nhật 11/2026 ghi 4x2 1.130 tỷ và 4x4 1.230 tỷ (giá cũ, không dùng). Lốp 265/50R20 là bản mâm 20 inch; bản tiêu chuẩn mâm 18 inch, kích thước lốp chưa xác minh. Chưa xác minh bản xăng có bán tại VN trước 2021 hay không.",
+  "nguon": [
+    "https://toyota.com.vn/fortuner",
+    "https://toyota.com.vn/corolla-altis",
+    "https://mytour.vn/vi/blog/bai-viet/toyota-fortuner-phien-ban-may-xang-nhap-khau-gia-ca-va-cac-thong-so.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Toyota_Fortuner_4x4_Legender_%28LTD%29_2022.jpg/960px-Toyota_Fortuner_4x4_Legender_%28LTD%29_2022.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_4x4_Legender_(LTD)_2022.jpg",
+    "ten_file": "Toyota Fortuner 4x4 Legender (LTD) 2022.jpg",
+    "tac_gia": "Captainmorlypogi1959",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

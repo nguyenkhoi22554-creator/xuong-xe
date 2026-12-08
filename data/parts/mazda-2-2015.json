@@ -1,0 +1,64 @@
+{
+  "id": "mazda-2-2015",
+  "hang": "Mazda",
+  "ten": "Mazda2",
+  "doi": "2015–nay",
+  "the_he": null,
+  "kieu": "Hatchback hạng B",
+  "xuat_xu": "Lắp ráp trong nước (Vina-Mazda, 2015–2016) và nhập khẩu Thái Lan (ít nhất từ 06/2018)",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1496,
+      "cong_suat": "110 mã lực tại 6.000 vòng/phút",
+      "momen": "144 Nm tại 4.000 vòng/phút",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.5 AT, 1.5 Deluxe, 1.5 Luxury"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": "1.5: 4,2 L có thay lọc (sổ tay Mazda bản toàn cầu 2019)"
+  },
+  "xang": null,
+  "binh_xang_l": 44,
+  "lop": [
+    "185/65R15",
+    "185/60R16"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Đèn báo lỗi động cơ (check engine) do muội than làm nghẹt đầu kim phun 1.5L, khiến xe thiếu xăng; Thaco đã triệu hồi 4.809 xe lắp ráp 07/2015–09/2016 (xem trieu_hoi).",
+    "Bơm nhiên liệu trong bình lỗi, có thể làm xe rung giật, khó nổ hoặc chết máy; đợt triệu hồi 2021 gồm cả Mazda2 lắp ráp trong nước và nhập Thái Lan (xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2016–2017: Thaco triệu hồi 4.809 xe Mazda2 1.5L lắp ráp tại Vina-Mazda (07/2015–09/2016) do muội than làm nghẹt đầu kim phun; xử lý bằng súc rửa, cập nhật phần mềm tăng áp suất phun và thay ống nhiên liệu.",
+    "2021: Thaco triệu hồi 61.517 xe Mazda (trong đó có 3.369 Mazda2 nhập Thái Lan, 06/2018–08/2019) để thay bơm nhiên liệu áp suất thấp."
+  ],
+  "ghi_chu": "Thông số 1.5 theo trang hãng mazdamotors.vn: 110 mã lực và 144 Nm (báo baonghean.vn ghi cùng số; dùng số của hãng). Trang hãng liệt kê bản AT và Deluxe với lốp 185/65R15, bản Luxury với lốp 185/60R16. Tiêu thụ và mã động cơ chưa xác minh; trang hãng không ghi mã. Sổ tay 2019 (bản toàn cầu) có thêm động cơ 1.3L với bình 35 L; chưa xác minh VN có bán bản 1.3L hay không.",
+  "nguon": [
+    "https://mazdamotors.vn/vehicles/mazda2/grades/",
+    "https://mazdamotors.vn/media/vctkrr1s/new-mazda2-04-2020.pdf",
+    "https://baonghean.vn/en/print/10316247.html",
+    "https://owners-manual.mazda.com/gen/en/mazda2/mazda2_8hg7ee19g/contents/10020104.html",
+    "https://baodautu.vn/thaco-trieu-hoi-4800-xe-mazda2-de-sua-loi-ca-vang-d53900.html",
+    "https://news.tuoitre.vn/vietnams-thaco-recalls-over-61000-mazda-cars-over-faulty-fuel-pumps-10361056.htm"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "doi",
+    "dong_co",
+    "dau_may.cap",
+    "xang",
+    "ap_lop",
+    "kieu"
+  ],
+  "anh": null
+}

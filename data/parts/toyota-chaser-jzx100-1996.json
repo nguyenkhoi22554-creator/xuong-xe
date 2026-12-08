@@ -1,0 +1,84 @@
+{
+  "id": "toyota-chaser-jzx100-1996",
+  "nhom": "jdm",
+  "hang": "Toyota",
+  "ten": "Chaser (JZX100)",
+  "doi": "1996–2001",
+  "the_he": "JZX100 (E-JZX100)",
+  "kieu": "Sedan hardtop 4 cửa (không trụ B)",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "1JZ-GTE",
+      "dung_tich_cc": 2491,
+      "cong_suat": "280 PS (vòng/phút chưa ghi trong nguồn)",
+      "momen": "38,5 kgf·m tại 2.400 vòng/phút (N·m chưa ghi trong nguồn)",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "2.5 Tourer V"
+    },
+    {
+      "ma": "1JZ-GE",
+      "dung_tich_cc": 2491,
+      "cong_suat": "200 PS (147 kW) tại 6.000 vòng/phút",
+      "momen": "26,0 kgf·m (255,0 N·m) tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "2.5 Tourer S (VVT-i)"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "4AT"
+  ],
+  "dan_dong": "Cầu sau",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng không chì cao cấp (ハイオク), theo catalogue Toyota và carsensor",
+  "binh_xang_l": 70,
+  "lop": [
+    "205/55R16 (trước)",
+    "225/50R16 (sau)"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [
+    "1999 (18/05/1999): bi cầu dưới (lower ball joint) chế tạo hoặc lắp ráp không đúng, có thể mòn bất thường hoặc tách khỏi khớp cầu; thay cụm bi cầu dưới và khớp tại đại lý Toyota. Danh sách có mã E-JZX100, sản xuất chung 7/1995–8/1998.",
+    "2003 (20/05/2003): mối hàn một trong hai giá đỡ hộp số lái lên khung phụ có thể gãy khi đánh lái qua lại nhiều lần; kiểm tra và thay chi tiết hàn không đạt. Danh sách có E-JZX100 và GF-JZX100, sản xuất chung 3/1995–2/1999."
+  ],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Mục này gộp 1JZ-GTE (Tourer V) và 1JZ-GE VVT-i (Tourer S) vì cùng nền tảng và cùng thời kỳ bán. Thông số 1JZ-GE lấy từ catalogue Toyota của Mark II cùng nền tảng JZX100 (cùng mã 1JZ-GE, 200 PS, 26,0 kgf·m, hộp số ECT-E 4AT); trang Toyota về Chaser cũng ghi 200 PS trong bảng nhưng 180 PS trong phần văn bản, chưa thống nhất. Cỡ lốp chỉ xác minh cho Tourer V (carsensor). Một số trang ghi bản GF-JZX100 Tourer S Limited dùng 5AT, chưa đối chiếu. Đã loại JZX101 (3.0 L 2JZ-GE) và GX100 (1G-FE) vì ngoài phạm vi. Nội dung triệu hồi lấy từ trang Toyota 1999 và 2003, một phần văn bản không rõ; các PDF MLIT tìm được chưa đọc được nên chưa đối chiếu. Dây đai cam chỉ có trang sản phẩm dây cam 1JZ (nguồn thứ cấp).",
+  "nguon": [
+    "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60011062/index.html",
+    "https://www.carsensor.net/catalog/toyota/chaser/F003/M001G001/",
+    "https://www.carsensor.net/catalog/toyota/chaser/F003/M002G001/",
+    "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-MARK_II/199609/1001110/",
+    "https://toyota.jp/recall/1999/19990518.html",
+    "https://toyota.jp/recall/2003/20030520.html",
+    "https://redlineperformance.co.nz/product/hks-cambelt-timing-belt-chaser-markii-1jz"
+  ],
+  "chua_xac_minh": [
+    "dong_co.cong_suat",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/1998_Toyota_Chaser_Tourer.jpg/960px-1998_Toyota_Chaser_Tourer.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:1998_Toyota_Chaser_Tourer.jpg",
+    "ten_file": "1998 Toyota Chaser Tourer.jpg",
+    "tac_gia": "SSG1326",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

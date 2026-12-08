@@ -1,0 +1,77 @@
+{
+  "id": "honda-integra-dc2-type-r-1995",
+  "nhom": "jdm",
+  "hang": "Honda",
+  "ten": "Integra Type R",
+  "doi": "1995–2001",
+  "the_he": "DC2 (E-DC2, sau là GF-DC2)",
+  "kieu": "Coupe 3 cửa (dài 4.380 mm)",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "B18C",
+      "dung_tich_cc": 1797,
+      "cong_suat": "200 PS (net) tại 8.000 vòng/phút",
+      "momen": "18,5 kgm (net) tại 7.500 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "TYPE R (E-DC2, catalogue 1995.08)"
+    },
+    {
+      "ma": "B18C",
+      "dung_tich_cc": 1797,
+      "cong_suat": "200 PS (net) tại 8.000 vòng/phút",
+      "momen": "19,0 kgm (net) tại 6.200 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "TYPE R (GF-DC2, catalogue lưu trữ đến 6/2001)"
+    }
+  ],
+  "hop_so": [
+    "5MT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng không chì cao cấp (無鉛プレミアムガソリン仕様, theo catalogue Honda; chưa có chỉ số RON)",
+  "binh_xang_l": 50,
+  "lop": [
+    "195/55R15 84V",
+    "215/45ZR16"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Túi khí người lái: bộ nổ (inflator) có thể hút ẩm, khi va chạm có nguy cơ không bung đúng (đã triệu hồi, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2020: Honda thu hồi (đơn 4646, 23/01/2020) túi khí người lái của E-DC2 (1/1998–7/1999, 881 xe) và GF-DC2 (7/1999–12/1999, 308 xe); thay bộ nổ dự phòng."
+  ],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Catalogue ghi mô-men E-DC2 18,5 kgm, GF-DC2 19,0 kgm; mốc đổi mã chưa xác định.",
+  "nguon": [
+    "https://www.honda.co.jp/factbook/auto/INTEGRA/19950824/in95-012.html",
+    "https://www.honda.co.jp/auto-archive/integra/3door/type-r2001/grade_data/",
+    "https://global.honda/jp/tech/engine/car/B18C_integratyper_vtec/",
+    "https://www.honda.co.jp/recall/auto/info/200123_4646.html"
+  ],
+  "chua_xac_minh": [
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "ap_lop",
+    "xang",
+    "benh"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/1995-1998_Honda_Integra_Type_R.JPG/960px-1995-1998_Honda_Integra_Type_R.JPG",
+    "trang": "https://commons.wikimedia.org/wiki/File:1995-1998_Honda_Integra_Type_R.JPG",
+    "ten_file": "1995-1998 Honda Integra Type R.JPG",
+    "tac_gia": "TTTNIS",
+    "giay_phep": "CC BY-SA 3.0"
+  }
+}

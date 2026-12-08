@@ -1,0 +1,72 @@
+{
+  "id": "toyota-innova-cross-2023",
+  "hang": "Toyota",
+  "ten": "Innova Cross",
+  "doi": "2023–nay",
+  "the_he": null,
+  "kieu": "MPV 7 chỗ",
+  "xuat_xu": "Nhập khẩu Indonesia",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1987,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0G, 2.0V (bản xăng)"
+    },
+    {
+      "ma": "M20A-FKS",
+      "dung_tich_cc": 1987,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": true,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0HEV"
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Toyota VN giới thiệu thế hệ mới 12/10/2023 (nhập nguyên chiếc từ Indonesia). Trang Toyota VN ghi bản 2.0HEV 960 triệu, 7 chỗ, xuất xứ Indonesia, động cơ M20A-FKS. Giá bản 2.0G 730 triệu theo báo Lâm Đồng (T11/2026). Thông số công suất, momen, hộp số, bình xăng và lốp của bản xăng và bản HEV chưa có nguồn hãng; cần đối chiếu với Toyota Việt Nam.",
+  "nguon": [
+    "https://toyota.com.vn/innova-cross",
+    "https://baolamdong.vn/toyota-innova-cross-thang-112026-gia-tu-730-trieu-dong-uu-dai-lai-suat-hoac-ho-tro-truoc-ba-474480.html"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "dong_co[0].ma",
+    "dong_co[0].cong_suat",
+    "dong_co[0].momen",
+    "dong_co[0].phun_xang",
+    "dong_co[0].dan_dong_cam",
+    "dong_co[1].cong_suat",
+    "dong_co[1].momen",
+    "dong_co[1].dan_dong_cam",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

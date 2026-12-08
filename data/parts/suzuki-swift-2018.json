@@ -1,0 +1,63 @@
+{
+  "id": "suzuki-swift-2018",
+  "hang": "Suzuki",
+  "ten": "Swift",
+  "doi": "2018–chưa rõ",
+  "the_he": null,
+  "kieu": "Hatchback hạng B",
+  "xuat_xu": "Nhập khẩu",
+  "dong_co": [
+    {
+      "ma": "K12M",
+      "dung_tich_cc": 1197,
+      "cong_suat": "82 mã lực tại 6.000 vòng/phút",
+      "momen": "113 Nm tại 4.200 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "GL, GLX"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 37,
+  "lop": [
+    "185/55R16"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Suzuki Việt Nam giới thiệu Swift thế hệ mới (oto.com.vn, 2019): động cơ 1.2 K12M, 82 mã lực tại 6.000, 113 Nm tại 4.200, hộp số vô cấp CVT, dẫn động cầu trước, phun xăng đa điểm, lốp 185/55R16. Bình xăng 37 L và hộp số CVT cho cả GL và GLX được xác nhận lại trong bài oto.com.vn. Nước nhập khẩu cụ thể chưa xác minh. Một số nguồn Thái ghi 83 mã lực và 108 Nm cho bản Thái, không phải số VN. Năm ngừng bán chưa rõ.",
+  "nguon": [
+    "https://oto.com.vn/danh-gia-xe/suzuki-swift-2019-vua-ra-mat-tai-viet-nam-aaid913",
+    "https://oto.com.vn/thi-truong-o-to/vms-2019-suzuki-gay-bat-ngo-khi-gioi-thieu-4-mau-xe-nhap-tre-trung-ca-tinh-articleid-oetj735"
+  ],
+  "chua_xac_minh": [
+    "doi (năm kết thúc)",
+    "the_he",
+    "xuat_xu (nước nhập khẩu)",
+    "dong_co.tang_ap",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Suzuki_Swift_Sport%2C_GIMS_2018%2C_Le_Grand-Saconnex%281X7A0523%29.jpg/960px-Suzuki_Swift_Sport%2C_GIMS_2018%2C_Le_Grand-Saconnex%281X7A0523%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_Sport,_GIMS_2018,_Le_Grand-Saconnex(1X7A0523).jpg",
+    "ten_file": "Suzuki Swift Sport, GIMS 2018, Le Grand-Saconnex(1X7A0523).jpg",
+    "tac_gia": "Matti Blume",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

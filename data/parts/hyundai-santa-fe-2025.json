@@ -1,0 +1,62 @@
+{
+  "id": "hyundai-santa-fe-2025",
+  "hang": "Hyundai",
+  "ten": "Santa Fe",
+  "doi": "2025–nay",
+  "the_he": "Thế hệ 5 (bản Hybrid)",
+  "kieu": "SUV",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "Smartstream G1.6 T-GDi HEV",
+      "dung_tich_cc": 1598,
+      "cong_suat": "235 mã lực (tổng hệ thống)",
+      "momen": "265 Nm (tổng hệ thống)",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": true,
+      "hybrid": true,
+      "dan_dong_cam": null,
+      "phien_ban": "Hybrid"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": "4 bánh toàn thời gian",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 67,
+  "lop": [
+    "255/45R20"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản Hybrid thêm vào VN ngày 3/12/2025 (bài VnExpress). Bài chỉ ghi công suất và mô-men tổng hệ thống, chưa có số liệu riêng của máy xăng và mô tơ, dung lượng pin. Tiêu đề bài ghi 2025, bảng ghi 2024.",
+  "nguon": [
+    "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-santa-fe-2024-hybrid-1142",
+    "https://www.danhgiaxe.com/cac-doi-xe-hyundai-santafe-lich-su-hinh-thanh-cac-the-he-tren-the-gioi-va-viet-nam-31151"
+  ],
+  "chua_xac_minh": [
+    "xuat_xu (bản Hybrid chưa có nguồn riêng)",
+    "dong_co.cong_suat riêng máy xăng và mô tơ",
+    "dong_co.dan_dong_cam",
+    "phien_ban (tên bản Hybrid chưa có nguồn)",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh (chưa có lỗi đủ nguồn)",
+    "trieu_hoi (chưa rà soát)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Hyundai_Santa_Fe_%28MX5%29_Hybrid_Automesse_Ludwigsburg_2024_IMG_1448.jpg/960px-Hyundai_Santa_Fe_%28MX5%29_Hybrid_Automesse_Ludwigsburg_2024_IMG_1448.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Hyundai_Santa_Fe_(MX5)_Hybrid_Automesse_Ludwigsburg_2024_IMG_1448.jpg",
+    "ten_file": "Hyundai Santa Fe (MX5) Hybrid Automesse Ludwigsburg 2024 IMG 1448.jpg",
+    "tac_gia": "Alexander-93",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

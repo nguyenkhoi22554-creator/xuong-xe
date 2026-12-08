@@ -1,0 +1,76 @@
+{
+  "id": "kia-optima-2016",
+  "hang": "Kia",
+  "ten": "Optima",
+  "doi": "2016–2020",
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "Nu 2.0L",
+      "dung_tich_cc": 1999,
+      "cong_suat": "152 mã lực tại 6.200 vòng/phút",
+      "momen": "194 Nm tại 4.000 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 AT"
+    },
+    {
+      "ma": "Theta 2.4L",
+      "dung_tich_cc": 2359,
+      "cong_suat": "176 mã lực tại 6.000 vòng/phút",
+      "momen": "228 Nm tại 4.000 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.4 GT-Line"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 70,
+  "lop": [
+    "235/45R18"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Từ 2019 chỉ còn hai bản AT và GT-Line, động cơ không đổi, bản ATH đã bỏ (bài oto.com.vn 6/2019). Doanh Nhân Plus xác nhận Optima lắp ráp trong nước dùng phun đa điểm (MPI). Năm 2016 có ba bản (vietnamnet 10/2016).",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/xe-kia-optima-2020-tai-viet-nam-articleid-pxfhtzf",
+    "https://oto.com.vn/thong-so-ky-thuat/chi-tiet-kia-optima-2019-vua-ra-mat-viet-nam-articleid-udi68mq",
+    "https://vietnamnet.vn/gia-xe-kia-thang-102016-i334730.html",
+    "https://doanhnhanplus.vn/truong-hai-va-hyundai-thanh-cong-xe-o-viet-nam-khong-co-nguy-co-chay-416690.html"
+  ],
+  "chua_xac_minh": [
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "doi (năm cuối: 2020 hay 2021)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2015_Kia_Optima_GDI.jpg/960px-2015_Kia_Optima_GDI.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2015_Kia_Optima_GDI.jpg",
+    "ten_file": "2015 Kia Optima GDI.jpg",
+    "tac_gia": "DestinationFearFan",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

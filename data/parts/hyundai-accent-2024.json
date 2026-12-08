@@ -1,0 +1,61 @@
+{
+  "id": "hyundai-accent-2024",
+  "hang": "Hyundai",
+  "ten": "Accent",
+  "doi": "2024–nay",
+  "the_he": "Thế hệ 6",
+  "kieu": "Sedan hạng B",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "SmartStream G1.5",
+      "dung_tich_cc": 1497,
+      "cong_suat": "115 mã lực tại 6.300 vòng/phút",
+      "momen": "144 Nm tại 4.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.5 MT, 1.5 AT, 1.5 AT Đặc biệt, 1.5 AT Cao cấp"
+    }
+  ],
+  "hop_so": [
+    "6MT",
+    "CVT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 45,
+  "lop": [
+    "185/65R15",
+    "185/65R16",
+    "205/55R16"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Ra mắt VN 30/5/2024. Bản Cao cấp có hai cỡ lốp khác nhau trong bảng 2025 (205/55R16 bảng ngoại thất, 185/65R16 bảng động cơ), chưa chọn được.",
+  "nguon": [
+    "https://vnexpress.net/oto-xe-may/v-car/dong-xe/hyundai-accent-47",
+    "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-accent-2025-articleid-da7f8yj",
+    "https://www.danhgiaxe.com/cac-doi-xe-hyundai-accent-lich-su-hinh-thanh-cac-the-he-tren-the-gioi-va-viet-nam-31144"
+  ],
+  "chua_xac_minh": [
+    "xuat_xu",
+    "dong_co.phun_xang (bài chỉ ghi hút khí tự nhiên)",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "lop (cỡ lốp theo từng bản chưa rõ)",
+    "trieu_hoi (chưa rà soát)",
+    "benh (chưa có lỗi đủ nguồn)"
+  ],
+  "anh": null
+}

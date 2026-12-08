@@ -1,0 +1,75 @@
+{
+  "id": "hyundai-santa-fe-2024",
+  "hang": "Hyundai",
+  "ten": "Santa Fe",
+  "doi": "2024–nay",
+  "the_he": "Thế hệ 5",
+  "kieu": "SUV",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": "Smartstream G2.5",
+      "dung_tich_cc": 2497,
+      "cong_suat": "194 mã lực tại 6.100 vòng/phút",
+      "momen": "246 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Exclusive, Prestige, Calligraphy 2.5 (6 chỗ và 7 chỗ)"
+    },
+    {
+      "ma": "Smartstream G2.5 Turbo",
+      "dung_tich_cc": 2497,
+      "cong_suat": "281 mã lực tại 5.800 vòng/phút",
+      "momen": "422 Nm tại 1.700–4.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Calligraphy 2.5 Turbo"
+    }
+  ],
+  "hop_so": [
+    "8AT",
+    "8DCT"
+  ],
+  "dan_dong": "Cầu trước / AWD tùy bản",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 67,
+  "lop": [
+    "245/45R21"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bài VnExpress 2024: máy 2.5 NA 194 mã lực, 8AT; bản Turbo 281 mã lực, 8DCT, AWD. Bảng chung nhiều giá trị chưa tách theo máy, số liệu đã ghi theo bản Turbo và bảng chung. Bản Hybrid xem hyundai-santa-fe-2025.",
+  "nguon": [
+    "https://vnexpress.net/oto-xe-may/v-car/doi-xe/hyundai-santa-fe-2024-372",
+    "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-santa-fe-2024-calligraphy-2-5-turbo-950",
+    "https://www.danhgiaxe.com/cac-doi-xe-hyundai-santafe-lich-su-hinh-thanh-cac-the-he-tren-the-gioi-va-viet-nam-31151"
+  ],
+  "chua_xac_minh": [
+    "dong_co.phun_xang (bài không ghi)",
+    "dong_co.dan_dong_cam",
+    "dan_dong (bản 2.5 NA chưa rõ FWD hay AWD)",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "lop (bài 2024 không ghi cỡ lốp từng bản, chỉ có cỡ bản Turbo)",
+    "benh (chưa có lỗi đủ nguồn)",
+    "trieu_hoi (chưa rà soát đợt khác)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Hyundai_Santa_Fe_%28MX5%29_Hybrid_Automesse_Ludwigsburg_2024_IMG_1448.jpg/960px-Hyundai_Santa_Fe_%28MX5%29_Hybrid_Automesse_Ludwigsburg_2024_IMG_1448.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Hyundai_Santa_Fe_(MX5)_Hybrid_Automesse_Ludwigsburg_2024_IMG_1448.jpg",
+    "ten_file": "Hyundai Santa Fe (MX5) Hybrid Automesse Ludwigsburg 2024 IMG 1448.jpg",
+    "tac_gia": "Alexander-93",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

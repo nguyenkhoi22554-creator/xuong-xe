@@ -1,0 +1,88 @@
+{
+  "id": "mercedes-benz-c-class-2019",
+  "hang": "Mercedes-Benz",
+  "ten": "C-Class",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "C180 facelift"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": true,
+      "dan_dong_cam": null,
+      "phien_ban": "C200, C200 Exclusive (EQ Boost)"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "C300 AMG"
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": null,
+  "ghi_chu": "EQ Boost là hybrid nhẹ 48V (ghi là hybrid: true). Dầu nhớt: chưa xác minh tiêu chuẩn MB từ sách hướng dẫn, để trống. Thông số động cơ, hộp số, bình xăng, lốp chưa có nguồn chính thức để đối chiếu nên để trống.",
+  "nguon": [],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.tang_ap",
+    "dong_co.dan_dong_cam",
+    "hop_so",
+    "dan_dong",
+    "xang",
+    "binh_xang_l",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Concesionario_de_Mercedes-Benz%2C_M%C3%BAnich%2C_Alemania%2C_2013-03-30%2C_DD_25.JPG/960px-Concesionario_de_Mercedes-Benz%2C_M%C3%BAnich%2C_Alemania%2C_2013-03-30%2C_DD_25.JPG",
+    "trang": "https://commons.wikimedia.org/wiki/File:Concesionario_de_Mercedes-Benz,_M%C3%BAnich,_Alemania,_2013-03-30,_DD_25.JPG",
+    "ten_file": "Concesionario de Mercedes-Benz, Múnich, Alemania, 2013-03-30, DD 25.JPG",
+    "tac_gia": "Diego Delso",
+    "giay_phep": "CC BY-SA 3.0"
+  }
+}

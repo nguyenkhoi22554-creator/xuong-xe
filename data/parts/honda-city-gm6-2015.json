@@ -1,0 +1,56 @@
+{
+  "id": "honda-city-gm6-2015",
+  "hang": "Honda",
+  "ten": "City",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [
+    "2018: 1.538 xe City, bộ thổi túi khí phía ghế phụ (Takata) có thể vỡ khi bung; Honda Việt Nam thay miễn phí, chiến dịch bắt đầu 25/10/2018. Bài báo không nêu đời xe."
+  ],
+  "ghi_chu": "Đời GM6 không có trong trang thông số hiện tại của Honda Việt Nam nên thông số kỹ thuật để trống. Mục triệu hồi 2018 lấy từ Tạp chí Công Thương; bài không nêu đời xe.",
+  "nguon": [
+    "https://tapchicongthuong.vn/hon-1-500-xe-honda-city-tai-viet-nam-bi-trieu-hoi-vi-dinh-loi-tui-khi-56729.htm"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "doi",
+    "kieu",
+    "xuat_xu",
+    "dong_co",
+    "hop_so",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh"
+  ],
+  "anh": null
+}

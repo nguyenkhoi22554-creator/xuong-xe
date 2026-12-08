@@ -1,0 +1,69 @@
+{
+  "id": "honda-nsx-na-1990",
+  "nhom": "jdm",
+  "hang": "Honda",
+  "ten": "NSX",
+  "doi": "1990–2001",
+  "the_he": "NA1 (E-NA1)",
+  "kieu": "Coupe thể thao 2 chỗ (động cơ đặt giữa)",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "C30A",
+      "dung_tich_cc": 2977,
+      "cong_suat": "280 PS (net) tại 7.300 vòng/phút",
+      "momen": "30,0 kgm (net) tại 5.400 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "5MT (E-NA1, catalogue 1990.09)"
+    },
+    {
+      "ma": "C30A",
+      "dung_tich_cc": 2977,
+      "cong_suat": "265 PS (net) tại 6.800 vòng/phút",
+      "momen": "30,0 kgm (net) tại 5.400 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "4AT (E-NA1)"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "4AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 70,
+  "lop": [
+    "205/50ZR15 (trước), 225/50ZR16 (sau), catalogue 1990.09",
+    "215/45ZR16 (trước), 245/40ZR17 (sau), archive 2001, không tách theo mã"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Catalogue 1990.09 in mô-men chung cho cả hai hộp số; catalogue 1997.02 chỉ còn bản số tự động. Bản C32B 3,2 L tách thành honda-nsx-na2-1997.",
+  "nguon": [
+    "https://www.honda.co.jp/factbook/auto/NSX/19900913/ns90-036.html",
+    "https://www.honda.co.jp/factbook/auto/NSX/19970206/ns97-011.html",
+    "https://www.honda.co.jp/auto-archive/nsx/2001/shogen-nsx97.html"
+  ],
+  "chua_xac_minh": [
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

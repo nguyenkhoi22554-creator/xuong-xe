@@ -1,0 +1,70 @@
+{
+  "id": "kia-carens-2022",
+  "hang": "Kia",
+  "ten": "Carens",
+  "doi": "2022–nay",
+  "the_he": null,
+  "kieu": "SUV 6–7 chỗ (cỡ không rõ)",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": "SmartStream Gamma II 1.5",
+      "dung_tich_cc": 1497,
+      "cong_suat": "113 mã lực tại 6.300 vòng/phút",
+      "momen": "144 Nm tại 4.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.5G MT Deluxe, 1.5G IVT Deluxe, 1.5G IVT Luxury (SmartStream 1.5G MPI)"
+    },
+    {
+      "ma": "Kappa 1.4 turbo",
+      "dung_tich_cc": null,
+      "cong_suat": "138 mã lực tại 6.000 vòng/phút",
+      "momen": "242 Nm tại 1.500–3.200 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.4T Premium, 1.4T Signature 6 chỗ, 1.4T Signature 7 chỗ (SmartStream 1.4T-GDi)"
+    }
+  ],
+  "hop_so": [
+    "IVT",
+    "7DCT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 45,
+  "lop": [
+    "215/55R17"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Một mục vì các trang thông số đời 2023 và 2025 có cùng động cơ, hộp số, lốp và bình xăng; nhãn 'Thế hệ 5 - 2025' không đi kèm đổi thông số. Bỏ bản diesel 1.5D theo phạm vi xăng. Dung tích 1.4T chưa thống nhất giữa các nguồn (1396 hay 1353 cc) nên để trống. Carens Clavis (đời mới, 2026) nằm ngoài khoảng 2015–2025 nên chưa đưa vào. Tìm kiếm không thấy triệu hồi tại VN; chưa đối chiếu được Cục Đăng kiểm.",
+  "nguon": [
+    "https://oto.com.vn/bang-gia-xe-o-to-kia-carens-moi-nhat",
+    "https://www.kia.com/mu/showroom/carens.html",
+    "https://xe.chotot.com/kinh-nghiem/?p=80278",
+    "https://vnexpress.net/oto-xe-may/v-car/dong-xe/kia-carens-212"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "dong_co.dung_tich_cc (bản 1.4T)",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may",
+    "xang",
+    "ap_lop",
+    "benh (chỉ có thu hồi Ấn Độ, chưa xác nhận cho xe VN)",
+    "trieu_hoi",
+    "kieu (cỡ phân khúc)"
+  ],
+  "anh": null
+}

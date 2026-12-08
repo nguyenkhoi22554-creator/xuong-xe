@@ -1,0 +1,64 @@
+{
+  "id": "toyota-raize-2021",
+  "hang": "Toyota",
+  "ten": "Raize",
+  "doi": "2021–nay",
+  "the_he": null,
+  "kieu": "SUV đô thị cỡ nhỏ",
+  "xuat_xu": "Nhập khẩu Indonesia",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 998,
+      "cong_suat": "98 mã lực tại 6.000 vòng/phút",
+      "momen": "140 Nm tại 2.400–4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.0 Turbo (bản duy nhất)"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 36,
+  "lop": [
+    "205/60R17"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Ra mắt VN 04/11/2021, một bản duy nhất, nhập nguyên chiếc từ Indonesia; giá 527 triệu lúc ra mắt. Trang Toyota VN ghi 510 triệu; bài oto.com.vn 02/2025 ghi 'từ 498 triệu' (không rõ là giá niêm yết). Bài oto.com.vn 2025 ghi dài x rộng x cao 4030 x 1710 x 1635 mm ở phần văn bản và 1605 mm trong bảng, chiều dài cơ sở 2525 mm; bảng thông số cũng ghi 'trục cơ sở' 1475/1470 mm, chưa rõ nhãn. Động cơ 1.0 Turbo không có mã trong nguồn đã kiểm.",
+  "nguon": [
+    "https://oto.com.vn/thi-truong-o-to/toyota-raize-ra-mat-viet-nam-gia-527-trieu-dong-articleid-tpnrjwm",
+    "https://oto.com.vn/thong-so-ky-thuat/toyota-raize-co-du-hap-dan-de-tro-thanh-bom-tan-moi-articleid-ryat8d9",
+    "https://toyota.com.vn/raize",
+    "https://toyota.com.vn/corolla-altis"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "dong_co.ma",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2021_Toyota_Raize_1.0T_G_%28Indonesia%29_front_view.jpg/960px-2021_Toyota_Raize_1.0T_G_%28Indonesia%29_front_view.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2021_Toyota_Raize_1.0T_G_(Indonesia)_front_view.jpg",
+    "ten_file": "2021 Toyota Raize 1.0T G (Indonesia) front view.jpg",
+    "tac_gia": "Andra Febrian",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "ford-focus-2015",
+  "hang": "Ford",
+  "ten": "Focus",
+  "doi": "2015–chưa rõ",
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": "180 mã lực tại 6.000 vòng/phút",
+      "momen": "240 Nm tại 1.600–5.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Trend, Sport/Titanium (1.5 EcoBoost)"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Hộp số PowerShift (ly hợp kép 6 cấp) bị giật, rung, trượt số và chuyển số chậm; báo Việt Nam ghi nhận khiếu nại của nhiều chủ xe Focus, Fiesta và EcoSport (2017–2018).",
+    "Bộ điều khiển hộp số (TCM) có lỗi mạch điện; Ford Việt Nam triệu hồi 2.010 xe Focus lắp ráp trong nước trong đợt 8.355 xe (năm 2016)."
+  ],
+  "trieu_hoi": [
+    "2016 (theo bài báo 06/06/2017, ghi là 'năm ngoái'; ngày cụ thể và năm sản xuất không nêu): đợt triệu hồi 8.355 xe gồm 2.150 EcoSport, 4.179 Fiesta, 2.010 Focus lắp ráp tại Việt Nam và 16 Fiesta nhập khẩu; lỗi mạch điện bộ điều khiển hộp số (TCM), khắc phục bằng cập nhật phần mềm để cảnh báo và phát hiện sớm lỗi."
+  ],
+  "ghi_chu": "Ra mắt Việt Nam 28/10/2015 (VMS 2015). Bản 1.5 EcoBoost 180 hp/240 Nm theo báo 2015–2016. Hộp số: Doanh Nhân Plus (2/11/2015) chỉ ghi bản 1.5 EcoBoost dùng hộp số 6 cấp mới, còn PowerShift gắn với bản 1.6 Trend; Autoindustriya (ra mắt ASEAN 2015) ghi bản ASEAN thay PowerShift bằng hộp số tự động 6 cấp, nên ghi 6AT. Từ 12/2016 đổi sang SelectShift (báo Việt Nam 2018). Dung tích, dẫn động, lốp chưa có nguồn.",
+  "nguon": [
+    "https://doanhnhanplus.vn/ford-viet-nam-ra-mat-hai-mau-xe-focus-va-everest-tai-vms-2015-172652.html",
+    "https://baodautu.vn/ford-dinh-khieu-kien-vi-hop-so-ly-hop-kep-powershift-tren-fiesta-focus-dinh-loi-d64631.html",
+    "https://viettimes.vn/xe-ford-bi-loi-hop-so-nguoi-kien-va-hang-da-tim-duoc-tieng-noi-chung-299926.html",
+    "https://kinhtedothi.vn/focus-2015-co-gi-moi.html",
+    "https://vnmedia.vn/oto-xe-may/tin-tuc/201604/giai-ma-hien-tuong-ecoboost-cua-ford-529572/",
+    "https://danhgiaxe.autodaily.vn/danh-gia-xe/ford/focus/2015/511/danh-gia-chi-tiet-78963.html",
+    "https://www.autoindustriya.com/auto-industry-news/iims-2015-updated-ford-focus-makes-asean-debut.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop"
+  ],
+  "anh": null
+}

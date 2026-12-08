@@ -1,0 +1,65 @@
+{
+  "id": "kia-soluto-2019",
+  "hang": "Kia",
+  "ten": "Soluto",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1368,
+      "cong_suat": "94 mã lực tại 6.000 vòng/phút",
+      "momen": "132 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "MT, MT Deluxe, AT Deluxe, AT Luxury"
+    }
+  ],
+  "hop_so": [
+    "5MT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 43,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Dung tích 1368 cc theo trang Kia Ecuador và ZigWheels Việt Nam. ZigWheels ghi lốp 225/25R16 cho bản MT, không khớp với cỡ lốp cũ nên để trống. Hộp số tự động (AT) không có thông số chi tiết trong nguồn. Tìm kiếm không thấy triệu hồi hoặc lỗi thường gặp cho Soluto tại VN; chưa đối chiếu được Cục Đăng kiểm.",
+  "nguon": [
+    "https://www.kia.com/ec/showroom/soluto-ab-19my/specification.html",
+    "https://zigwheels.vn/new-cars/kia/soluto/specifications"
+  ],
+  "chua_xac_minh": [
+    "dong_co.ma",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "hop_so (bản AT)",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "doi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2019_Kia_Soluto_EX_-_Badge.jpg/960px-2019_Kia_Soluto_EX_-_Badge.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2019_Kia_Soluto_EX_-_Badge.jpg",
+    "ten_file": "2019 Kia Soluto EX - Badge.jpg",
+    "tac_gia": "Areaseven",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

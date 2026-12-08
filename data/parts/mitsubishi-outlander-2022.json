@@ -1,0 +1,63 @@
+{
+  "id": "mitsubishi-outlander-2022",
+  "hang": "Mitsubishi",
+  "ten": "Outlander",
+  "doi": "2022–2025",
+  "the_he": "Thế hệ 3 (facelift 2022)",
+  "kieu": "SUV/CUV cỡ C, 5 chỗ",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": "4B11",
+      "dung_tich_cc": 1998,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Xích",
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Trang hãng Mitsubishi VN (mitsubishi-motors.com.vn/en/outlander) chỉ ghi động cơ 2.0L MIVEC; công suất, momen, bình xăng, hộp số, dẫn động và lốp chưa có nguồn đáng tin, nên để trống. Dây cam xích cho 2.0 L theo AutoPadre (nhóm 2.0 L 4 xi-lanh, 2012–2024). Chưa tìm thấy triệu hồi Outlander đời 2022–2025 tại VN trong nguồn đã tra cứu.",
+  "nguon": [
+    "https://mitsubishi-motors.com.vn/en/outlander",
+    "https://www.autopadre.com/belt-or-chain/mitsubishi-outlander"
+  ],
+  "chua_xac_minh": [
+    "kieu",
+    "dong_co.phun_xang",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phien_ban",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "ap_lop",
+    "lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/2025_Mitsubishi_Outlander_PHEV_%28fourth_generation%29_IMG_3128.jpg/960px-2025_Mitsubishi_Outlander_PHEV_%28fourth_generation%29_IMG_3128.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2025_Mitsubishi_Outlander_PHEV_(fourth_generation)_IMG_3128.jpg",
+    "ten_file": "2025 Mitsubishi Outlander PHEV (fourth generation) IMG 3128.jpg",
+    "tac_gia": "Alexander Migl",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

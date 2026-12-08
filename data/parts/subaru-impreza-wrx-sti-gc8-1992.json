@@ -1,0 +1,122 @@
+{
+  "id": "subaru-impreza-wrx-sti-gc8-1992",
+  "nhom": "jdm",
+  "hang": "Subaru",
+  "ten": "Impreza WRX STI (GC8)",
+  "doi": "1994–2000",
+  "the_he": "GC8 (E-GC8 bản I–V; GF-GC8 bản VI và S201)",
+  "kieu": "Sedan 4 cửa hiệu năng cao (AWD)",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "250 PS",
+      "momen": "31,5 kg·m tại 3.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "WRX (1994–1995)"
+    },
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "275 PS",
+      "momen": "32,5 kg·m tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "WRX タイプRA (1994–1995); WRX バージョンII và タイプRA バージョンII (1995–1996)"
+    },
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "280 PS",
+      "momen": "35 kg·m tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "WRX và タイプRA バージョンIII (1996–1997)"
+    },
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "280 PS",
+      "momen": "36 kg·m tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "WRX và タイプRA バージョンIV (1997–1998), V (1998–1999), VI (1999–2000)"
+    },
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "300 PS",
+      "momen": "36 kg·m tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "S201 STIバージョン (1999–2000)"
+    }
+  ],
+  "hop_so": [
+    "5MT"
+  ],
+  "dan_dong": "4 bánh (4WD)",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng cao cấp (ハイオク)",
+  "binh_xang_l": 60,
+  "lop": [
+    "205/55R15 (WRX 1994–1995, 250 PS)",
+    "205/50R16 (các bản còn lại)"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Rò dầu từ nắp cam (cam cover) được ghi nhận là điểm yếu thường gặp trên Impreza turbo đời đầu (nguồn phụ, chưa có nguồn hãng)."
+  ],
+  "trieu_hoi": [],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Catalogue Carsensor ghi EJ20 cho mọi bản. Nguồn phụ (jdmbuysell, dẫn HKS) ghi EJ20G (WRX đến 1996), EJ20K (1996–1998) và EJ207 (bản V–VI): chưa xác minh nên chưa tách file. Nền GC8 WRX từ 11/1992; bản STI từ 01/1994. Dây cam 100.000 km theo nguồn phụ trích sổ tay Subaru JDM A1110JJ-B. Chưa tra được triệu hồi 1994–2000 của Subaru.",
+  "nguon": [
+    "https://www.carsensor.net/catalog/subaru/impreza/F001/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F001/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F001/M001G001/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F001/M001G002/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F001/M002G001/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F001/M002G003/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F001/M003G001/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F001/M003G002/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F001/M004G001/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F001/M004G002/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F001/M005G001/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F001/M005G002/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F001/M006G001/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F001/M006G002/",
+    "https://www.carsensor.net/catalog/subaru/impreza_sti/F001/M006G003/",
+    "https://www.jdmbuysell.com/learn/engines/ej20/"
+  ],
+  "chua_xac_minh": [
+    "dong_co.ma",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/1998_Subaru_Impreza_WRX_sedan_%2820463679199%29_%28cropped%29.jpg/960px-1998_Subaru_Impreza_WRX_sedan_%2820463679199%29_%28cropped%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:1998_Subaru_Impreza_WRX_sedan_(20463679199)_(cropped).jpg",
+    "ten_file": "1998 Subaru Impreza WRX sedan (20463679199) (cropped).jpg",
+    "tac_gia": "Jeremy from Sydney, Australia",
+    "giay_phep": "CC BY 2.0"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "honda-city-2020",
+  "hang": "Honda",
+  "ten": "City",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1498,
+      "cong_suat": "119 mã lực tại 6.600 vòng/phút (89 kW)",
+      "momen": "145 Nm tại 4.300 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "RS L, RS, L (CVT)"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 40,
+  "lop": [
+    "185/60R15",
+    "185/55R16"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Thông số theo trang Honda Việt Nam (chi-tiet/2): động cơ 1.5 i-VTEC, 1.498 cc, bình 40 L. Trang liệt kê hai cỡ lốp nhưng không ghi bản nào dùng cỡ nào. Trang không ghi mã động cơ, kiểu phun (chỉ ghi \"PGM-FI\") hay dẫn động cam. Honda Việt Nam xác nhận không bán bản City e:HEV hybrid (Tuổi Trẻ, 03/11/2025).",
+  "nguon": [
+    "https://www.honda.com.vn/o-to/chi-tiet/2",
+    "https://tuoitre.vn/honda-city-e-hev-rs-se-khong-ban-o-viet-nam-nguoi-mua-xe-tam-gia-600-trieu-chua-quan-tam-hybrid-20251102232637315.htm"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "doi",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "ap_lop",
+    "lop (gán theo bản)",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

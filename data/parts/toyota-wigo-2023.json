@@ -1,0 +1,66 @@
+{
+  "id": "toyota-wigo-2023",
+  "hang": "Toyota",
+  "ten": "Wigo",
+  "doi": "2023–nay",
+  "the_he": "Thế hệ 2 (nhập khẩu từ Indonesia, về VN 06/2023)",
+  "kieu": "Hatchback hạng A",
+  "xuat_xu": "Nhập khẩu Indonesia",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1196,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "E, G"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bảng giá Toyota VN T6/2026 ghi Wigo G xăng 1196 cc, CVT, 405 triệu, 5 chỗ, nhập Indonesia; báo chí tháng 6/2023 ghi hai bản E và G giá 360 và 405 triệu đồng (đã gồm VAT); hộp số bản E chưa xác minh. Mã động cơ, công suất, mô-men và lốp chưa có nguồn VN xác nhận. Thông số 1.0 L, 66 mã lực của bản Philippines không áp dụng cho VN.",
+  "nguon": [
+    "https://toyota.com.vn/wigo",
+    "https://toyota.com.vn/corolla-altis",
+    "https://baodautu.vn/wigo-hoan-toan-moi-nhap-khau-gia-tu-360-trieu-dong-d191376.html"
+  ],
+  "chua_xac_minh": [
+    "dong_co.ma",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Toyota_Wigo_1.0_G_TRD_2022_%283%29.jpg/960px-Toyota_Wigo_1.0_G_TRD_2022_%283%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Toyota_Wigo_1.0_G_TRD_2022_(3).jpg",
+    "ten_file": "Toyota Wigo 1.0 G TRD 2022 (3).jpg",
+    "tac_gia": "Captainmorlypogi1959",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

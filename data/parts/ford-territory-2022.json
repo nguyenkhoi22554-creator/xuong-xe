@@ -1,0 +1,73 @@
+{
+  "id": "ford-territory-2022",
+  "hang": "Ford",
+  "ten": "Territory",
+  "doi": "2022–nay",
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": "160 mã lực",
+      "momen": "248 Nm tại 1.500–3.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [
+    "7DCT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Lỗi phần mềm điều khiển động cơ (ECU) làm đèn báo lỗi động cơ sáng trên cụm đồng hồ; Ford đã triệu hồi 6 xe sản xuất 07/2024 để cập nhật phần mềm.",
+    "Giá đỡ trụ lái có thể tách khỏi khung táp-lô do mối hàn không chính xác, có nguy cơ hỏng dây điện và túi khí lái không nổ đúng thiết kế (xe đời 2023, sản xuất 12/2022–01/2023)."
+  ],
+  "trieu_hoi": [
+    "2025 (công bố 07/05/2025): 6 xe sản xuất 04–25/07/2024 tại nhà máy Hải Dương, lỗi phần mềm ECU động cơ; khắc phục bằng cập nhật phần mềm miễn phí.",
+    "2025 (công bố 22/09/2025): 816 xe đời 2023 sản xuất 05/12/2022–30/01/2023 tại nhà máy Hải Dương (nay thuộc Hải Phòng), giá đỡ trụ lái; khắc phục miễn phí tại đại lý."
+  ],
+  "ghi_chu": "Động cơ 1.5 EcoBoost 160 hp/248 Nm và hộp số 7 cấp ly hợp kép ướt theo VnExpress. Hanoiford ghi 143 hp, 225 Nm và CVT; không khớp nên chưa dùng. Dung tích, dẫn động, lốp và thông số bản cập nhật 08/2025 chưa có nguồn.",
+  "nguon": [
+    "https://vnbusiness.vn/ford-territory-the-he-moi-ra-mat-thi-truong-viet-nam.html",
+    "https://tech.zingnews.vn/can-canh-ford-territory-the-he-moi-gia-khoi-diem-duoi-800-trieu-dong-post1577112.html",
+    "https://baoquocte.vn/trieu-hoi-xe-ford-territory-tai-viet-nam-vi-loi-phan-mem-dieu-khien-313585.html",
+    "https://voh.com.vn/xe/ford-viet-nam-trieu-hoi-hon-800-xe-territory-do-nguy-co-tach-roi-tru-lai-621564.html",
+    "https://vnexpress.net/oto-xe-may/v-car/doi-xe/ford-territory-2022-237"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "kieu",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Ford_Territory_CN_Sanming_01_2022-07-26.jpg/960px-Ford_Territory_CN_Sanming_01_2022-07-26.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Ford_Territory_CN_Sanming_01_2022-07-26.jpg",
+    "ten_file": "Ford Territory CN Sanming 01 2022-07-26.jpg",
+    "tac_gia": "JamesYoung8167",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "mg-zs-2020",
+  "hang": "MG",
+  "ten": "ZS",
+  "doi": "2020–2026",
+  "the_he": null,
+  "kieu": "SUV/CUV cỡ B",
+  "xuat_xu": "Nhập khẩu Thái Lan",
+  "dong_co": [
+    {
+      "ma": "NSE",
+      "dung_tich_cc": 1498,
+      "cong_suat": "112 mã lực tại 6.000 vòng/phút",
+      "momen": "150 Nm tại 4.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Standard, Comfort, Luxury (1.5 AT 2WD, gồm bản Facelift); Com+/Lux+ (2021); STD+/LUX+ (2025–2026)"
+    }
+  ],
+  "hop_so": null,
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 48,
+  "lop": [
+    "205/60R16",
+    "215/50R17"
+  ],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": null,
+  "ghi_chu": "Hộp số: oto.com.vn ghi 4 cấp, các nguồn khác ghi CVT, chưa thống nhất nên để trống. Oto cũng ghi lốp 205/60R16 và 215/50R17 nhưng không gán với bản nào, nên không gán lốp với bản. Dầu nhớt: tài liệu MG mâu thuẫn (0W-20 hoặc 5W-20/5W-30), chưa xác minh. Có tin đời mới có tùy chọn hybrid (2026), chưa đưa vào.",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/xe-mg-zs-2020-tai-viet-nam-articleid-0a978lz",
+    "https://baodautu.vn/mg-zs-2021-xe-tau-nhap-khau-tu-thai-lan-trang-bi-he-thong-loc-bui-min-pm25-d136409.html",
+    "https://zigwheels.vn/en/new-cars/mg/zs/specifications",
+    "https://baohatinh.vn/tv/gia-xe-mg-zs-thang-22026-suv-hang-b-nhap-khau-tu-518-trieu-dong-31677.html"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "dong_co.phun_xang",
+    "dong_co.tang_ap",
+    "dong_co.dan_dong_cam",
+    "hop_so",
+    "xang",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "ap_lop",
+    "lop",
+    "benh",
+    "trieu_hoi",
+    "hop_so"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/MG_ZS_1.5_2019_%2844557548730%29.jpg/960px-MG_ZS_1.5_2019_%2844557548730%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:MG_ZS_1.5_2019_(44557548730).jpg",
+    "ten_file": "MG ZS 1.5 2019 (44557548730).jpg",
+    "tac_gia": "RL GNZLZ from Chile",
+    "giay_phep": "CC BY-SA 2.0"
+  }
+}

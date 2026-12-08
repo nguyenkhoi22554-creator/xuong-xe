@@ -1,0 +1,66 @@
+{
+  "id": "hyundai-stargazer-2024",
+  "hang": "Hyundai",
+  "ten": "Stargazer",
+  "doi": "2024–nay",
+  "the_he": null,
+  "kieu": "MPV 7 chỗ",
+  "xuat_xu": "Nhập khẩu Indonesia",
+  "dong_co": [
+    {
+      "ma": "Smartstream G1.5",
+      "dung_tich_cc": 1497,
+      "cong_suat": "115 mã lực tại 6.300 vòng/phút",
+      "momen": "144 Nm tại 4.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Tiêu chuẩn, X, X Cao cấp"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 40,
+  "lop": [
+    "205/55R16",
+    "205/50R17"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bài VnExpress: Hyundai Thành Công ra mắt đời 2024 ngày 17/4, tất cả nhập từ Indonesia. Bài 2025 ghi bản X và X Cao cấp, gọi hộp số là iVT nhưng bảng ghi CVT. Trang thông số 2022 có cùng máy 1.5, dù nhãn năm là 2022. Chưa thấy triệu hồi VN trong nguồn đã đọc.",
+  "nguon": [
+    "https://vnexpress.net/oto-xe-may/v-car/doi-xe/hyundai-stargazer-2024-339",
+    "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-stargazer-2022-1-5-tieu-chuan-560",
+    "https://oto.com.vn/thong-so-ky-thuat/hyundai-stargazer-2025-articleid-ptdfohm"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "doi (năm ra mắt: bài ghi ngày 17/4 và đời 2024, trang 2022 chưa khớp)",
+    "dong_co.phun_xang (bài không ghi kiểu phun)",
+    "dong_co.dan_dong_cam",
+    "phien_ban (tên bản đời 2024 chưa đối chiếu)",
+    "dan_dong (một bài ghi FDW, bài khác ghi FWD)",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh (chưa có lỗi đủ nguồn)",
+    "trieu_hoi (chưa tìm thấy trong nguồn đã đọc)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Hyundai_Stargazer_1.5_GLS_Premium_2023_%281%29.jpg/960px-Hyundai_Stargazer_1.5_GLS_Premium_2023_%281%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Hyundai_Stargazer_1.5_GLS_Premium_2023_(1).jpg",
+    "ten_file": "Hyundai Stargazer 1.5 GLS Premium 2023 (1).jpg",
+    "tac_gia": "Captainmorlypogi1959",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "kia-sedona-2015",
+  "hang": "Kia",
+  "ten": "Sedona",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": "266 mã lực tại 6.400 vòng/phút",
+      "momen": "318 Nm tại 5.200 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản dầu 2.2 CRDi đã loại theo phạm vi xăng. Năm kết thúc tại VN chưa rõ; Carnival KA4 bắt đầu 2020 (xem kia-carnival-2020). Công suất xăng 266 mã lực (6.400 vòng/phút) theo VnExpress (17/4/2015); 276 mã lực là thông số bản Mỹ. Các thông số khác của đời này chưa có nguồn.",
+  "nguon": [
+    "https://vnexpress.net/kia-grand-sedona-2015-gia-tu-1-18-ty-tai-viet-nam-3201619.html"
+  ],
+  "chua_xac_minh": [
+    "ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2003.kia.sedona.arp.jpg/960px-2003.kia.sedona.arp.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2003.kia.sedona.arp.jpg",
+    "ten_file": "2003.kia.sedona.arp.jpg",
+    "tac_gia": "The original uploader was Arpingstone at English Wikipedia.",
+    "giay_phep": "Public domain"
+  }
+}

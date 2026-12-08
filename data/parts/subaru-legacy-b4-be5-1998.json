@@ -1,0 +1,124 @@
+{
+  "id": "subaru-legacy-b4-be5-1998",
+  "nhom": "jdm",
+  "hang": "Subaru",
+  "ten": "Legacy B4",
+  "doi": "1998–2003",
+  "the_he": "BE5 (GF-BE5, TA-BE5; S401 STI mã GH-BES)",
+  "kieu": "Sedan 4 cửa (AWD)",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "155 PS",
+      "momen": "20 kg·m tại 3.200 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 RS 4WD, 5MT (12/1998–04/1999); 2.0 RS 4WD, 4AT (05/2001–05/2003)"
+    },
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "137 PS",
+      "momen": "19 kg·m tại 3.200 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 S 4WD, 4AT (05/2001–05/2003)"
+    },
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "280 PS",
+      "momen": "35 kg·m tại 5.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 RSK 4WD, 5MT (12/1998–04/1999; 05/1999–04/2000; 05/2001–05/2003)"
+    },
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "260 PS",
+      "momen": "32,5 kg·m tại 5.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 ブリッツェン 4WD, 4AT (05/1999–04/2000); 2.0 RSK 4WD và 2.0 RSK Sエディション 4WD, 4AT (05/2001–05/2003)"
+    },
+    {
+      "ma": "EJ20",
+      "dung_tich_cc": 1994,
+      "cong_suat": "293 PS",
+      "momen": "35 kg·m tại 5.600 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 S401 STIバージョン 4WD, 6MT (05/2001–05/2003; mã GH-BES)"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "4AT",
+    "6MT"
+  ],
+  "dan_dong": "4 bánh (4WD)",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng cao cấp (ハイオク); bản 2.0 S dùng xăng thường (レギュラー)",
+  "binh_xang_l": 64,
+  "lop": [
+    "215/45ZR17 (RSK, Blitzen, RSK Sエディション)",
+    "215/40ZR18 (S401 STI)",
+    "205/50R16 (RS)",
+    "195/60R15 (S)"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Nguồn phụ (Jalopnik, Motorreviewer) nêu lỗi piston ringland và tiêu hao dầu do vòng găng kẹt ở họ EJ20 turbo nói chung; chưa có nguồn xác nhận riêng cho BE5."
+  ],
+  "trieu_hoi": [
+    "2001 (đơn số 729, khai báo 09/04/2001): kiểm tra lỗ thông khí của canister, mở nếu bị đóng; thay bình xăng và canister cho toàn bộ xe GF-BE5 và TA-BE5 sản xuất 30/11/1998–14/12/2000 (45.447 xe). Nguy cơ: bình xăng nứt phần trên do áp suất thay đổi, có thể rò xăng. Đơn gồm tổng 173.025 xe, có thêm các mã BH5, BH9, BHC và BHE.",
+    "2019 (đơn số 4469, khai báo 11/04/2019): làm sạch mạch nguồn bảng đồng hồ tổ hợp và phủ chống ẩm cho GF-BE5 (BE5-002004 đến BE5-081857; sản xuất 30/11/1998–12/04/2001; 17.664 xe). Nguy cơ: hơi ẩm trong cabin đọng trên mạch làm chập, có thể gây khói và cháy. Trang hãng không ghi mã động cơ."
+  ],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Carsensor ghi EJ20 (1994 cc) cho mọi bản đã đọc và đơn triệu hồi 729 ghi EJ20 cho GF-BE5/TA-BE5, nên không tách file dù có bản hút khí tự nhiên (155 PS, 137 PS) và tăng áp (260, 280, 293 PS); khác biệt là tune và hộp số (5MT, 4AT, 6MT). Mã BE5 gồm GF-BE5 và TA-BE5; bản S401 STI ghi GH-BES. Bình xăng 64 L cho mọi bản đã đọc. Trang Blitzen 1999–2000 ghi thông số là giá trị tham chiếu của hãng vì xe đăng ký theo diện 持ち込み登録. Trang cùng đời còn có 2.5 RS25 và 3.0 RS30 / ブリッツェン 6 với động cơ khác EJ20; chưa đưa vào file này. Chưa đọc trang riêng: RS タイプB, RSK リミテッド và リミテッドII, RSK đời 2000–2001, Blitzen 2001–2003. Dây cam và dầu máy chưa xác minh. Mục benh là nguồn phụ về họ EJ20 turbo nói chung, chưa có nguồn riêng cho BE5. Triệu hồi lấy từ subaru.co.jp (2001 và 2019); danh sách có thể chưa đủ.",
+  "nguon": [
+    "https://www.carsensor.net/catalog/subaru/legacy_b4/",
+    "https://www.carsensor.net/catalog/subaru/legacy_b4/F001/",
+    "https://www.carsensor.net/catalog/subaru/legacy_b4/F001/M001G001/",
+    "https://www.carsensor.net/catalog/subaru/legacy_b4/F001/M001G003/",
+    "https://www.carsensor.net/catalog/subaru/legacy_b4/F001/M002G001/",
+    "https://www.carsensor.net/catalog/subaru/legacy_b4/F001/M002G005/",
+    "https://www.carsensor.net/catalog/subaru/legacy_b4/F001/M004G001/",
+    "https://www.carsensor.net/catalog/subaru/legacy_b4/F001/M004G002/",
+    "https://www.carsensor.net/catalog/subaru/legacy_b4/F001/M004G006/",
+    "https://www.carsensor.net/catalog/subaru/legacy_b4/F001/M004G009/",
+    "https://www.carsensor.net/catalog/subaru/legacy_b4/F001/M004G018/",
+    "https://www.carsensor.net/catalog/subaru/legacy_b4/F001/M004G021/",
+    "https://www.subaru.co.jp/recall/data/01-04-09_1.html",
+    "https://www.subaru.co.jp/recall/data/19-04-11-01.html",
+    "https://www.jalopnik.com/the-comprehensive-guide-to-subaru-engines-1848425241",
+    "https://www.motorreviewer.com/engine.php?engine_id=56"
+  ],
+  "chua_xac_minh": [
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "ap_lop",
+    "lop",
+    "benh",
+    "trieu_hoi",
+    "dong_co.phien_ban (chưa có bản EJ25 và EZ30; xem ghi chú)"
+  ],
+  "anh": null
+}

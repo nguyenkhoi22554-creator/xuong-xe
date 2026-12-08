@@ -1,0 +1,77 @@
+{
+  "id": "kia-k5-2021",
+  "hang": "Kia",
+  "ten": "K5",
+  "doi": "2021–nay",
+  "the_he": "DL3",
+  "kieu": "Sedan hạng D",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": "Nu 2.0 MPI",
+      "dung_tich_cc": null,
+      "cong_suat": "150 mã lực",
+      "momen": "192 Nm",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Luxury 2.0 AT, Premium 2.0 AT (họ Nu MPi theo ZigWheels)"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 2497,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "GT-Line 2.5 AT (họ GDI Theta-III theo ZigWheels)"
+    }
+  ],
+  "hop_so": [
+    "6AT",
+    "8AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 60,
+  "lop": [
+    "235/45R18"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Đời DL3 từ 2019; mốc 'Năm 2021' là đời sớm nhất tại VN theo nguồn thông số. ZigWheels gọi động cơ là 'Nu MPi' (2.0) và 'GDI Theta-III' (2.5), không ghi tên Smartstream hay mã động cơ, nên để trống. Trang thông số Kia Ả Rập ghi 2.5 GDI 194 PS, khác số 191 mã lực, nên để trống công suất. Tìm kiếm không thấy triệu hồi K5 tại VN; chưa đối chiếu được Cục Đăng kiểm. Dung tích bản 2.0 (1998 hay 1999 cc) không có nguồn xác nhận, để trống.",
+  "nguon": [
+    "https://www.zigwheels.vn/new-cars/kia/k5/specifications",
+    "https://www.kia.com/aljabr/en/showroom/k5.html",
+    "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/kia-k5-2021-2-0-luxury-431"
+  ],
+  "chua_xac_minh": [
+    "dong_co.ma (bản 2.5)",
+    "dong_co.cong_suat (bản 2.5)",
+    "dong_co.momen (bản 2.5)",
+    "dong_co.dan_dong_cam",
+    "dong_co.phun_xang (bản 2.0)",
+    "dau_may",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "doi (năm bắt đầu bán tại VN)",
+    "dong_co.dung_tich_cc (bản 2.0)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2024_Kia_K5_%28DL3%29_2_cropped.jpg/960px-2024_Kia_K5_%28DL3%29_2_cropped.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2024_Kia_K5_(DL3)_2_cropped.jpg",
+    "ten_file": "2024 Kia K5 (DL3) 2 cropped.jpg",
+    "tac_gia": "Benespit",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

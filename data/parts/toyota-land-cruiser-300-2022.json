@@ -1,0 +1,61 @@
+{
+  "id": "toyota-land-cruiser-300-2022",
+  "hang": "Toyota",
+  "ten": "Land Cruiser 300",
+  "doi": null,
+  "the_he": null,
+  "kieu": "SUV cỡ lớn",
+  "xuat_xu": "Nhập khẩu nguyên chiếc",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 3445,
+      "cong_suat": "409 mã lực tại 5.200 vòng/phút",
+      "momen": "650 Nm (vòng tua: 2.000–3.000 theo báo 2022; 2.000–3.600 theo oto.com.vn 2025)",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "V6 3.5L tăng áp kép (bản xăng)"
+    }
+  ],
+  "hop_so": [
+    "10AT"
+  ],
+  "dan_dong": "4 bánh toàn thời gian",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản xăng V6 3.5L tăng áp kép được bán chính thức tại VN. Baoquocte (8/7/2021, bài về đời 2022 nhập về VN) ghi động cơ tăng áp kép 3.5 L, 409 mã lực, 650 Nm, hộp số 10 cấp, nhưng không ghi xăng hay diesel và không ghi mã V35A, nên để trống mã. Bảng oto.com.vn (đời 2025) ghi 3.445 cc, dẫn động 4 bánh; có thể khác đời 2022. Lốp, bình xăng, dầu máy và dây cam chưa có nguồn đã đọc.",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-land-cruiser-2025-articleid-krw40o1",
+    "https://baoquocte.vn/toyota-land-cruiser-2022-ra-mat-thi-truong-viet-nam-gia-tu-406-ty-dong-150738.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "dong_co.phun_xang",
+    "dong_co.dung_tich_cc (theo bảng oto 2025)",
+    "dong_co.momen (vòng tua lệch giữa hai nguồn)",
+    "dong_co.dan_dong_cam",
+    "dan_dong (theo bảng 2025)",
+    "hop_so (theo bảng 2025)",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "dong_co.ma (V35A chưa xác nhận)"
+  ],
+  "anh": null
+}

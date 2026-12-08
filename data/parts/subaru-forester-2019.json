@@ -1,0 +1,68 @@
+{
+  "id": "subaru-forester-2019",
+  "hang": "Subaru",
+  "ten": "Forester",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": "Nhập khẩu Thái Lan",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1995,
+      "cong_suat": "156 PS tại 6.000 vòng/phút",
+      "momen": "196 Nm tại 4.000 vòng/phút",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0i-S EyeSight"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 63,
+  "lop": [
+    "225/55R18 (2.0i-S)"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Đèn check engine bật sáng rồi xe tắt máy giữa chừng (phản ánh 2020, hãng cho là kim phun bị tắc, đã thay kim phun cho khách; không nêu rõ đời SK hay SL).",
+    "Rô tuyn thước lái rò mỡ, nguyên nhân chưa rõ (phản ánh 2022, chủ yếu xe sản xuất 2019–2020 nhập Thái Lan; hãng ghi nhận 3 ca)."
+  ],
+  "trieu_hoi": [
+    "2021 (tháng 2): cuộn đánh lửa có thể ngắn mạch, đứt cầu chì khi xe đang chạy; 628 xe Forester nhập Thái Lan sản xuất 4–10/2019; Subaru Việt Nam triệu hồi để kiểm tra, xử lý (lỗi ECM cấp điện vượt mức)."
+  ],
+  "ghi_chu": "Xuất xứ, các lỗi và triệu hồi theo báo VN (VnFinance). Động cơ 2.0 boxer, hộp CVT, bình xăng 63 L và lốp 225/55R18 theo oto.com.vn cho bản 2.0i-S EyeSight 2019; trang này không ghi mã động cơ, dẫn động, dầu nhớt. Một bảng thông số VN khác ghi bình xăng 65 L; chưa đối chiếu được. Bản i-L dùng mâm 17 inch theo một nguồn khác, chưa xác minh nên không ghi.",
+  "nguon": [
+    "https://vietnamfinance.vn/subaru-forester-ban-tai-thi-truong-viet-nam-tung-bi-khach-hang-phan-anh-loi-gi-d85425.html",
+    "https://oto.com.vn/kinh-nghiem-mua-ban-xe/thong-so-chi-tiet-subaru-forester-2-0i-s-eyesight-2019-moi-ra-mat-viet-nam-articleid-viqq2h2"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "dan_dong",
+    "xang",
+    "ap_lop",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "dong_co.ma",
+    "dong_co.tang_ap",
+    "dong_co.dan_dong_cam"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2008_Subaru_Forester_%28SH9_MY09%29_X_wagon_%282008-10-10%29_01.jpg/960px-2008_Subaru_Forester_%28SH9_MY09%29_X_wagon_%282008-10-10%29_01.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2008_Subaru_Forester_(SH9_MY09)_X_wagon_(2008-10-10)_01.jpg",
+    "ten_file": "2008 Subaru Forester (SH9 MY09) X wagon (2008-10-10) 01.jpg",
+    "tac_gia": "OSX",
+    "giay_phep": "Public domain"
+  }
+}

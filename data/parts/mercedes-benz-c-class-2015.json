@@ -1,0 +1,86 @@
+{
+  "id": "mercedes-benz-c-class-2015",
+  "hang": "Mercedes-Benz",
+  "ten": "C-Class",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": "184 mã lực tại 5.500 vòng/phút",
+      "momen": "300 Nm tại 1.200–1.400 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "C200"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": "211 mã lực tại 5.500 vòng/phút",
+      "momen": "350 Nm tại 1.200–1.400 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "C250 Exclusive"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "C300 AMG"
+    }
+  ],
+  "hop_so": ["7AT"],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": null,
+  "ghi_chu": "Số liệu C200 và C250 lấy từ bài doanhnhanplus (ra mắt Việt Nam 2014, W205); bài này ghi C250 AMG chứ không ghi C300 AMG nên dòng C300 AMG để trống. Bài ghi động cơ 2.0 L nhưng không ghi cc chính xác nên dung_tich_cc để trống. Hộp số 7G-TRONIC PLUS 7 cấp. Bài nêu lốp run-flat nhưng không ghi cỡ lốp, bình xăng chưa xác minh. Dầu nhớt: chưa xác minh tiêu chuẩn MB từ sách hướng dẫn. Brochure chính thức của Mercedes-Benz Việt Nam trả về lỗi 403 nên chưa đối chiếu được.",
+  "nguon": [
+    "https://doanhnhanplus.vn/mercedes-benz-chinh-thuc-trinh-lang-mau-xe-c-class-the-he-thu-5-118101.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "xang",
+    "binh_xang_l",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Concesionario_de_Mercedes-Benz%2C_M%C3%BAnich%2C_Alemania%2C_2013-03-30%2C_DD_25.JPG/960px-Concesionario_de_Mercedes-Benz%2C_M%C3%BAnich%2C_Alemania%2C_2013-03-30%2C_DD_25.JPG",
+    "trang": "https://commons.wikimedia.org/wiki/File:Concesionario_de_Mercedes-Benz,_M%C3%BAnich,_Alemania,_2013-03-30,_DD_25.JPG",
+    "ten_file": "Concesionario de Mercedes-Benz, Múnich, Alemania, 2013-03-30, DD 25.JPG",
+    "tac_gia": "Diego Delso",
+    "giay_phep": "CC BY-SA 3.0"
+  }
+}

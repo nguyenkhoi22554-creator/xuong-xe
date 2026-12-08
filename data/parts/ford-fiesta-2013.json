@@ -1,0 +1,75 @@
+{
+  "id": "ford-fiesta-2013",
+  "hang": "Ford",
+  "ten": "Fiesta",
+  "doi": "2013–2018",
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1498,
+      "cong_suat": "110–112 mã lực tại 6.300 vòng/phút",
+      "momen": "140 Nm tại 4.400 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Sport 1.5 AT, Titanium 1.5 AT (theo oto.com.vn, đời 2018)"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 998,
+      "cong_suat": "123–125 mã lực tại 6.000 vòng/phút",
+      "momen": "170 Nm tại 1.400–4.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Sport+ 1.0 AT EcoBoost (theo oto.com.vn, đời 2018)"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 43,
+  "lop": [
+    "195/50R16"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Hộp số PowerShift (ly hợp kép 6 cấp) bị giật, rung, trượt số và trễ khi chuyển số; báo Việt Nam ghi nhận khiếu nại liên quan đến Fiesta, Focus và EcoSport sản xuất 2011–2017.",
+    "Bộ điều khiển hộp số (TCM) có lỗi mạch điện; Ford Việt Nam triệu hồi 4.179 xe Fiesta (cùng 16 xe nhập khẩu) trong đợt 8.355 xe (năm 2016)."
+  ],
+  "trieu_hoi": [
+    "2016 (theo bài báo 06/06/2017, ghi là 'năm ngoái'; năm sản xuất không nêu): 4.179 xe Fiesta và 16 xe Fiesta nhập khẩu nằm trong đợt triệu hồi 8.355 xe; lỗi mạch điện bộ điều khiển hộp số (TCM), khắc phục bằng cập nhật phần mềm để cảnh báo và phát hiện sớm lỗi."
+  ],
+  "ghi_chu": "Bán tại Việt Nam từ 2013, ngừng bán cuối 2018 (bản 2018 là bản cuối, theo oto.com.vn). Báo Việt Nam nói Fiesta sản xuất 2011–2017 có hộp số PowerShift, khác với hộp số 6AT theo oto.com.vn: cần xác minh. Công suất bản 1.5 ghi 110 hoặc 112 hp, bản 1.0 ghi 123 hoặc 125 hp tùy nguồn.",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/xe-ford-fiesta-tai-viet-nam-articleid-hdnk8tt",
+    "https://baodautu.vn/ford-dinh-khieu-kien-vi-hop-so-ly-hop-kep-powershift-tren-fiesta-focus-dinh-loi-d64631.html",
+    "https://viettimes.vn/xe-ford-bi-loi-hop-so-nguoi-kien-va-hang-da-tim-duoc-tieng-noi-chung-299926.html"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop"
+  ],
+  "anh": null
+}

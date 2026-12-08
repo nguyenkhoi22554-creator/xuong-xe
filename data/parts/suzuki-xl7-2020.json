@@ -1,0 +1,64 @@
+{
+  "id": "suzuki-xl7-2020",
+  "hang": "Suzuki",
+  "ten": "XL7",
+  "doi": "2020–2023",
+  "the_he": null,
+  "kieu": "SUV/CUV 7 chỗ, cỡ B",
+  "xuat_xu": "Nhập khẩu nguyên chiếc từ Indonesia",
+  "dong_co": [
+    {
+      "ma": "K15B",
+      "dung_tich_cc": 1462,
+      "cong_suat": "105 mã lực",
+      "momen": "138 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Xích",
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [
+    "4AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Động cơ K15B 1.5 L, 105 mã lực, 138 Nm, hộp số tự động 4 cấp và xuất xứ Indonesia theo doanhnhanplus (9/2020). Bình xăng, lốp và dẫn động chưa có nguồn đáng tin. Chưa tra cứu triệu hồi và lỗi thường gặp của XL7 trong phiên này.",
+  "nguon": [
+    "https://www.marutisuzuki.com/genuine-parts/chain-timing/12761m58m00",
+    "https://marutisuzuki.com/engage/technology/next-generation-powersystem/k15-series.html",
+    "https://doanhnhanplus.vn/suzuki-xl7-hoan-toan-moi-kham-pha-nhung-gia-tri-tien-dung-cua-chiec-suv-do-thi-524529.html"
+  ],
+  "chua_xac_minh": [
+    "kieu",
+    "the_he",
+    "dong_co.phun_xang",
+    "dong_co.phien_ban",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/2020_Suzuki_XL7_GLX_%28Rear%29.jpg/960px-2020_Suzuki_XL7_GLX_%28Rear%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2020_Suzuki_XL7_GLX_(Rear).jpg",
+    "ten_file": "2020 Suzuki XL7 GLX (Rear).jpg",
+    "tac_gia": "Chanokchon",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

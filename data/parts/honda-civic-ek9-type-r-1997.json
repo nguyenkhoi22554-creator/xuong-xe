@@ -1,0 +1,59 @@
+{
+  "id": "honda-civic-ek9-type-r-1997",
+  "nhom": "jdm",
+  "hang": "Honda",
+  "ten": "Civic Type R",
+  "doi": "1997–2001",
+  "the_he": "EK (E-EK9)",
+  "kieu": "Hatchback (cỡ nhỏ, dài 4.180 mm)",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "B16B",
+      "dung_tich_cc": 1595,
+      "cong_suat": "185 PS (net) tại 8.200 vòng/phút",
+      "momen": "16,3 kgm (net) tại 7.500 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "TYPE R (5MT)"
+    }
+  ],
+  "hop_so": [
+    "5MT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng không chì cao cấp (無鉛プレミアムガソリン, theo catalogue Honda; chưa có chỉ số RON)",
+  "binh_xang_l": 45,
+  "lop": [
+    "195/55R15 84V"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Túi khí người lái: bộ nổ (inflator) có thể hút ẩm, khi va chạm có nguy cơ không bung đúng (đã triệu hồi, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2020: Honda thu hồi (đơn 4646, 23/01/2020) túi khí người lái của E-EK9 và GF-EK9 sản xuất 8/1997–12/1999; thay bộ nổ (inflator) dự phòng."
+  ],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Danh sách ghi 1997–2000, nhưng Honda ghi Type R bán đến 9/2001; mã E-EK9 đổi sang GF-EK9 từ 8/1998.",
+  "nguon": [
+    "https://www.honda.co.jp/factbook/auto/CIVIC/19970822/cv97-013.html",
+    "https://www.honda.co.jp/auto-archive/civic/type-r/2001/r_sy.html",
+    "https://www.honda.co.jp/recall/auto/info/200123_4646.html",
+    "https://ja.wikipedia.org/wiki/ホンダ・シビック"
+  ],
+  "chua_xac_minh": [
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "ap_lop",
+    "xang",
+    "benh"
+  ],
+  "anh": null
+}

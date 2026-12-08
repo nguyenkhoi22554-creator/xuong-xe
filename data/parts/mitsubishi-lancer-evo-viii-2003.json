@@ -1,0 +1,78 @@
+{
+  "id": "mitsubishi-lancer-evo-viii-2003",
+  "nhom": "jdm",
+  "hang": "Mitsubishi",
+  "ten": "Lancer Evolution VIII",
+  "doi": "2003–2005",
+  "the_he": "CT9A (GH-CT9A)",
+  "kieu": "Sedan 4 cửa hiệu năng cao",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "4G63T",
+      "dung_tich_cc": 1997,
+      "cong_suat": "280 PS",
+      "momen": "40 kg·m tại 3.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "GSR, RS 5MT/6MT (2003–2004); RS MR 5MT (2004–2005)"
+    },
+    {
+      "ma": "4G63T",
+      "dung_tich_cc": 1997,
+      "cong_suat": "280 PS",
+      "momen": "40,8 kg·m tại 3.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "GSR MR, RS MR 6MT (2004–2005)"
+    }
+  ],
+  "hop_so": [
+    "6MT",
+    "5MT"
+  ],
+  "dan_dong": "4 bánh toàn thời gian",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng cao cấp (ハイオク)",
+  "binh_xang_l": null,
+  "lop": [
+    "235/45ZR17 (GSR, RS 6MT, GSR MR, RS MR 6MT)",
+    "205/65R15 (RS 5MT, RS MR 5MT)"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Chốt cố định thanh chọn số trong cụm shift control hộp số 6MT có thể không ép đủ sâu, dẫn tới tuột chốt và không sang số được (đã triệu hồi, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2003 (đơn số 965, khai báo 22/07/2003): kiểm tra độ sâu ép chốt và thay cụm shift control cho xe hộp số 6MT sản xuất 01–05/2003 (4.622 xe)."
+  ],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Số liệu lấy từ catalogue Nhật đăng lại trên Carsensor. Bình xăng: GSR 55 L, RS 50 L (ghi 55 theo GSR). Hộp số 6MT xuất hiện từ bản VIII; IX có MIVEC nên tách file riêng.",
+  "nguon": [
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/M003G001/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/M003G002/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/M003G003/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/M004G001/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/M004G002/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/M004G003/",
+    "https://recall.mitsubishi-motors.co.jp/Recall/displayselect.do?orderno=10965"
+  ],
+  "chua_xac_minh": [
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "ap_lop",
+    "benh",
+    "binh_xang_l (GSR 55 L, RS 50 L; xem ghi chú)"
+  ],
+  "anh": null
+}

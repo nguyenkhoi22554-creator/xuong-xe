@@ -1,0 +1,63 @@
+{
+  "id": "toyota-innova-2015",
+  "hang": "Toyota",
+  "ten": "Innova",
+  "doi": "2015–chưa rõ",
+  "the_he": "Đời nâng cấp 2015 (mã đời chưa có nguồn)",
+  "kieu": "MPV 7 chỗ",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "1TR-FE",
+      "dung_tich_cc": 1998,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": "Xích",
+      "phien_ban": "E, G, V, J"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "4AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Oto.com.vn: Toyota Innova 2015 tiếp tục nâng cấp một số bộ phận nội và ngoại thất, chính thức trình làng tháng 3/2015 với 4 bản E, G, V, J. Bản E và J số sàn 5 cấp; bản G và V số tự động 4 cấp; động cơ I4 2.0 DOHC VVT-i. Mã 1TR-FE, phun đa điểm và xích cam lấy từ Wikipedia (Toyota TR engine). Công suất và mô-men của đời sau nâng cấp trên Wikipedia là số toàn cầu, chưa có số VN nên để trống. Chưa có số liệu lốp, bình xăng đã xác minh. Năm kết thúc bán chưa xác minh.",
+  "nguon": [
+    "https://oto.com.vn/kinh-nghiem-mua-ban-xe/cach-nhan-biet-cac-doi-toyota-innova-tung-tai-viet-nam-articleid-ainffx7",
+    "https://en.wikipedia.org/wiki/Toyota_TR_engine"
+  ],
+  "chua_xac_minh": [
+    "the_he (mã đời)",
+    "doi",
+    "xuat_xu",
+    "dong_co.ma (theo Wikipedia, chưa có tài liệu Toyota VN)",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang (theo Wikipedia)",
+    "dong_co.dan_dong_cam (theo Wikipedia)",
+    "dong_co.tang_ap",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

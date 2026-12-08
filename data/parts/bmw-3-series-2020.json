@@ -1,0 +1,66 @@
+{
+  "id": "bmw-3-series-2020",
+  "hang": "BMW",
+  "ten": "3 Series",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1998,
+      "cong_suat": "184 mã lực tại 5.000–6.500 vòng/phút",
+      "momen": "300 Nm tại 1.350–4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "320i Sport Line, 320i Sport Line Plus, 320i M Sport"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 1998,
+      "cong_suat": "258 mã lực tại 5.000–6.500 vòng/phút",
+      "momen": "400 Nm tại 1.550–4.400 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "330i M Sport, 330i Sport Line"
+    }
+  ],
+  "hop_so": ["8AT"],
+  "dan_dong": "Cầu sau",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 59,
+  "lop": [],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": null,
+  "ghi_chu": "Nguồn oto.com.vn ghi bản 330i chỉ còn M Sport (không còn Sport Line), nên dòng 330i Sport Line trong phien_ban cần đối chiếu lại. Nguồn oto.com.vn không nêu mã động cơ (B48 theo nguồn khác chưa dùng được), RON, lốp và số liệu dầu. Dầu: chưa xác minh bằng sách hướng dẫn BMW. Bản 330e (PHEV) không đưa vào.",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/xe-bmw-3-series-2020-moi-nhat-articleid-o7k0vgd"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "xang",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

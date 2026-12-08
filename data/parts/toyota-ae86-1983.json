@@ -1,0 +1,67 @@
+{
+  "id": "toyota-ae86-1983",
+  "nhom": "jdm",
+  "hang": "Toyota",
+  "ten": "Corolla Levin / Sprinter Trueno (AE86)",
+  "doi": "1983–1987",
+  "the_he": "AE86 (E-AE86), thế hệ 5 Corolla",
+  "kieu": "Coupé hatchback 3 cửa, cỡ nhỏ",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "4A-GEU",
+      "dung_tich_cc": 1587,
+      "cong_suat": "130 PS tại 6.600 vòng/phút (96 kW, theo catalogue)",
+      "momen": "149 N·m (15,2 kgf·m) tại 5.200 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "1.6 GT-APEX, 1.6 GTV"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "4AT"
+  ],
+  "dan_dong": "Cầu sau",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 50,
+  "lop": [
+    "185/70HR13"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Gỉ sét nặng ở ngưỡng cửa, đáy cửa, khay ắc quy, hốc bánh sau và khoang cốp, cần kiểm tra kỹ khi mua xe cũ.",
+    "Dây đai cam kiểu interference: đứt dây có thể làm van va vào piston, thường gặp ở xe quá hạn thay dây."
+  ],
+  "trieu_hoi": [],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Toyota và catalogue ghi mã 4A-GEU, không phải 4A-GE. Trang Toyota ghi 130 PS là gross nhưng chú thích lại ghi net, chưa thống nhất. Hộp số tự động 4 cấp ECT-S có từ 5/1985. Bản SE (AE85, 3A-U 1,5 L) không thuộc mục này. Dây đai cam, gỉ sét và EFI-D là nguồn thứ cấp (trang tra cứu động cơ, JDM wiki, kicktyres).",
+  "nguon": [
+    "https://www.kurumaerabi.com/catalog/toyota/2397/fmc004/15265/",
+    "https://www.kurumaerabi.com/catalog/toyota/2397/fmc004/15268/",
+    "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60003763/",
+    "https://sites.google.com/site/svpartsjapan/engines/corolla-engines",
+    "https://projectjdm.org/wiki/maintenance/toyota-ae86-corolla-trueno",
+    "https://kicktyres.com/inspections/toyota/corolla/4a-ge-4a-fe-timing-belt-failure-interference-engine"
+  ],
+  "chua_xac_minh": [
+    "dong_co.phun_xang",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/1983_Toyota_Corolla_Levin.jpg/960px-1983_Toyota_Corolla_Levin.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:1983_Toyota_Corolla_Levin.jpg",
+    "ten_file": "1983 Toyota Corolla Levin.jpg",
+    "tac_gia": "TTTNIS",
+    "giay_phep": "Public domain"
+  }
+}

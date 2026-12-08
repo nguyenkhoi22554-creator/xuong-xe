@@ -1,0 +1,63 @@
+{
+  "id": "kia-rio-2011",
+  "hang": "Kia",
+  "ten": "Rio",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1396,
+      "cong_suat": "106 mã lực",
+      "momen": "135 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.4 MT, 1.4 AT"
+    }
+  ],
+  "hop_so": [
+    "6MT",
+    "4AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 43,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản dầu không có. Bài oto.com.vn ghi 106 mã lực và 135 Nm, không ghi vòng tua. Ngừng bán tháng 2/2018 theo ghi chú cũ, chưa đối chiếu lại.",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/xe-kia-rio-articleid-dwqzwwx"
+  ],
+  "chua_xac_minh": [
+    "ma",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may",
+    "xang",
+    "ap_lop",
+    "lop",
+    "benh",
+    "trieu_hoi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "doi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/SAG2004_005_Kia_Rio.JPG/960px-SAG2004_005_Kia_Rio.JPG",
+    "trang": "https://commons.wikimedia.org/wiki/File:SAG2004_005_Kia_Rio.JPG",
+    "ten_file": "SAG2004 005 Kia Rio.JPG",
+    "tac_gia": "The original uploader was Semnoz at French Wikipedia.",
+    "giay_phep": "CC BY-SA 3.0"
+  }
+}

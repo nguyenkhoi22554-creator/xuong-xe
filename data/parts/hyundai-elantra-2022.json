@@ -1,0 +1,92 @@
+{
+  "id": "hyundai-elantra-2022",
+  "hang": "Hyundai",
+  "ten": "Elantra",
+  "doi": "2022–nay",
+  "the_he": "Thế hệ 7",
+  "kieu": "Sedan hạng C",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": "Gamma 1.6 MPI (bài 2025 ghi Smartstream 1.6 MPI)",
+      "dung_tich_cc": 1591,
+      "cong_suat": "128 mã lực tại 6.300 vòng/phút",
+      "momen": "155 Nm tại 4.850 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.6 AT Tiêu chuẩn, 1.6 AT Đặc biệt"
+    },
+    {
+      "ma": "Nu 2.0 MPI (bài 2022 và 2025 ghi Smartstream G2.0)",
+      "dung_tich_cc": 1999,
+      "cong_suat": "159 mã lực tại 6.200 vòng/phút",
+      "momen": "192 Nm tại 4.500 vòng/phút (các bài ghi 191–193 Nm)",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 AT Cao cấp"
+    },
+    {
+      "ma": "Smartstream 1.6 T-GDi (N Line)",
+      "dung_tich_cc": 1598,
+      "cong_suat": "204 mã lực tại 6.000 vòng/phút",
+      "momen": "265 Nm tại 1.500–4.500 vòng/phút",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "N Line"
+    }
+  ],
+  "hop_so": [
+    "6AT",
+    "7DCT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 47,
+  "lop": [
+    "195/65R15",
+    "205/65R16",
+    "205/55R16",
+    "225/45R17",
+    "235/40R18"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Ra mắt VN 14/10/2022 (bài 2023). Đời này bỏ bản số sàn. Bài 2022–2023 ghi Gamma 1.6 MPI, bài 2025 ghi Smartstream 1.6 MPI với cùng số liệu, nên có thể chỉ khác tên. Một bài ghi 1.6 T-GDi là 1.591 cc, bài khác 1.598 cc. Lốp 205/65R16 và 205/55R16 của bản 1.6 AT khác nhau giữa hai bài. Chưa tra cứu lỗi và triệu hồi.",
+  "nguon": [
+    "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-elantra-2022-n-line-559",
+    "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-elantra-2023-articleid-kx1tn7e",
+    "https://vnexpress.net/oto-xe-may/v-car/dong-xe/hyundai-elantra-49"
+  ],
+  "chua_xac_minh": [
+    "dong_co.ma (Gamma hay Smartstream cho bản 1.6 MPI, chưa thống nhất)",
+    "dong_co.dung_tich_cc (1.6 T-GDi: 1.591 hay 1.598 cc)",
+    "dong_co.dan_dong_cam",
+    "dong_co.phun_xang (bài 2023 không ghi, đã suy ra từ tên MPI và T-GDi)",
+    "dan_dong (đã ghi theo bài, chưa tách theo bản)",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "lop (bản 1.6 AT có hai cỡ khác nhau giữa hai bài)",
+    "benh (chưa tra cứu do hết lượt tìm kiếm)",
+    "trieu_hoi (chưa tra cứu do hết lượt tìm kiếm)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Hyundai_Elantra_Langdong_Facelift_Shishi_01_2022-05-20.jpg/960px-Hyundai_Elantra_Langdong_Facelift_Shishi_01_2022-05-20.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Hyundai_Elantra_Langdong_Facelift_Shishi_01_2022-05-20.jpg",
+    "ten_file": "Hyundai Elantra Langdong Facelift Shishi 01 2022-05-20.jpg",
+    "tac_gia": "JamesYoung8167",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

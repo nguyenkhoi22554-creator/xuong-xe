@@ -1,0 +1,65 @@
+{
+  "id": "hyundai-venue-2023",
+  "hang": "Hyundai",
+  "ten": "Venue",
+  "doi": "2023–chưa rõ",
+  "the_he": null,
+  "kieu": "SUV cỡ A",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "Kappa 1.0 T-GDi",
+      "dung_tich_cc": 998,
+      "cong_suat": "120 mã lực",
+      "momen": "172 Nm",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Tiêu chuẩn (2 túi khí), Đặc biệt, Cao cấp (6 túi khí)"
+    }
+  ],
+  "hop_so": [
+    "7DCT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 45,
+  "lop": [
+    "215/60R16"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Ra mắt VN ngày 16/12/2023 (CafeF). Bài thử xe CafeF ghi động cơ 1.0 T-GDi (turbo, 3 xi-lanh), hộp số ly hợp kép 7 cấp, cầu trước, 120 mã lực, 172 Nm và lốp 215/60R16. Bài không nêu dung tích cc, mã động cơ, bình xăng hay xuất xứ. Trang VnExpress (bản Tiêu chuẩn, 499 triệu) ghi máy Kappa 1.0 T-GDi 998 cc, bình 45 L, FWD; bản Đặc biệt cùng số liệu.",
+  "nguon": [
+    "https://cafef.vn/thu-chay-hyudai-venue-hai-hoa-nhat-phan-khuc-188240319105253532.chn",
+    "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-venue-2023-tieu-chuan-792"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "xuat_xu",
+    "dong_co.cong_suat (chỉ một nguồn)",
+    "dong_co.momen (chỉ một nguồn)",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "doi",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2022_Hyundai_Venue%2C_front_11.30.21.jpg/960px-2022_Hyundai_Venue%2C_front_11.30.21.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Venue,_front_11.30.21.jpg",
+    "ten_file": "2022 Hyundai Venue, front 11.30.21.jpg",
+    "tac_gia": "Kevauto",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "mitsubishi-mirage-2015",
+  "hang": "Mitsubishi",
+  "ten": "Mirage",
+  "doi": "2015–2025",
+  "the_he": null,
+  "kieu": "Hatchback hạng B",
+  "xuat_xu": "Nhập khẩu nguyên chiếc (nước xuất xứ chưa xác định)",
+  "dong_co": [
+    {
+      "ma": "3A92",
+      "dung_tich_cc": 1193,
+      "cong_suat": "78 mã lực (57 kW) tại 6.000 vòng/phút",
+      "momen": "100 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Xích",
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "CVT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản 'Mirage mới' ra mắt VN 5/5/2016 (nhập nguyên chiếc, 78 PS, MT và CVT INVECS-III) theo Doanh Nhân Plus. Động cơ 3A92 và dây cam xích theo AutoPadre cho 1.2 3 xi-lanh (2014–2024), và thông số của Attrage cùng mã (auto-data); chưa có tài liệu hãng VN cho Mirage (trang hãng không có). Chưa tìm thấy triệu hồi hay lỗi được nhiều chủ xe ghi nhận cho Mirage trong nguồn đã tra cứu.",
+  "nguon": [
+    "https://doanhnhanplus.vn/mitsubishi-mirage-moi-duoc-gioi-thieu-tai-viet-nam-193444.html",
+    "https://www.autopadre.com/belt-or-chain/mitsubishi-mirage",
+    "https://www.auto-data.net/en/mitsubishi-attrage-a10-1.2-mivec-78hp-cvt-48479"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "dong_co.phun_xang",
+    "dong_co.phien_ban",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/2015_Mitsubishi_Mirage_%28LA_MY15%29_LS_hatchback_%2822644970463%29.jpg/960px-2015_Mitsubishi_Mirage_%28LA_MY15%29_LS_hatchback_%2822644970463%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2015_Mitsubishi_Mirage_(LA_MY15)_LS_hatchback_(22644970463).jpg",
+    "ten_file": "2015 Mitsubishi Mirage (LA MY15) LS hatchback (22644970463).jpg",
+    "tac_gia": "Jeremy from Sydney, Australia",
+    "giay_phep": "CC BY 2.0"
+  }
+}

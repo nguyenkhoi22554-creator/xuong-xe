@@ -1,0 +1,62 @@
+{
+  "id": "toyota-yaris-2020",
+  "hang": "Toyota",
+  "ten": "Yaris",
+  "doi": null,
+  "the_he": null,
+  "kieu": "Hatchback hạng B",
+  "xuat_xu": "Nhập khẩu nguyên chiếc Thái Lan",
+  "dong_co": [
+    {
+      "ma": "2NR-FE",
+      "dung_tich_cc": 1496,
+      "cong_suat": "107 mã lực tại 6.000 vòng/phút",
+      "momen": "140 Nm tại 4.200 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.5G CVT"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 42,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản 2020 theo bài oto.com.vn (13/11/2019): nhập khẩu nguyên chiếc từ Thái Lan, chỉ bán một phiên bản 1.5G CVT (khoảng 650 triệu theo bài), bình xăng 42 L. VnExpress (05/07/2024) ghi Toyota đã ngừng bán Yaris hatchback tại Việt Nam, nêu doanh số 134 xe năm 2023 và 8 xe trong 5 tháng đầu 2024. VnExpress ghi Toyota phân phối Yaris từ 2011 (khoảng 13 năm), một kết quả tìm kiếm khác ghi 2014; năm bắt đầu chưa chốt. Chưa có số liệu đã kiểm chứng cho các bản trước 2019.",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/toyota-yaris-2020-tai-viet-nam-articleid-j4y0c8c",
+    "https://e.vnexpress.net/news/business/companies/toyota-stops-yaris-sales-in-vietnam-4766821.html"
+  ],
+  "chua_xac_minh": [
+    "doi (kết thúc 2024 theo VnExpress; năm bắt đầu chưa chốt)",
+    "the_he",
+    "dong_co.tang_ap",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Toyota_Yaris_Hybrid_%28XP210%29_1X7A0354.jpg/960px-Toyota_Yaris_Hybrid_%28XP210%29_1X7A0354.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Toyota_Yaris_Hybrid_(XP210)_1X7A0354.jpg",
+    "ten_file": "Toyota Yaris Hybrid (XP210) 1X7A0354.jpg",
+    "tac_gia": "Alexander Migl",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

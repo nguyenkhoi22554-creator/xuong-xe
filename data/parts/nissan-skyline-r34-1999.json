@@ -1,0 +1,66 @@
+{
+  "id": "nissan-skyline-r34-1999",
+  "nhom": "jdm",
+  "hang": "Nissan",
+  "ten": "Skyline GT-R (BNR34)",
+  "doi": "1999–2002",
+  "the_he": "R34 (BNR34)",
+  "kieu": "Sport car coupé, dựa trên Skyline",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "RB26DETT",
+      "dung_tich_cc": 2568,
+      "cong_suat": "280 PS (206 kW) tại 6.800 vòng/phút",
+      "momen": "40,0 kgf·m (392 N·m) tại 4.400 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "V-spec (1999–2000), V-spec II (2000–2002), M-spec Nür (2000–2002)"
+    }
+  ],
+  "hop_so": [
+    "6MT"
+  ],
+  "dan_dong": "4 bánh toàn thời gian",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng không chì cao cấp (premium, ハイオク), theo FAQ Nissan",
+  "binh_xang_l": 65,
+  "lop": [
+    "245/40ZR18"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Công suất 280 PS và mô-men 40,0 kgf·m theo trang heritage của Nissan cho V-spec II và M-spec Nür; dữ liệu 221616 (chỉ đọc được qua tìm kiếm) ghi cùng mô-men cho V-spec 1/1999–8/2000. Bình xăng khoảng 65 L theo FAQ Nissan (ghi 約65L). Hộp số 6MT và ATTESA E-TS Pro là nguồn thứ cấp (j-garage); bản V-spec gốc dùng ATTESA E-TS không Pro theo cùng nguồn. Trọng lượng theo Nissan: 1.560 kg (V-spec II) và 1.580 kg (M-spec Nür). Lốp 245/40ZR18 chỉ xác minh cho V-spec II và M-spec Nür, chưa có cho bản V-spec 1999. Một trang thứ ba (dogandlemon.com) ghi đợt triệu hồi hệ thống nhiên liệu 5/2003 cho GF-BNR34 (227 xe, dây nối đất bơm nhiên liệu), chưa đối chiếu được với MLIT nên chưa đưa vào trieu_hoi. Dây đai hoặc xích cam, dầu nhớt và lỗi thường gặp chưa có nguồn đủ.",
+  "nguon": [
+    "https://www.nissan-global.com/EN/HERITAGE/280_skyline_gt-r_v-spec_ii.html",
+    "https://www.nissan-global.com/EN/HERITAGE/306_skyline_gt-r_m-spec_nur.html",
+    "https://faq2.nissan.co.jp/faq/show/972",
+    "https://j-garage.com/nissan/skyline34spec2.html",
+    "https://221616.com/catalog/nissan/skyline/199805_200208/1501419/"
+  ],
+  "chua_xac_minh": [
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2001_Nissan_Skyline_GT-R_V-Spec_II.jpg/960px-2001_Nissan_Skyline_GT-R_V-Spec_II.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2001_Nissan_Skyline_GT-R_V-Spec_II.jpg",
+    "ten_file": "2001 Nissan Skyline GT-R V-Spec II.jpg",
+    "tac_gia": "MrWalkr",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

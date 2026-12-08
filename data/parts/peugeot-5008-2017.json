@@ -1,0 +1,68 @@
+{
+  "id": "peugeot-5008-2017",
+  "hang": "Peugeot",
+  "ten": "5008",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1599,
+      "cong_suat": "165 mã lực tại 6.000 vòng/phút",
+      "momen": "245 Nm tại 1.400–4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Premium 1.6 AT"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 56,
+  "lop": [
+    "225/55R18 (Premium)"
+  ],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": [
+    "2021 (tháng 8): lỗi động cơ có thể làm xe chết máy khi chạy tốc độ cao và không khởi động lại được, tăng nguy cơ tai nạn; bài báo không nêu số lượng và chưa rõ có áp dụng cho xe lắp ráp tại VN.",
+    "12/2023: triệu hồi toàn cầu Stellantis, 134.722 xe gồm 208, 308, 3008, 5008 (sản xuất tại Pháp 4/2022–9/2023), lỗi phần mềm ECU làm NOx vượt ngưỡng; THACO nói 3008 và 5008 lắp ráp Chu Lai không thuộc diện, xe nhập khẩu chưa rõ."
+  ],
+  "ghi_chu": "Động cơ, hộp số, dẫn động, bình xăng 56 L và lốp 225/55R18 theo trang THACO bản Premium (NEW PEUGEOT 5008 PREMIUM, đời hiện tại); áp dụng cho đời 2017–2024 chưa xác minh. Bản GT chưa đối chiếu được, lốp 235/50R19 chưa xác minh bản nên đã bỏ.",
+  "nguon": [
+    "https://www.thacoauto.vn/en/booking-online/new-peugeot-5008-premium",
+    "https://vietnamfinance.vn/trieu-hoi-peugeot-3008-va-5008-loi-ecu-tren-toan-cau-thi-truong-viet-nam-co-bi-anh-huong-d105082.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "xang",
+    "ap_lop",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "lop",
+    "benh"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Peugeot_5008_PureTech_130_EAT6_Allure_GT-Line_%28II%29_%E2%80%93_Heckansicht%2C_24._Dezember_2017%2C_D%C3%BCsseldorf.jpg/960px-Peugeot_5008_PureTech_130_EAT6_Allure_GT-Line_%28II%29_%E2%80%93_Heckansicht%2C_24._Dezember_2017%2C_D%C3%BCsseldorf.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Peugeot_5008_PureTech_130_EAT6_Allure_GT-Line_(II)_%E2%80%93_Heckansicht,_24._Dezember_2017,_D%C3%BCsseldorf.jpg",
+    "ten_file": "Peugeot 5008 PureTech 130 EAT6 Allure GT-Line (II) – Heckansicht, 24. Dezember 2017, Düsseldorf.jpg",
+    "tac_gia": "© M 93",
+    "giay_phep": "CC BY-SA 3.0 de"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "toyota-corolla-altis-2023",
+  "hang": "Toyota",
+  "ten": "Corolla Altis",
+  "doi": "2023–chưa rõ",
+  "the_he": null,
+  "kieu": "Sedan hạng C",
+  "xuat_xu": "Nhập khẩu nguyên chiếc Thái Lan",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1798,
+      "cong_suat": "138 mã lực (oto.com.vn 2023; bản 1.8G và 1.8V)",
+      "momen": "172 Nm (oto.com.vn 2023)",
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.8G, 1.8V"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 1798,
+      "cong_suat": "Xăng 97 mã lực; mô tơ điện 71 mã lực (oto.com.vn 2023); Zing ghi mô tơ 53 mã lực",
+      "momen": "Xăng 142 Nm; mô tơ điện 163 Nm (oto.com.vn 2023)",
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": true,
+      "dan_dong_cam": null,
+      "phien_ban": "1.8HEV"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bài oto.com.vn (2023) về Corolla Altis nâng cấp: nhập khẩu nguyên chiếc từ Thái Lan, hộp số vô cấp CVT, dẫn động cầu trước. Bản hybrid 1.8HEV: mô tơ điện 71 mã lực theo oto.com.vn, 53 mã lực theo Zing (cùng mô-men 163 Nm). Các bản trước nâng cấp chưa có số liệu đã kiểm chứng nên chưa liệt kê. Năm bắt đầu E210 tại VN và năm ngừng bán chưa xác minh.",
+  "nguon": [
+    "https://oto.com.vn/thi-truong-o-to/toyota-corolla-altis-2023-ra-mat-viet-nam-articleid-cqe2u97",
+    "https://tech.zingnews.vn/chi-tiet-toyota-corolla-altis-phien-ban-hybrid-gia-860-trieu-dong-post1301672.html",
+    "https://toyota.com.vn/corolla-altis"
+  ],
+  "chua_xac_minh": [
+    "doi (năm kết thúc)",
+    "the_he",
+    "dong_co.ma",
+    "dong_co.tang_ap",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.cong_suat (mô tơ hybrid: 53 hay 71 mã lực)",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

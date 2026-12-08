@@ -1,0 +1,65 @@
+{
+  "id": "kia-rondo-2014",
+  "hang": "Kia",
+  "ten": "Rondo",
+  "doi": null,
+  "the_he": null,
+  "kieu": "MPV 7 chỗ",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1999,
+      "cong_suat": "158 mã lực",
+      "momen": "194 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Standard MT, Deluxe MT, Deluxe AT"
+    }
+  ],
+  "hop_so": [
+    "6MT",
+    "6AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 58,
+  "lop": [
+    "225/45R17"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Thaco giới thiệu tháng 11/2014 (bizhub.vietnamnews.vn). Doanh số ghi nhận đến tháng 7/2021 (vnexpress); năm kết thúc tại VN chưa rõ. Oto.com.vn ghi động cơ 2.0L xăng 4 xi lanh thẳng hàng, không ghi mã.",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/xe-kia-rondo-2020-tai-viet-nam-articleid-o6xmt47",
+    "https://bizhub.vietnamnews.vn/thaco-introduces-kia-rondo-post8553.html",
+    "https://vnexpress.net/kia-rondo-vang-bong-tai-dai-ly-nhieu-thang-4371297.html"
+  ],
+  "chua_xac_minh": [
+    "ma",
+    "the_he",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "doi (năm bắt đầu và kết thúc tại VN)",
+    "xuat_xu"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/2007_Kia_Rondo.jpg/960px-2007_Kia_Rondo.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2007_Kia_Rondo.jpg",
+    "ten_file": "2007 Kia Rondo.jpg",
+    "tac_gia": "Bull-Doser",
+    "giay_phep": "Public domain"
+  }
+}

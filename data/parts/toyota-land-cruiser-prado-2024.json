@@ -1,0 +1,60 @@
+{
+  "id": "toyota-land-cruiser-prado-2024",
+  "hang": "Toyota",
+  "ten": "Land Cruiser Prado",
+  "doi": "2024–nay",
+  "the_he": null,
+  "kieu": "SUV 7 chỗ",
+  "xuat_xu": "Nhập khẩu Nhật Bản",
+  "dong_co": [
+    {
+      "ma": "T24A-FTS",
+      "dung_tich_cc": 2393,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Xăng 2.4 tăng áp (bản duy nhất trên trang Toyota VN 2026)"
+    }
+  ],
+  "hop_so": [
+    "8AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Chỉ ghi bản xăng (Land Cruiser Prado hiện bán tại VN theo Toyota VN 2026). Giá niêm yết 3,48 tỷ, nhập Nhật Bản. Trang sản phẩm ghi hộp số 8 bậc, bảng giá Toyota VN T6/2026 ghi 6AT với 2393 cc, hai nguồn không thống nhất. Trang sản phẩm không có công suất, mô-men, mã động cơ, lốp, bình xăng. Mốc bắt đầu bán tại VN chưa xác minh (id đặt theo năm 2024 theo giả định, cần đối chiếu). Mã T24A-FTS lấy từ tài liệu Toyota Trung Đông (toyota.iq, bản 2.4 turbo đời 2024, không phải Toyota VN). Công suất bản Trung Đông 278 hp, còn bài báo VN ghi 267 mã lực; hai con số không khớp nên chưa điền. Các đời Prado trước (ví dụ J150 bản 2.7 xăng) chưa được nghiên cứu.",
+  "nguon": [
+    "https://toyota.com.vn/land-cruiser-prado",
+    "https://toyota.com.vn/corolla-altis",
+    "https://www.toyota.iq/Assets/ContentFiles/24YM%20Prado%20Flow%20Chart_094600.pdf"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

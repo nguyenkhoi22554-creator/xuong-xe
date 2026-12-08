@@ -1,0 +1,56 @@
+{
+  "id": "honda-civic-ef9-1987",
+  "nhom": "jdm",
+  "hang": "Honda",
+  "ten": "Civic SiR (E-EF9)",
+  "doi": "1987–1991",
+  "the_he": "EF (E-EF9)",
+  "kieu": "Hatchback 3 cửa",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "B16A",
+      "dung_tich_cc": 1595,
+      "cong_suat": "160 PS (net) tại 7.600 vòng/phút",
+      "momen": "15,5 kgm (net) tại 7.000 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "SiR / SiR II (E-EF9)"
+    }
+  ],
+  "hop_so": [
+    "5MT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 45,
+  "lop": [
+    "195/60R14 85H"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Số liệu lấy từ trang lưu trữ Honda, ghi cho đời cuối (8/1991); chưa tách số liệu đời đầu (9/1987).",
+  "nguon": [
+    "https://www.honda.co.jp/auto-archive/civic/2-3door/1991/sir_sy.html",
+    "https://www.honda.co.jp/auto-archive/civic/2-3door/1991/sir2_sy.html",
+    "https://www.honda.co.jp/auto-archive/civic/2-3door/1991/line_up.html",
+    "https://www.honda.co.jp/factbook/auto/CIVIC/19870909/cv87-041.html"
+  ],
+  "chua_xac_minh": [
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

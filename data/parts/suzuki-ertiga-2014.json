@@ -1,0 +1,64 @@
+{
+  "id": "suzuki-ertiga-2014",
+  "hang": "Suzuki",
+  "ten": "Ertiga",
+  "doi": "2015–2018",
+  "the_he": "Thế hệ 1 (2014–2018)",
+  "kieu": "MPV 7 chỗ",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "K14B",
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Xích",
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Dây cam xích cho K14B theo các bộ linh kiện xích K14B đề cập cho Ertiga 2014–2018 (aftermarket, chưa có tài liệu hãng). Thông số động cơ, hộp số, lốp và bình xăng chưa có nguồn đáng tin, nên để trống. Chưa tìm thấy triệu hồi hay lỗi được nhiều chủ xe ghi nhận cho thế hệ này trong nguồn đã tra cứu.",
+  "nguon": [
+    "https://www.onlinecarparts.co.za/timing-chain-kits/53157-suzuki-ertiga-14-16v-14-18-k14b-70kw-timing-chain-kit-with-lower-sprocket.html",
+    "https://www.fridayparts.com/timing-chain-kit-12761-76g31-for-suzuki-swift-wagonr-landy-k14b"
+  ],
+  "chua_xac_minh": [
+    "xuat_xu",
+    "dong_co.dung_tich",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.phien_ban",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2016_Suzuki_Ertiga_GL_1.4_ZE81S_%2820191020%29_02.jpg/960px-2016_Suzuki_Ertiga_GL_1.4_ZE81S_%2820191020%29_02.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2016_Suzuki_Ertiga_GL_1.4_ZE81S_(20191020)_02.jpg",
+    "ten_file": "2016 Suzuki Ertiga GL 1.4 ZE81S (20191020) 02.jpg",
+    "tac_gia": "オーバードライブ83",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

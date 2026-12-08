@@ -1,0 +1,75 @@
+{
+  "id": "toyota-yaris-cross-2023",
+  "hang": "Toyota",
+  "ten": "Yaris Cross",
+  "doi": "2023–nay",
+  "the_he": null,
+  "kieu": "SUV cỡ B",
+  "xuat_xu": "Nhập khẩu Indonesia",
+  "dong_co": [
+    {
+      "ma": "2NR-VE",
+      "dung_tich_cc": 1496,
+      "cong_suat": "105 mã lực (vòng/phút chưa xác minh)",
+      "momen": "138 Nm (vòng/phút chưa xác minh)",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Xăng"
+    },
+    {
+      "ma": "2NR-VEX",
+      "dung_tich_cc": 1496,
+      "cong_suat": "90 mã lực (động cơ xăng) cộng motor điện 79 mã lực",
+      "momen": "121 Nm (động cơ xăng) cộng motor điện 141 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": true,
+      "dan_dong_cam": null,
+      "phien_ban": "Hybrid"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 42,
+  "lop": [
+    "215/55R18"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Toyota Việt Nam giới thiệu 19/09/2023, nhập nguyên chiếc từ Indonesia; hai bản Xăng và Hybrid. Bài oto.com.vn 2023 ghi bản xăng D-CVT, bình xăng 42 L; bản hybrid D-CVT (trang Toyota VN 2026) và 36 L. Bảng giá Toyota VN T6/2026: Yaris Cross xăng 650 triệu, HEV 733 triệu; cả hai 1496 cc, CVT, 5 chỗ. Bài oto.com.vn ghi 1.198 cc trong bảng nhưng văn bản ghi 1,5 L; bảng giá Toyota VN ghi 1496 cc. Kích thước 4310 x 1770 x 1615 mm, chiều dài cơ sở 2620 mm, lốp 215/55R18 (bài 2023). Giá 650 triệu (xăng) và 765 triệu (hybrid) sau 02/01/2024 chỉ có trong nguồn thứ cấp, chưa đưa vào.",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-yaris-cross-2023-articleid-ywqdo42",
+    "https://toyota.com.vn/yaris-cross",
+    "https://toyota.com.vn/corolla-altis"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "dong_co[0].phun_xang",
+    "dong_co[0].dan_dong_cam",
+    "dong_co[1].phun_xang",
+    "dong_co[1].dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Toyota_Yaris_Cross_Hybrid_Automesse_Ludwigsburg_2022_1X7A5988.jpg/960px-Toyota_Yaris_Cross_Hybrid_Automesse_Ludwigsburg_2022_1X7A5988.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Toyota_Yaris_Cross_Hybrid_Automesse_Ludwigsburg_2022_1X7A5988.jpg",
+    "ten_file": "Toyota Yaris Cross Hybrid Automesse Ludwigsburg 2022 1X7A5988.jpg",
+    "tac_gia": "Alexander Migl",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

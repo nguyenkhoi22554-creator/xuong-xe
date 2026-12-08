@@ -1,0 +1,70 @@
+{
+  "id": "chevrolet-spark-2015",
+  "hang": "Chevrolet",
+  "ten": "Spark",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Thảm sàn chứa brom bị oxy hóa trong khí hậu nóng ẩm Việt Nam, làm ăn mòn kim loại dưới sàn như khung ghế, ray ghế và móc dây an toàn (đã triệu hồi, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2021–2025 (thông báo 16/11/2021 của Bộ Công Thương; chương trình từ 25/10/2021, dự kiến kết thúc 25/10/2025): 2.853 xe Chevrolet Spark Van (xe bán tải) sản xuất 03/2013–12/2015; thay thảm sàn và kiểm tra kim loại dưới sàn tại đại lý VinFast–Chevrolet, khoảng 8–32 giờ/xe, miễn phí."
+  ],
+  "ghi_chu": "Bản Van là xe bán tải chở hàng, không phải xe khách. Theo thông báo triệu hồi, VinFast là nhà phân phối Chevrolet độc quyền tại Việt Nam. Thông số kỹ thuật chưa có nguồn hợp lệ nên để trống.",
+  "nguon": [
+    "https://moit.gov.vn/tin-tuc/thong-bao/thong-bao-ve-chuong-trinh-thu-hoi-xe-o-to-chevrolet-spark-van-cua-cong-ty-tnhh-general-motors-viet-nam.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Chevrolet_Spark_M300_China_2012-04-28.jpg/960px-Chevrolet_Spark_M300_China_2012-04-28.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Chevrolet_Spark_M300_China_2012-04-28.jpg",
+    "ten_file": "Chevrolet Spark M300 China 2012-04-28.jpg",
+    "tac_gia": "Navigator84",
+    "giay_phep": "CC BY-SA 3.0"
+  }
+}

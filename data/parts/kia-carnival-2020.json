@@ -1,0 +1,70 @@
+{
+  "id": "kia-carnival-2020",
+  "hang": "Kia",
+  "ten": "Carnival",
+  "doi": "2020–2025",
+  "the_he": "KA4 (thế hệ 4)",
+  "kieu": "MPV",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 3470,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Signature 3.5G 7 chỗ (Smartstream G3.5 V6)"
+    }
+  ],
+  "hop_so": [
+    "8AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Mỹ và Hàn Quốc (2021): cửa trượt điện bên hông có thể không khóa chặt do lắp ráp sai, có nguy cơ bật mở khi xe đang chạy; thu hồi khoảng 2.956 xe; chưa xác nhận cho xe VN.",
+    "Úc, Canada và Mỹ (2021–2026): đường ống nhiên liệu áp suất cao có đai ốc siết chưa đủ hoặc bị lỏng, có thể rò rỉ gần nguồn nhiệt và gây cháy; nhiều đợt thu hồi, chưa xác nhận cho xe VN."
+  ],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản dầu 2.2D đã loại theo phạm vi. Auto-data ghi V6 3.5 ở thị trường khác là 294 mã lực/355 Nm; số liệu đó không phải của bản VN đã xác nhận nên để trống công suất và mô-men. Năm ngừng bán bản 3.5 tại VN chưa rõ. VTC (05/12/2021) nói đợt triệu hồi cửa trượt chỉ có ở Mỹ và Hàn Quốc, chưa rõ VN. Chưa đối chiếu được Cục Đăng kiểm.",
+  "nguon": [
+    "https://carsart.net/cars/kia/carnival/iv/3500cc-smartstream-v6-294hp-automatic-9-seat",
+    "https://auto-data.net/en/kia-carnival-iv-3.5i-smartstream-v6-294hp-automatic-9-seat-41786",
+    "https://vtcnews.vn/kia-carnival-bi-trieu-hoi-ar650114.html",
+    "https://www.cars.com/articles/kia-recalls-51000-plus-carnival-minivans-over-power-sliding-doors-464896",
+    "https://www.carexpert.com.au/car-news/kia-carnival-recalled-for-fire-risk"
+  ],
+  "chua_xac_minh": [
+    "ma",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "kieu (số chỗ chưa xác minh)",
+    "xuat_xu",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "trieu_hoi",
+    "benh (cả hai mục chỉ có ở Mỹ, Úc, Canada, Hàn Quốc)",
+    "doi (năm ngừng bản 3.5 tại VN)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/2022_Kia_Carnival_LX%2C_Front_Right%2C_05-02-2021.jpg/960px-2022_Kia_Carnival_LX%2C_Front_Right%2C_05-02-2021.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2022_Kia_Carnival_LX,_Front_Right,_05-02-2021.jpg",
+    "ten_file": "2022 Kia Carnival LX, Front Right, 05-02-2021.jpg",
+    "tac_gia": "SsmIntrigue",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

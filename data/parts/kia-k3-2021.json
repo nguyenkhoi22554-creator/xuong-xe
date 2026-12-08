@@ -1,0 +1,84 @@
+{
+  "id": "kia-k3-2021",
+  "hang": "Kia",
+  "ten": "K3",
+  "doi": "2021–nay",
+  "the_he": "BD",
+  "kieu": "Sedan hạng C",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": "G4FG",
+      "dung_tich_cc": 1591,
+      "cong_suat": "126 mã lực",
+      "momen": "155 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.6 Deluxe MT, 1.6 Luxury AT, 1.6 Premium AT"
+    },
+    {
+      "ma": "G4NA",
+      "dung_tich_cc": 1999,
+      "cong_suat": "150 mã lực",
+      "momen": "192 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 Premium AT"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 1591,
+      "cong_suat": "201 mã lực",
+      "momen": "265 Nm",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.6 Turbo GT (ly hợp kép 7 cấp DCT)"
+    }
+  ],
+  "hop_so": [
+    "6MT",
+    "6AT",
+    "7DCT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 50,
+  "lop": [
+    "225/45R17"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "K3 ra mắt tại VN ngày 24/09/2021 (THACO). Các trang thông số gộp ô nên ghép động cơ theo cột là suy luận. ZigWheels ghi bản Luxury 1598 cc, trang khác ghi 1591 cc; giữ 1591 cc. Bài oto.com.vn ghi dung tích bình xăng '502 L' là lỗi đánh máy; dùng 50 L theo ZigWheels. Tìm kiếm không thấy triệu hồi K3 tại VN; chưa đối chiếu được Cục Đăng kiểm.",
+  "nguon": [
+    "https://www.zigwheels.vn/new-cars/kia/k3/specifications",
+    "https://oto.com.vn/thong-so-ky-thuat/xe-kia-k3-2022-articleid-1i99pmf",
+    "https://www.sggp.org.vn/kia-k3-16-turbo-gt-phien-ban-chinh-phuc-nhung-khach-me-cam-giac-lai-post631339.html",
+    "https://www.drom.ru/catalog/kia/cerato/g_2021_13194/"
+  ],
+  "chua_xac_minh": [
+    "dong_co.ma (bản turbo)",
+    "dong_co.dan_dong_cam",
+    "dong_co.phun_xang",
+    "dong_co.dung_tich_cc (bản turbo ghi chung 1591)",
+    "dong_co (bản turbo: 201 hay 204 mã lực, 265 Nm)",
+    "kieu (hạng B hay C, các nguồn không thống nhất)",
+    "dau_may",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "lop (bản Turbo GT và 2.0 chưa rõ)"
+  ],
+  "anh": null
+}

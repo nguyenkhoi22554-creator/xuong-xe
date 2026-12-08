@@ -1,0 +1,78 @@
+{
+  "id": "hyundai-kona-2018",
+  "hang": "Hyundai",
+  "ten": "Kona",
+  "doi": "2018–chưa rõ",
+  "the_he": null,
+  "kieu": "SUV cỡ B",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1999,
+      "cong_suat": "147 mã lực tại 6.200 vòng/phút (bảng thông số mytour.vn); phần mô tả cùng bài ghi 149 mã lực",
+      "momen": "180 Nm tại 4.500 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 AT, 2.0 AT Đặc biệt"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 1591,
+      "cong_suat": "175 mã lực tại 5.500 vòng/phút (bảng thông số mytour.vn); phần mô tả cùng bài ghi 177 mã lực",
+      "momen": "265 Nm tại 1.500–4.500 vòng/phút",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.6 Turbo"
+    }
+  ],
+  "hop_so": [
+    "6AT",
+    "7DCT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 50,
+  "lop": [
+    "215/55R17",
+    "235/45R18"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Ra mắt VN cuối tháng 8/2018 (Doanh Nhân Plus, 23/08/2018) với 3 bản: 2.0 AT 615 triệu, 2.0 AT Đặc biệt 675 triệu, 1.6 Turbo 725 triệu. Bảng thông số mytour.vn ghi hộp số 6AT đi với 2.0 và 7DCT đi với 1.6 Turbo. Bảng ghi 147 và 175 mã lực, phần mô tả ghi 149 và 177 mã lực; ghi theo bảng, nguồn lệch chưa chốt. Cỡ lốp 215/55R17 và 235/45R18 không gắn với bản nào trong nguồn. Bình xăng 50 L lấy từ mytour.vn. Tên 'Nu 2.0 MPI' và 'Gamma 1.6 T-GDI' là tên động cơ nên để mã trống. Chưa xác minh bản facelift 2021 có bán tại VN hay không, và năm kết thúc bán.",
+  "nguon": [
+    "https://mytour.vn/vi/blog/bai-viet/hyundai-kona-2020-danh-gia-gia-xe-and-amp-hinh-anh.html",
+    "https://doanhnhanplus.vn/hyundai-kona-ra-mat-viet-nam-3-phien-ban-gia-khoi-diem-615-trieu-dong-358397.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "dong_co.ma",
+    "dong_co.cong_suat (nguồn lệch 147/149 và 175/177)",
+    "dong_co.tang_ap (bản 2.0)",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "lop (chưa biết cỡ nào cho bản nào)",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hyundai_Kona%2C_IAA_2017%2C_Frankfurt_%281Y7A3168%29.jpg/960px-Hyundai_Kona%2C_IAA_2017%2C_Frankfurt_%281Y7A3168%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Hyundai_Kona,_IAA_2017,_Frankfurt_(1Y7A3168).jpg",
+    "ten_file": "Hyundai Kona, IAA 2017, Frankfurt (1Y7A3168).jpg",
+    "tac_gia": "Matti Blume",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

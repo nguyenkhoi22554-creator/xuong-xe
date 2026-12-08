@@ -1,0 +1,59 @@
+{
+  "id": "honda-s2000-ap-1999",
+  "nhom": "jdm",
+  "hang": "Honda",
+  "ten": "S2000",
+  "doi": "1999–2005",
+  "the_he": "AP1 (GH-AP1, LA-AP1, ABA-AP1)",
+  "kieu": "Roadster 2 chỗ",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "F20C",
+      "dung_tich_cc": 1997,
+      "cong_suat": "250 PS (net) tại 8.300 vòng/phút",
+      "momen": "22,2 kgm (net) tại 7.500 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Xích",
+      "phien_ban": "6MT (ABA-AP1, catalogue 10/2005)"
+    }
+  ],
+  "hop_so": [
+    "6MT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 50,
+  "lop": [
+    "215/45R17 87W (trước), 245/40R17 91W (sau)"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Khớp đứng (knuckle) trước: điểm gắn tay treo dưới dễ gãy do mỏi khi chạy đường đua hoặc chạy khắc nghiệt liên tục (đã triệu hồi, xem trieu_hoi).",
+    "Gioăng bugi không khớp với đầu xi-lanh: ở vòng tua cao bugi lỏng, hỏng ren nắp máy, gây mất lửa, đèn PGM-FI sáng; nếu tiếp tục chạy có thể cháy cuộn đánh lửa và chết máy (đã triệu hồi, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2000: Honda thu hồi GH-AP1 (đơn 610, 21/02/2000; 3.809 xe sản xuất 18/03/1999–08/06/1999): thay khớp (knuckle) trước vì điểm gắn tay treo dưới có thể gãy.",
+    "2002: Honda thu hồi GH-AP1 và LA-AP1 (đơn 853, 11/07/2002; 13.352 xe sản xuất 18/03/1999–31/05/2002): thay bugi có gioăng đã cải tiến, kiểm tra ren nắp máy và cuộn đánh lửa."
+  ],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Số liệu theo catalogue 10/2005 (ABA-AP1). Bản F22C 2,2 L tách thành honda-s2000-ap2-2005.",
+  "nguon": [
+    "https://www.honda.co.jp/auto-archive/s2000/2005/grade-data/",
+    "https://www.honda.co.jp/recall/auto/info/000221_610.html",
+    "https://www.honda.co.jp/recall/auto/info/020711_853.html"
+  ],
+  "chua_xac_minh": [
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop"
+  ],
+  "anh": null
+}

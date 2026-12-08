@@ -1,0 +1,74 @@
+{
+  "id": "ford-ecosport-2014",
+  "hang": "Ford",
+  "ten": "EcoSport",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Hộp số PowerShift (ly hợp kép 6 cấp) giật cục, trượt số, chuyển số chậm và tuột côn; hơn 70 chủ xe khiếu nại tại Việt Nam. Ford Việt Nam xử lý bằng thay ly hợp, cập nhật phần mềm và gia hạn bảo hành, không phải triệu hồi.",
+    "Bu lông dầm xoắn sau có thể không được siết đúng lực, có nguy cơ gãy bu lông và giảm khả năng lái (đã triệu hồi, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2016 (công bố 29/01/2016; chiến dịch đến 06/01/2018): 728 xe triệu hồi tự nguyện, sản xuất 29/12/2014–10/03/2015; bu lông dầm xoắn sau được kiểm tra và thay miễn phí tại đại lý (khoảng 2 giờ/xe).",
+    "2016 (theo bài báo 06/06/2017, ghi là 'năm ngoái'; năm sản xuất không nêu): 2.150 xe EcoSport nằm trong đợt triệu hồi 8.355 xe; lỗi mạch điện bộ điều khiển hộp số (TCM), khắc phục bằng cập nhật phần mềm."
+  ],
+  "ghi_chu": "Theo báo Việt Nam (2018), hộp số PowerShift của đời trước bị lỗi; từ 12/2016 xe động cơ 1.5L được Ford Việt Nam thay bằng SelectShift (bài không nêu rõ mẫu xe). Thông số kỹ thuật chưa có nguồn hợp lệ nên để trống.",
+  "nguon": [
+    "https://baodautu.vn/ford-dinh-khieu-kien-vi-hop-so-ly-hop-kep-powershift-tren-fiesta-focus-dinh-loi-d64631.html",
+    "https://viettimes.vn/xe-ford-bi-loi-hop-so-nguoi-kien-va-hang-da-tim-duoc-tieng-noi-chung-299926.html",
+    "https://dtinews.dantri.com.vn/vietnam-today/more-than-700-ford-ecosport-cars-recalled-in-vietnam-20160129134729293.htm"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Ford_EcoSport_%2811328498486%29.jpg/960px-Ford_EcoSport_%2811328498486%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Ford_EcoSport_(11328498486).jpg",
+    "ten_file": "Ford EcoSport (11328498486).jpg",
+    "tac_gia": "Robert Basic from Germany",
+    "giay_phep": "CC BY-SA 2.0"
+  }
+}

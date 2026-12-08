@@ -1,0 +1,48 @@
+{
+  "id": "subaru-xv-2015",
+  "hang": "Subaru",
+  "ten": "XV",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": [
+    "2019 (tháng 2): lò xo xu-páp có thể nứt hoặc gãy, XV đời 2012–2013 (18 xe chung với Forester 2012 và BRZ 2013); Hình Tượng thay lò xo, thực hiện 18/02/2019–18/02/2020.",
+    "2019 (tháng 3): công tắc đèn phanh bị silicone làm hỏng, XV sản xuất 2014–2016 (đợt do Subaru Nhật thông báo, VN cũng bị ảnh hưởng).",
+    "2022: đầu nối bộ chuyển đổi phanh tay điện tử (EPB) có thể nứt, XV đời 2015–2019 (sản xuất 2014–2018), 378 xe chung với Legacy, Outback, Levorg; kiểm tra và sửa chữa miễn phí."
+  ],
+  "ghi_chu": "Chưa có nguồn chính thức cho thông số kỹ thuật của XV đời 2015–2019, nên để trống. Có thể gồm hai thế hệ (GP và GT) chưa tách được. Brochure Singapore không phải nguồn VN, không dùng.",
+  "nguon": [
+    "https://vietnamfinance.vn/triesu-hoi-hang-loat-mau-xe-subaru-ban-tai-thi-truong-viet-nam-d86863.html",
+    "https://doanhnhan.baophapluat.vn/subaru-viet-nam-trieu-hoi-3-dong-xe-ban-chay-do-loi-dong-co-14445.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh"
+  ],
+  "anh": null
+}

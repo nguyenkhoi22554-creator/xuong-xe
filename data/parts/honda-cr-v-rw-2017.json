@@ -1,0 +1,62 @@
+{
+  "id": "honda-cr-v-rw-2017",
+  "hang": "Honda",
+  "ten": "CR-V",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [
+    "2019: 5 xe Civic và CR-V (không nêu đời xe) được thông báo thay cụm bơm túi khí phía trước vì cụm lắp lại vẫn là Takata (bài 22/10/2019)."
+  ],
+  "ghi_chu": "Trang Honda Việt Nam chỉ có thông số đời hiện hành, không có đời RW, nên thông số kỹ thuật, năm bán và xuất xứ để trống. Mục triệu hồi 2019 lấy từ VietTimes; bài không nêu đời xe.",
+  "nguon": [
+    "https://viettimes.vn/lap-nham-bom-tui-khi-takata-honda-viet-nam-phai-trieu-hoi-civic-va-cr-v-post116818.html"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "doi",
+    "kieu",
+    "xuat_xu",
+    "dong_co",
+    "hop_so",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2005_Honda_CR-V_%28RD7_MY05%29_Sport_wagon_%282009-06-06%29.jpg/960px-2005_Honda_CR-V_%28RD7_MY05%29_Sport_wagon_%282009-06-06%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2005_Honda_CR-V_(RD7_MY05)_Sport_wagon_(2009-06-06).jpg",
+    "ten_file": "2005 Honda CR-V (RD7 MY05) Sport wagon (2009-06-06).jpg",
+    "tac_gia": "OSX",
+    "giay_phep": "Public domain"
+  }
+}

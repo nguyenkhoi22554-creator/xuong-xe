@@ -1,0 +1,64 @@
+{
+  "id": "mazda-mx5-na-1989",
+  "nhom": "jdm",
+  "hang": "Mazda",
+  "ten": "MX-5 / Eunos Roadster",
+  "doi": "1989–1998",
+  "the_he": "NA (E-NA6CE)",
+  "kieu": "Roadster 2 chỗ",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "B6-ZE",
+      "dung_tich_cc": 1597,
+      "cong_suat": "120 PS tại 6.500 vòng/phút",
+      "momen": "14,0 kgm tại 5.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "E-NA6CE, bản cơ sở (9/1989)"
+    }
+  ],
+  "hop_so": [
+    "5MT"
+  ],
+  "dan_dong": "Cầu sau",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 45,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Số liệu công suất, mô-men, bình xăng lấy từ danh mục goo-net; trang mở trực tiếp không được. Trang Mazda 100 năm ghi B6-ZE[RS]. NA8C 1,8 L (BP-ZE, 130 PS) là động cơ khác, chưa tách.",
+  "nguon": [
+    "https://www2.mazda.com/ja/100th/virtual_museum/classics/detail/car_no004.html",
+    "https://www2.mazda.com/ja/100th/cars/detail_013_eunosrs.html",
+    "https://www.goo-net.com/catalog/EUNOS/EUNOS_ROADSTER/3000128/"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "dong_co",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "hop_so",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/1996_Mazda_MX-5_1.8.jpg/960px-1996_Mazda_MX-5_1.8.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:1996_Mazda_MX-5_1.8.jpg",
+    "ten_file": "1996 Mazda MX-5 1.8.jpg",
+    "tac_gia": "Vauxford",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

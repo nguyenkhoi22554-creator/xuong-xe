@@ -1,0 +1,67 @@
+{
+  "id": "toyota-vios-2016",
+  "hang": "Toyota",
+  "ten": "Vios",
+  "doi": "2016–nay",
+  "the_he": "XP150 (nâng cấp 2016, động cơ 2NR-FE)",
+  "kieu": "Sedan hạng B",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": "2NR-FE",
+      "dung_tich_cc": 1496,
+      "cong_suat": "106 mã lực (Toyota Việt Nam, bản hiện hành; báo chí 2016 ghi 107 mã lực tại 6.000 vòng/phút)",
+      "momen": "140 Nm tại 4.200 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.5E MT, 1.5E CVT, 1.5G CVT"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "CVT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 42,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Ra mắt VN năm 2016 với động cơ 2NR-FE Dual VVT-i (trục nạp và xả; đời trước chỉ trên trục nạp) và hộp 'CVT ảo' thay 4 cấp cũ (báo VTC 08/10/2016). Giá niêm yết 2016: 1.5E MT 564 triệu, 1.5E CVT 588 triệu, 1.5G 622 triệu. Bảng giá Toyota VN T6/2026: 1.5E MT 458 triệu, 1.5E CVT 488 triệu, 1.5G CVT 545 triệu, 1496 cc. Số liệu bình xăng 42 L và kích thước 4425 x 1730 x 1475 mm lấy từ Toyota Việt Nam bản hiện hành, chưa đối chiếu với các đợt nâng cấp 2018–2023. Bản Limo chưa xác minh động cơ. Công suất ghi 106 hay 107 mã lực tùy nguồn. Đợt triệu hồi túi khí Takata 2017 và 2020 áp dụng cho Vios sản xuất 2007–2012 nên không áp dụng cho đời này.",
+  "nguon": [
+    "https://vtcnews.vn/ngam-toyota-vios-2016-gia-532-trieu-dong-moi-ban-o-viet-nam-ar280395.html",
+    "https://www.toyota.com.vn/tin-tuc/thong-tin-bo-tro/thong-so-ky-thuat-toyotavios-42966",
+    "https://toyota.com.vn/vios",
+    "https://toyota.com.vn/corolla-altis",
+    "https://dtinews.dantri.com.vn/print/20170828134643777.htm",
+    "https://doanhnhanplus.vn/toyota-viet-nam-trieu-hoi-kiem-tra-va-thay-the-cum-bom-khi-tui-khi-tren-xe-vios-va-corolla-altis-499318.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi (nguồn có bài về đợt triệu hồi bơm túi khí Vios và Altis, chưa kiểm tra có áp dụng cho đời này)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2019_Toyota_Vios_1.5_G_%286%29.jpg/960px-2019_Toyota_Vios_1.5_G_%286%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2019_Toyota_Vios_1.5_G_(6).jpg",
+    "ten_file": "2019 Toyota Vios 1.5 G (6).jpg",
+    "tac_gia": "Bindydad123",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

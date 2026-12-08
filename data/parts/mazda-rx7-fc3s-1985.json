@@ -1,0 +1,78 @@
+{
+  "id": "mazda-rx7-fc3s-1985",
+  "nhom": "jdm",
+  "hang": "Mazda",
+  "ten": "RX-7",
+  "doi": "1985–1991",
+  "the_he": "FC3S (thế hệ 2)",
+  "kieu": "Coupe thể thao",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "13B",
+      "dung_tich_cc": 1308,
+      "cong_suat": "185 PS (net)",
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Bản đầu, trước cập nhật 1989 (ターボ)"
+    },
+    {
+      "ma": "13B",
+      "dung_tich_cc": 1308,
+      "cong_suat": "205 PS (không ghi net hay JIS)",
+      "momen": "27,5 kgm tại 3.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Sau cập nhật 1989 (ví dụ Winning Limited 1990–1991, catalogue Carsensor)"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "4AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 70,
+  "lop": [
+    "205/55R16 (bản Winning Limited, catalogue Carsensor; các bản khác chưa xác minh)"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Catalogue ghi mã 13B kèm ターボ, không ghi 13B-T như danh sách. Động cơ Wankel không dùng xích hay curoa cam. Mô-men bản đầu và vòng tua 185 PS chưa có nguồn chính.",
+  "nguon": [
+    "https://www.mazda.com/ja/about/history/greatcar/rx-7/02/",
+    "https://www.mazda.com/en/about/history/1980-1989/",
+    "https://www.carsensor.net/catalog/mazda/savanna_rx-7/F001/M003G010/",
+    "https://www2.mazda.co.jp/service/recall/"
+  ],
+  "chua_xac_minh": [
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.cong_suat",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/1989-1991_Mazda_RX-7_%28FC%29_Turbo_coupe_01.jpg/960px-1989-1991_Mazda_RX-7_%28FC%29_Turbo_coupe_01.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:1989-1991_Mazda_RX-7_(FC)_Turbo_coupe_01.jpg",
+    "ten_file": "1989-1991 Mazda RX-7 (FC) Turbo coupe 01.jpg",
+    "tac_gia": "OSX",
+    "giay_phep": "Public domain"
+  }
+}

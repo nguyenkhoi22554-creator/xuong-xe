@@ -1,0 +1,70 @@
+{
+  "id": "nissan-x-trail-t32-2016",
+  "hang": "Nissan",
+  "ten": "X-Trail",
+  "doi": "2016–chưa rõ",
+  "the_he": "Thế hệ thứ 3 (theo Nissan ASEAN)",
+  "kieu": "SUV/CUV cỡ C",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": "MR20DD",
+      "dung_tich_cc": 1997,
+      "cong_suat": "142 mã lực tại 6.000 vòng/phút",
+      "momen": "200 Nm tại 4.400 vòng/phút",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 2WD, 2.0 SL 2WD"
+    },
+    {
+      "ma": "QR25DE-K2",
+      "dung_tich_cc": null,
+      "cong_suat": "169 mã lực tại 6.000 vòng/phút",
+      "momen": "233 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.5 SV 4WD"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": "Cầu trước / AWD tùy bản",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Nissan ASEAN (bài đăng 29/09/2016): thế hệ thứ 3, bản 2.5 QR25DE-K2 (169 Bhp, 233 Nm) 4WD và bản 2.0 (MR20DD) 2WD, hộp số Xtronic CVT. Vietnamnet: lắp ráp trong nước, ra mắt tại VN. Bài oto.com.vn về V-Series 2019 ghi V-Series giữ công suất 142 mã lực/200 Nm (2.0) và 169 mã lực/233 Nm (2.5). Nissan ghi QR25DE là động cơ 2.5 L nhưng chưa có số cc đã kiểm chứng nên để trống. Một báo VN ghi Nissan triệu hồi 166 xe năm 2015 (122 X-Trail) vì túi khí nhưng chưa rõ đời xe, nên không gán vào file này. Chưa xác minh đời sau V-Series hay thời điểm ngừng bán.",
+  "nguon": [
+    "https://asean.nissannews.com/en/releases/the-all-new-nissan-x-trail-crossover",
+    "https://oto.com.vn/danh-gia-xe/nissan-x-trail-v-series-2019-vua-ra-mat-thi-truong-viet-nam-aaid866",
+    "https://vietnamnet.vn/nissan-x-trail-phien-ban-moi-ra-mat-lap-rap-trong-nuoc-gia-tu-1-ty-dong-i332953.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "dong_co.dung_tich_cc (QR25DE)",
+    "dong_co.phun_xang (QR25DE)",
+    "dong_co.tang_ap",
+    "dong_co.dan_dong_cam",
+    "dan_dong (chi tiết từng bản)",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

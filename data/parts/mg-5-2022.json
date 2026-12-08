@@ -1,0 +1,63 @@
+{
+  "id": "mg-5-2022",
+  "hang": "MG",
+  "ten": "5",
+  "doi": "2022–2025",
+  "the_he": "AP32 (thế hệ 2)",
+  "kieu": "Sedan hạng C",
+  "xuat_xu": "Nhập khẩu Thái Lan (AT); nhập khẩu Trung Quốc (MT 2025)",
+  "dong_co": [
+    {
+      "ma": "NSE",
+      "dung_tich_cc": 1498,
+      "cong_suat": "112 mã lực (84 kW) tại 6.000 vòng/phút",
+      "momen": "150 Nm tại 4.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Luxury 1.5 AT (CVT, bản ra mắt 2022)"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 45,
+  "lop": [
+    "215/50R17"
+  ],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": null,
+  "ghi_chu": "Theo oto.com.vn (bản ra mắt 03/2022): 1.5 NSE 112 mã lực, 150 Nm, CVT giả lập 8 cấp, bình 45 L, lốp 215/50R17. Bản số sàn 5 cấp (2024–2025) và các cỡ lốp khác chưa có nguồn xác nhận nên để trống.",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/xe-mg5-articleid-4rvcsof",
+    "https://mytour.vn/vi/blog/bai-viet/mg5-2022-duoc-ra-mat-tai-viet-nam-co-gia-khoi-diem-tu-579-trieu-dong.html"
+  ],
+  "chua_xac_minh": [
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "hop_so",
+    "xang",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "ap_lop",
+    "lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/MG_5_EV_%28EP22%29_Automesse_Ludwigsburg_2022_1X7A5912.jpg/960px-MG_5_EV_%28EP22%29_Automesse_Ludwigsburg_2022_1X7A5912.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:MG_5_EV_(EP22)_Automesse_Ludwigsburg_2022_1X7A5912.jpg",
+    "ten_file": "MG 5 EV (EP22) Automesse Ludwigsburg 2022 1X7A5912.jpg",
+    "tac_gia": "Alexander Migl",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

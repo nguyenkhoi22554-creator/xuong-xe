@@ -1,0 +1,71 @@
+{
+  "id": "hyundai-tucson-2019",
+  "hang": "Hyundai",
+  "ten": "Tucson",
+  "doi": "2019–2021",
+  "the_he": null,
+  "kieu": "CUV cỡ C",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "Nu 2.0 MPi",
+      "dung_tich_cc": null,
+      "cong_suat": "155 mã lực tại 6.200 vòng/phút",
+      "momen": "192 Nm tại 4.000 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 Tiêu chuẩn, 2.0 Đặc biệt"
+    },
+    {
+      "ma": "1.6 T-GDi",
+      "dung_tich_cc": null,
+      "cong_suat": "177 mã lực tại 5.500 vòng/phút",
+      "momen": "265 Nm tại 1.500–4.500 vòng/phút",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.6 T-GDi Đặc biệt"
+    }
+  ],
+  "hop_so": [
+    "6AT",
+    "7DCT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [
+    "2021 (tháng 5): Hyundai Thành Công triệu hồi 23.587 xe Tucson 2.0 xăng và 2.0 dầu (nhập khẩu và lắp ráp); cầu chì 40A bảo vệ bộ ABS (HECU) có thể gây chập, cháy; thay cầu chì 25A/30A và cập nhật phần mềm ESC, miễn phí. Bài không ghi năm đời, nên có thể không áp dụng hết cho đời này."
+  ],
+  "ghi_chu": "Bài VnExpress 2015 chỉ có bản 2.0 Nu. Bài 2019 thêm bản 1.6 T-GDi Đặc biệt (177 mã lực, 7DCT), đây là lý do tách đời facelift. Bài 2019 không ghi cc của 2.0 và 1.6.",
+  "nguon": [
+    "https://www.danhgiaxe.com/danh-gia/danh-gia-so-bo-xe-hyundai-tucson-2019-28072",
+    "https://www.danhgiaxe.com/hyundai-thanh-cong-trieu-hoi-tucson-tai-viet-nam-30171"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "xuat_xu",
+    "dong_co.dung_tich_cc (bài chỉ ghi 2.0 L và 1.6 L)",
+    "dong_co.dan_dong_cam",
+    "dan_dong (bài không nói về AWD cho bản 1.6 T-GDi)",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop (bài 2019 chỉ ghi cỡ mâm)",
+    "ap_lop",
+    "benh (chưa có lỗi đủ nguồn)",
+    "trieu_hoi (năm đời không ghi)"
+  ],
+  "anh": null
+}

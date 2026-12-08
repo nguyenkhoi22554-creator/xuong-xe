@@ -1,0 +1,61 @@
+{
+  "id": "hyundai-creta-2015",
+  "hang": "Hyundai",
+  "ten": "Creta",
+  "doi": "2015–2020",
+  "the_he": "Thế hệ 1 (GS/GC)",
+  "kieu": "SUV (phân khúc chưa xác minh)",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "Gamma II 1.6 MPi",
+      "dung_tich_cc": 1591,
+      "cong_suat": "123 mã lực tại 6.300 vòng/phút",
+      "momen": "151 Nm tại 4.850 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.6 AT"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 55,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bài VnExpress ra mắt VN (8/10/2015) ghi 123 mã lực, khớp file; không tìm thấy nguồn nào ghi 113 hoặc 115 mã lực. Bản dầu 1.6 CRDi U2 (128 mã lực, 260 Nm) có cùng thân xe, không đưa vào file này vì ngoài phạm vi.",
+  "nguon": [
+    "https://vnexpress.net/oto-xe-may/hyundai-creta-806-trieu-tai-viet-nam-mo-phan-khuc-moi-3292295.html",
+    "https://www.cardekho.com/overview/Hyundai_Creta_2015-2020/Hyundai_Creta_2015-2020_1.6_Gamma_SX_Plus.htm"
+  ],
+  "chua_xac_minh": [
+    "doi (năm kết thúc tại VN chưa xác minh)",
+    "kieu (phân khúc chưa có nguồn)",
+    "xuat_xu (bài báo không ghi nơi sản xuất)",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "lop",
+    "ap_lop",
+    "benh (không tìm được nguồn đủ tin cậy)",
+    "trieu_hoi (không tìm được nguồn)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/2018_HYUNDAI_Creta_facelift_1.6_Brunei_%28Rear_view%29.jpg/960px-2018_HYUNDAI_Creta_facelift_1.6_Brunei_%28Rear_view%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2018_HYUNDAI_Creta_facelift_1.6_Brunei_(Rear_view).jpg",
+    "ten_file": "2018 HYUNDAI Creta facelift 1.6 Brunei (Rear view).jpg",
+    "tac_gia": "AIMHO'S REBELLION 8490s",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

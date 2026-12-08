@@ -1,0 +1,86 @@
+{
+  "id": "chevrolet-cruze-2015",
+  "hang": "Chevrolet",
+  "ten": "Cruze",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": "107 mã lực tại 6.000 vòng/phút",
+      "momen": "150 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "LT (1.6L)"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": "139 mã lực tại 6.200 vòng/phút",
+      "momen": "176 Nm tại 3.800 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "LTZ (1.8L)"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Cụm bơm túi khí ghế lái (Takata) có thể bị ẩm xâm nhập, nứt khi túi khí bung và văng mảnh kim loại; xe sản xuất 01/2014–2018 đã được triệu hồi năm 2020 (xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2020 (VinFast công bố 02/06/2020; bản tin Bộ Công Thương được đưa tin 13/06/2020; thời hạn đến 20/05/2022): túi khí Takata, cụm bơm khí ghế lái, do ẩm xâm nhập. Cruze 10.250 xe trong tổng 12.456 xe Chevrolet (Orlando 1.792, Trax 414 là hai dòng còn lại), sản xuất 2014–2018. Bản tin ghi tổng 14.456 nhưng ba dòng cộng được 12.456. Kiểm tra và thay miễn phí tại đại lý ủy quyền VinFast, khoảng 10–20 phút tùy nguồn. Bài baophapluat nêu có sự đồng ý của Cục Đăng kiểm; bản tin Bộ Công Thương nêu Cục Cạnh tranh và Bảo vệ người tiêu dùng.",
+    "2019 (VinFast công bố 31/05/2019, Cục Đăng kiểm đã chấp thuận): túi khí Takata, cụm bơm ghế lái. Chung cho 7.584 xe Cruze và Orlando (không tách số); Cruze sản xuất 04/2010–12/2013, Orlando sản xuất 10/2010–12/2013 theo Tuổi Trẻ (một bài tổng hợp khác ghi 10/2011). Miễn phí, khoảng 30 phút/xe. Khung sản xuất này không trùng với năm 2015–2018 của file.",
+    "2015 (GM Việt Nam thông báo 27/05/2015; thực hiện 25/05/2015–25/02/2016): 4.304 xe Cruze sản xuất 01/04/2010–01/09/2011, mã model KL1J-JNE11/AA5, KL1J-JNB11/AC5 và KL1J-JNB11/CD5. Lỗi: ống dẫn dầu phanh trước lắp không đúng kỹ thuật, làm tăng áp suất tại điểm bị xoắn và có thể rò dầu, khiến hệ thống phanh kém hiệu quả. Kiểm tra và xử lý khoảng 10 phút, GM Việt Nam chịu toàn bộ chi phí. Khung sản xuất này không trùng với năm 2015–2018 của file; bài báo không nêu Cục Đăng kiểm."
+  ],
+  "ghi_chu": "ZNews (2015): LT 1.6L kèm số sàn 5 cấp, LTZ 1.8L kèm số tự động 6 cấp. Mã động cơ, dung tích, phun xăng, dẫn động, dầu, lốp chưa có nguồn. Mốc bán hàng chưa xác minh; đợt triệu hồi 2015 cho thấy xe đã bán từ khoảng 2010–2011.",
+  "nguon": [
+    "https://tuoitre.vn/trieu-hoi-gan-8-000-xe-chevrolet-do-loi-tui-khi-20190531135617035.htm",
+    "https://doanhnhan.baophapluat.vn/vinfast-trieu-hoi-12456-xe-chevrolet-o-vn-vi-loi-tui-khi-29974.html",
+    "https://tapchicongthuong.vn/bo-cong-thuong-thong-tin-ve-viec-thu-hoi-gan-14-500-xe-cruze--orlando-va-trax-tren-thi-truong-72516.htm",
+    "https://baodautu.vn/hon-4300-xe-chevrolet-cruze-dinh-loi-he-thong-phanh-tai-viet-nam-d27386.html",
+    "https://znews.vn/chi-tiet-chevrolet-cruze-2015-moi-ra-mat-tai-viet-nam-post570733.html"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "doi",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Chevrolet_Cruze_J300_sedan_China_2012-04-08.jpg/960px-Chevrolet_Cruze_J300_sedan_China_2012-04-08.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Chevrolet_Cruze_J300_sedan_China_2012-04-08.jpg",
+    "ten_file": "Chevrolet Cruze J300 sedan China 2012-04-08.jpg",
+    "tac_gia": "Navigator84",
+    "giay_phep": "CC BY-SA 3.0"
+  }
+}

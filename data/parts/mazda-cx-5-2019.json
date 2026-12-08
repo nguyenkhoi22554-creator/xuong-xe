@@ -1,0 +1,78 @@
+{
+  "id": "mazda-cx-5-2019",
+  "hang": "Mazda",
+  "ten": "CX-5",
+  "doi": "2019–nay",
+  "the_he": "KF (thế hệ 2, Mazda VN gọi là thế hệ 6.5)",
+  "kieu": "SUV/CUV cỡ C",
+  "xuat_xu": "Lắp ráp trong nước (THACO)",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1998,
+      "cong_suat": "154 mã lực tại 6.000 vòng/phút",
+      "momen": "200 Nm tại 4.000 vòng/phút",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 Deluxe (Tuỳ chọn), 2.0 Deluxe, 2.0 Luxury, 2.0 Premium, 2.0 Premium Sport, 2.0 Premium Exclusive"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 2488,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": "Cầu trước / AWD tùy bản",
+  "dau_may": {
+    "cap": "5W-30 (sổ tay bản ngoài Mỹ/Canada; bản Mỹ/Canada ghi 0W-20)",
+    "dung_tich": "2.0: 4,2 L có thay lọc; 2.5: 4,5 L có thay lọc"
+  },
+  "xang": null,
+  "binh_xang_l": 56,
+  "lop": [
+    "225/55R19"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Giảm xóc sau dễ chảy dầu, đặc biệt xe đời 2019–2020; chủ xe phản ánh tái diễn sau khi thay, THACO có bảo hành.",
+    "Bơm nhiên liệu trong bình lỗi, có thể gây rung giật, khó nổ hoặc chết máy (đã triệu hồi, xem trieu_hoi).",
+    "Kính chắn gió dễ nứt do sỏi đường, nhất là khi gắn camera và cảm biến hỗ trợ lái; Mazda khuyến cáo thay kính, không sửa tạm."
+  ],
+  "trieu_hoi": [
+    "2021: THACO triệu hồi 61.517 xe Mazda (5 mẫu, trong đó có CX-5 sản xuất 10/2017–12/2019) để thay bơm nhiên liệu áp suất thấp; bài báo ghi thời hạn đến 31/12/2025, cần kiểm tra lại."
+  ],
+  "ghi_chu": "Hai bản động cơ cùng thế hệ KF; bản 2.5 có tùy chọn AWD. Trang hãng mazdamotors.vn (6 bản) chỉ có bản 2.0 SkyActiv-G 154 mã lực, 200 Nm, bình 56 L, lốp 225/55R19, dẫn động cầu trước. Trang không có bản 2.5 và không ghi mã động cơ nào, nên công suất, mô-men và mã của bản 2.5 để null; chưa xác nhận bản 2.5 còn bán tại VN. Sổ tay GCC ghi 2.5 là 140 kW (khoảng 190 mã lực), trường công suất không dùng kW. Sổ tay Mỹ 2018 ghi nhớt 0W-20 cho Mỹ/Canada và 5W-30 cho khu vực khác; bản VN chưa đối chiếu.",
+  "nguon": [
+    "https://mazdamotors.vn/vehicles/mazda-cx-5/grades/",
+    "https://www.sggp.org.vn/mazda-cx-5-moi-san-pham-the-he-65-cua-mazda-da-chinh-thuc-ra-mat-tai-viet-nam-post526625.html",
+    "https://owners-manual.mazda.com/gen/en/cx-5/cx-5_8gj1ee18b/contents/10020101.html",
+    "https://www.mazdausa.com/static/manuals/2018/cx5/contents/10020104.html",
+    "https://www.mazdausa.com/static/manuals/2018/cx5/contents/07030402.html",
+    "https://news.tuoitre.vn/vietnams-thaco-recalls-over-61000-mazda-cars-over-faulty-fuel-pumps-10361056.htm",
+    "https://vietnamnet.vn/diem-mat-nhung-loi-thuong-gap-tren-mazda-cx-5-nguoi-dung-viet-can-luu-y-2540224.html"
+  ],
+  "chua_xac_minh": [
+    "dong_co",
+    "xang",
+    "ap_lop",
+    "dau_may.cap"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2017_Mazda_CX-5_%28KF%29_Maxx_2WD_wagon_%282018-11-02%29_02.jpg/960px-2017_Mazda_CX-5_%28KF%29_Maxx_2WD_wagon_%282018-11-02%29_02.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2017_Mazda_CX-5_(KF)_Maxx_2WD_wagon_(2018-11-02)_02.jpg",
+    "ten_file": "2017 Mazda CX-5 (KF) Maxx 2WD wagon (2018-11-02) 02.jpg",
+    "tac_gia": "EurovisionNim",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

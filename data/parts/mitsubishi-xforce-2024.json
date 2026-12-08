@@ -1,0 +1,65 @@
+{
+  "id": "mitsubishi-xforce-2024",
+  "hang": "Mitsubishi",
+  "ten": "Xforce",
+  "doi": "2024–nay",
+  "the_he": "Thế hệ 1 (mã GR1W)",
+  "kieu": "SUV/CUV cỡ B",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "4A91",
+      "dung_tich_cc": 1499,
+      "cong_suat": "105 PS tại 6.000 vòng/phút",
+      "momen": "141 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Xích",
+      "phien_ban": "GLX, Luxury, Ultimate (theo trang hãng VN)"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 42,
+  "lop": [
+    "205/60R17",
+    "225/50R18"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Lốp theo trang hãng VN: GLX 205/60R17; Luxury và Ultimate 225/50R18. Công suất 105 PS và momen 141 Nm theo trang hãng. Động cơ 4A91 dùng chung với Xpander; dây cam là xích theo linh kiện 4A91 (fridayparts), chưa có tài liệu hãng cho Xforce. Chưa tìm thấy triệu hồi Xforce tại VN và chưa có lỗi nào được nhiều chủ xe ghi nhận trong nguồn đã tra cứu.",
+  "nguon": [
+    "https://mitsubishi-motors.com.vn/en/xforce",
+    "https://mitsubishi-motors.com.vn/en/news/officially-premieres-all-new-xforce-n150486.html",
+    "https://www.auto-data.net/en/mitsubishi-xforce-1.5-mivec-105hp-cvt-49098",
+    "https://www.fridayparts.com/7-pieces-timing-chain-kit-mn183891-for-mitsubishi-engine-4a91"
+  ],
+  "chua_xac_minh": [
+    "kieu",
+    "xuat_xu",
+    "dong_co.phun_xang",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/2023_Mitsubishi_Xforce_Ultimate_%28Indonesia%29_front_view_02.jpg/960px-2023_Mitsubishi_Xforce_Ultimate_%28Indonesia%29_front_view_02.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2023_Mitsubishi_Xforce_Ultimate_(Indonesia)_front_view_02.jpg",
+    "ten_file": "2023 Mitsubishi Xforce Ultimate (Indonesia) front view 02.jpg",
+    "tac_gia": "Andra Febrian",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

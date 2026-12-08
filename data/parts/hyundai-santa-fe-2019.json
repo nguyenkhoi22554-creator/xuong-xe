@@ -1,0 +1,64 @@
+{
+  "id": "hyundai-santa-fe-2019",
+  "hang": "Hyundai",
+  "ten": "Santa Fe",
+  "doi": "2019–2020",
+  "the_he": "Thế hệ 3 (nâng cấp 2019)",
+  "kieu": "SUV (phân khúc chưa xác minh)",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "Theta II 2.4 GDi",
+      "dung_tich_cc": null,
+      "cong_suat": "188 mã lực tại 6.000 vòng/phút",
+      "momen": "241 Nm tại 4.000 vòng/phút",
+      "phun_xang": "Phun trực tiếp",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bài VN: nâng cấp 2019 dùng Theta II 2.4 GDi (188 mã lực) và hộp số tự động 6 cấp Shiftronic. Bài nói đời 4 ra mắt 2020 vẫn giữ máy đời trước, không ghi thông số. Có thông báo vr.org.vn 2021 liệt kê VIN 'SANTAFE TM4 2.4 GDI 6AT', chưa đọc được nội dung lỗi nên chưa ghi vào trieu_hoi.",
+  "nguon": [
+    "https://www.danhgiaxe.com/cac-doi-xe-hyundai-santafe-lich-su-hinh-thanh-cac-the-he-tren-the-gioi-va-viet-nam-31151"
+  ],
+  "chua_xac_minh": [
+    "the_he (bài ghi đời 3 và đời 4 cho đợt 2019)",
+    "kieu (phân khúc chưa có nguồn)",
+    "xuat_xu",
+    "dong_co.dung_tich_cc",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh (chưa có lỗi đủ nguồn)",
+    "trieu_hoi (thông báo vr.org.vn 2021 chưa đọc được)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Hyundai_Santa_Fe%2C_GIMS_2018%2C_Le_Grand-Saconnex_%281X7A1737%29.jpg/960px-Hyundai_Santa_Fe%2C_GIMS_2018%2C_Le_Grand-Saconnex_%281X7A1737%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Hyundai_Santa_Fe,_GIMS_2018,_Le_Grand-Saconnex_(1X7A1737).jpg",
+    "ten_file": "Hyundai Santa Fe, GIMS 2018, Le Grand-Saconnex (1X7A1737).jpg",
+    "tac_gia": "Matti Blume",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

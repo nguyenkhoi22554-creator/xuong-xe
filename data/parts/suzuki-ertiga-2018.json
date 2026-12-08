@@ -1,0 +1,67 @@
+{
+  "id": "suzuki-ertiga-2018",
+  "hang": "Suzuki",
+  "ten": "Ertiga",
+  "doi": "2018–2022",
+  "the_he": "Thế hệ 2 (mã NC), bản không hybrid",
+  "kieu": "MPV 7 chỗ",
+  "xuat_xu": "Nhập khẩu Indonesia",
+  "dong_co": [
+    {
+      "ma": "K15B",
+      "dung_tich_cc": 1462,
+      "cong_suat": "103 mã lực (77 kW) tại 6.000 vòng/phút",
+      "momen": "138 Nm tại 4.400 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Xích",
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "4AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 45,
+  "lop": [
+    "185/65R15"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Xe bị hụt hơi khi nhấn ga và có tiếng ồn từ hộp số khi chạy khoảng 45–60 km/h; gần 30 chủ xe phản ánh đến đại lý (2020). Hãng cho là hiện tượng bình thường, một chủ xe kiến nghị lên Cục Đăng kiểm."
+  ],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản không hybrid; bản hybrid xem suzuki-ertiga-2022. Dung tích, công suất, momen, hộp số, bình xăng và lốp theo bài oto.com.vn về Ertiga 2020 (1.5 L, 103 hp/77 kW, 138 Nm, 5MT hoặc 4AT, 45 L, 185/65R15). Thông tin hụt hơi là phản ánh của chủ xe được báo chí ghi lại, chưa có số liệu kỹ thuật độc lập. Dây cam xích K15B theo mã phụ tùng xích của Maruti cho Ertiga 2018–2019. Chưa tìm thấy triệu hồi tại VN cho Ertiga.",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/suzuki-ertiga-2020-co-them-diem-nhan-moi-articleid-7nmsp2w",
+    "https://www.marutisuzuki.com/genuine-parts/chain-timing/12761m58m00",
+    "https://marutisuzuki.com/engage/technology/next-generation-powersystem/k15-series.html",
+    "https://oto.com.vn/thi-truong-o-to/%20suzuki-ertiga-bi-hut-hoi-va-thieu-phu-tung-cuc-dang-kiem-viet-nam-yeu-cau-giai-trinh-articleid-wjjfkrh",
+    "https://oto.com.vn/thi-truong-o-to/suzuki-ertiga-ngung-ban-tai-viet-nam-articleid-slkzouh"
+  ],
+  "chua_xac_minh": [
+    "dong_co.phun_xang",
+    "dong_co.phien_ban",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "trieu_hoi",
+    "benh (mới một nguồn, chưa đủ 2–5 mục)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2016_Suzuki_Ertiga_GL_1.4_ZE81S_%2820191020%29_02.jpg/960px-2016_Suzuki_Ertiga_GL_1.4_ZE81S_%2820191020%29_02.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2016_Suzuki_Ertiga_GL_1.4_ZE81S_(20191020)_02.jpg",
+    "ten_file": "2016 Suzuki Ertiga GL 1.4 ZE81S (20191020) 02.jpg",
+    "tac_gia": "オーバードライブ83",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

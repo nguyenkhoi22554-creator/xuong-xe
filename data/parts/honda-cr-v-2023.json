@@ -1,0 +1,79 @@
+{
+  "id": "honda-cr-v-2023",
+  "hang": "Honda",
+  "ten": "CR-V",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": "Nhập khẩu Thái Lan (e:HEV RS)",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1498,
+      "cong_suat": "188 mã lực tại 6.000 vòng/phút (140 kW)",
+      "momen": "240 Nm tại 1.700–5.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "G, L, L AWD"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 1993,
+      "cong_suat": "Động cơ 146 mã lực (109 kW) tại 6.100 vòng/phút; mô-tơ 181 mã lực (135 kW); kết hợp 204 mã lực (152 kW)",
+      "momen": "Động cơ 183 Nm tại 4.500 vòng/phút; mô-tơ 335 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": true,
+      "dan_dong_cam": null,
+      "phien_ban": "e:HEV RS, e:HEV L"
+    }
+  ],
+  "hop_so": [
+    "CVT",
+    "e-CVT"
+  ],
+  "dan_dong": "Cầu trước / AWD tùy bản",
+  "dau_may": {
+    "cap": "0W-20",
+    "dung_tich": "3,5 L (có thay lọc)"
+  },
+  "xang": "Xăng không chì, pump octane 87 trở lên (sổ tay Honda Mỹ, bản 1.5 L)",
+  "binh_xang_l": 57,
+  "lop": [
+    "235/60R18 (G, L, L AWD, e:HEV RS, e:HEV L)"
+  ],
+  "ap_lop": "2,4 bar trước / 2,2 bar sau (lốp 235/60R18, sổ tay Honda Mỹ bản 1.5 L)",
+  "benh": [
+    "Thước lái thiếu mỡ bôi trơn trục vít, gây dính, rít và rung khi đánh lái (đã triệu hồi, xem trieu_hoi).",
+    "Bơm nhiên liệu cao áp của e:HEV RS có thể nứt, rò rỉ xăng (đã triệu hồi, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "11/2024: hơn 11.000 xe gồm 5.910 CR-V G/L/L AWD, 1.194 CR-V e:HEV RS, cùng Civic và Civic Type R; lỗi thước lái, sửa miễn phí, Cục Đăng kiểm đã phê duyệt (Tuổi Trẻ, 08/11/2024).",
+    "11/2024: gần 3.000 xe CR-V e:HEV RS sản xuất tại Thái Lan (24/08/2023–11/09/2024), bơm nhiên liệu cao áp có thể nứt; kiểm tra và thay tại đại lý (VietNamNet, 19/11/2024)."
+  ],
+  "ghi_chu": "Động cơ, công suất, mô-men, lốp và bình xăng theo trang Honda Việt Nam (chi-tiet/17). Dầu 0W-20 3,5 L, octane 87 và áp suất lốp lấy từ sổ tay Honda Mỹ bản 1.5 L; chưa áp dụng cho e:HEV (động cơ 2.0 L) và chưa có sổ tay Việt Nam. Trang Honda Việt Nam không ghi mã động cơ, kiểu phun hay dẫn động cam nên để trống. Đời 5 và đời 6 chưa tách rõ trên nguồn chính thức.",
+  "nguon": [
+    "https://www.honda.com.vn/o-to/chi-tiet/17",
+    "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3A02424IOM/enu/details/131240047-16992.html",
+    "https://tuoitre.vn/honda-viet-nam-trieu-hoi-hon-11-000-xe-crv-civic-loi-thuoc-lai-20241108135011041.htm",
+    "https://vietnamnet.vn/en/honda-vietnam-recalls-cr-v-hybrid-twice-in-one-month-for-safety-issues-2343503.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "dong_co.ma",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "xuat_xu (bản 1.5T)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2005_Honda_CR-V_%28RD7_MY05%29_Sport_wagon_%282009-06-06%29.jpg/960px-2005_Honda_CR-V_%28RD7_MY05%29_Sport_wagon_%282009-06-06%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2005_Honda_CR-V_(RD7_MY05)_Sport_wagon_(2009-06-06).jpg",
+    "ten_file": "2005 Honda CR-V (RD7 MY05) Sport wagon (2009-06-06).jpg",
+    "tac_gia": "OSX",
+    "giay_phep": "Public domain"
+  }
+}

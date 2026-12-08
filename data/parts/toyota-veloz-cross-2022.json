@@ -1,0 +1,57 @@
+{
+  "id": "toyota-veloz-cross-2022",
+  "hang": "Toyota",
+  "ten": "Veloz Cross",
+  "doi": "2022–nay",
+  "the_he": null,
+  "kieu": "MPV 7 chỗ",
+  "xuat_xu": "Nhập khẩu Indonesia (đợt ra mắt 2022)",
+  "dong_co": [
+    {
+      "ma": "2NR-VE",
+      "dung_tich_cc": 1496,
+      "cong_suat": "105 mã lực tại 6.000 vòng/phút",
+      "momen": "138 Nm tại 4.200 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "CVT, CVT Top"
+    }
+  ],
+  "hop_so": [
+    "CVT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Ra mắt VN tháng 3/2022 (nhập nguyên chiếc từ Indonesia, bản CVT và CVT Top). Trang Toyota VN ghi 1.5 L, động cơ 2NR-VE, 105 mã lực, CVT, 7 chỗ và giá 660 triệu (bản CVT Top). Bài Lâm Đồng (10/2026) ghi giá CVT 638 triệu, CVT Top 660 triệu, kích thước 4475 x 1750 x 1700 mm, chiều dài cơ sở 2750 mm. Momen 138 Nm lấy từ bài báo này (cùng động cơ với Avanza Premio). Bình xăng và lốp chưa có nguồn xác nhận.",
+  "nguon": [
+    "https://toyota.com.vn/veloz-cross",
+    "https://baolamdong.vn/toyota-veloz-cross-cvt-va-cvt-top-danh-gia-chi-tiet-thong-so-tien-nghi-va-gia-lan-banh-469104.html",
+    "https://baodautu.vn/toyota-viet-nam-tung-bo-doi-veloz-cross-va-avanza-premio-nhap-khau-tu-indonesia-d162632.html"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "xuat_xu (lắp ráp trong nước)",
+    "dong_co[0].phun_xang",
+    "dong_co[0].dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

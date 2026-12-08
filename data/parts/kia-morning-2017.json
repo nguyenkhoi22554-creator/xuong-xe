@@ -1,0 +1,91 @@
+{
+  "id": "kia-morning-2017",
+  "hang": "Kia",
+  "ten": "Morning",
+  "doi": "2017–nay",
+  "the_he": null,
+  "kieu": "Hatchback hạng A",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": "86 mã lực",
+      "momen": "120 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.25 AT"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "X-Line AT"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 1198,
+      "cong_suat": "83 mã lực",
+      "momen": "122 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "MT (ZigWheels, ghi 3 xi-lanh; chưa đối chiếu)"
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Các nguồn không thống nhất về động cơ: một nguồn ghi bản 1.25 AT 86 mã lực/120 Nm, một nguồn ghi bản X-Line 1248 cc 83 mã lực/122 Nm, ZigWheels ghi bản MT 1198 cc 3 xi-lanh 83 mã lực/122 Nm; số chưa thống nhất để trống. Tìm kiếm không thấy triệu hồi hoặc lỗi thường gặp; chưa đối chiếu được với brochure hãng hoặc Cục Đăng kiểm. Giá đầu 2026 còn bán (báo giá 6/2026).",
+  "nguon": [
+    "https://www.zigwheels.vn/new-cars/kia/morning/specifications?amp=1",
+    "https://www.auto-data.net/en/kia-morning-ii-facelift-2015-1.2-86hp-57611",
+    "https://www.carwhere.com/marques/kia/morning",
+    "https://australiancar.reviews/?p=54627",
+    "https://oto.com.vn/bang-gia-xe-o-to-kia-morning-moi-nhat"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.dung_tich_cc (bản 1.25 AT và X-Line)",
+    "dong_co.cong_suat (bản X-Line)",
+    "dong_co.momen (bản X-Line)",
+    "dong_co.dan_dong_cam",
+    "dong_co.phun_xang",
+    "hop_so",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "ap_lop",
+    "lop",
+    "benh",
+    "trieu_hoi",
+    "doi (năm bắt đầu bán JA tại VN)"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/20200729_Kia_Morning_Front_Side_%28cropped%29.png/960px-20200729_Kia_Morning_Front_Side_%28cropped%29.png",
+    "trang": "https://commons.wikimedia.org/wiki/File:20200729_Kia_Morning_Front_Side_(cropped).png",
+    "ten_file": "20200729 Kia Morning Front Side (cropped).png",
+    "tac_gia": "Ki hoon",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

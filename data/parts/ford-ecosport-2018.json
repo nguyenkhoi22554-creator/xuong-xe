@@ -1,0 +1,81 @@
+{
+  "id": "ford-ecosport-2018",
+  "hang": "Ford",
+  "ten": "EcoSport",
+  "doi": "2018–2021",
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1498,
+      "cong_suat": "120 mã lực tại 6.300 vòng/phút",
+      "momen": "151 Nm tại 4.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Ambiente 1.5 MT, Ambiente 1.5 AT, Trend 1.5 AT, Titanium 1.5 AT"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 998,
+      "cong_suat": "125 mã lực tại 6.300 vòng/phút",
+      "momen": "170 Nm tại 4.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Titanium 1.0 AT EcoBoost"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 52,
+  "lop": [
+    "205/60R16",
+    "205/50R17"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Dây điện bảng táp-lô có thể cọ vào giá đỡ túi khí hành khách phía trước, gây chạm mạch và đèn cảnh báo tự bật (đã triệu hồi 315 xe đời 2020).",
+    "Ghế trước: mối hàn không đạt chuẩn làm ghế kêu, hỏng dần và giảm khả năng bảo vệ khi va chạm (đã triệu hồi 198 xe sản xuất 09/2018)."
+  ],
+  "trieu_hoi": [
+    "2019–2022 (chương trình 13/05/2019–13/05/2022): 198 xe lắp ráp trong nước, sản xuất 12–24/09/2018, ghế trước; thay ghế miễn phí tại đại lý, khoảng 3 giờ/xe.",
+    "2021 (bài báo 24/09/2021): 315 xe đời 2020 sản xuất 26/02–06/11/2020, bó dây tín hiệu bảng táp-lô cọ vào giá túi khí hành khách; bọc bảo vệ miễn phí khoảng 30 phút/xe tại đại lý, được Cục Đăng kiểm chấp thuận.",
+    "06/2021: triệu hồi liên quan khoảng cách ống dầu phanh (số lượng và chi tiết chưa xác minh; nêu trong bài báo 24/09/2021)."
+  ],
+  "ghi_chu": "Hộp số 6 cấp thủy lực (SelectShift) thay cho PowerShift của đời trước. Công suất bản 1.5 khác nhau giữa nguồn: 120 hp tại 6.300 vòng/phút (oto.com.vn, đời 2020 cùng thế hệ), 122 PS (Doanh Nhân Plus). Đai cam 1.0 EcoBoost được một nguồn Mỹ mô tả là curoa ướt ngâm trong dầu máy, chu kỳ 150.000 dặm hoặc 10 năm; chưa xác minh cho Việt Nam.",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/xe-ford-ecosport-2020-tai-viet-nam-articleid-ffoa0ii",
+    "https://doanhnhanplus.vn/ford-ecosport-2018-co-gia-ban-tu-545-trieu-dong-307799.html",
+    "https://oto.com.vn/thi-truong-o-to/ford-va-vinfast-nhau-trieu-hoi-xe-tai-viet-nam-articleid-sdsik6e",
+    "https://oto.com.vn/thi-truong-o-to/ford-ecoSport-dinh-lenh-trieu-hoi-hon-300-xe-tai-viet-nam-bi-lien-doi-articleid-q96zje8",
+    "https://carscounsel.com/ford-ecosport-timing-belt-or-chain/"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "kieu",
+    "doi",
+    "dong_co.ma",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

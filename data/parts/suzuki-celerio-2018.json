@@ -1,0 +1,64 @@
+{
+  "id": "suzuki-celerio-2018",
+  "hang": "Suzuki",
+  "ten": "Celerio",
+  "doi": "2018–chưa rõ",
+  "the_he": null,
+  "kieu": "Hatchback hạng A",
+  "xuat_xu": "Nhập khẩu Thái Lan",
+  "dong_co": [
+    {
+      "ma": "K10B",
+      "dung_tich_cc": 998,
+      "cong_suat": "67 mã lực (VnExpress; không ghi vòng tua)",
+      "momen": "90 Nm (VnExpress; không ghi vòng tua)",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.0 CVT, 1.0 MT"
+    }
+  ],
+  "hop_so": [
+    "CVT",
+    "5MT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 35,
+  "lop": [
+    "165/65R14"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "VnExpress: động cơ 1.0 L phun xăng đa điểm, 67 mã lực, 90 Nm (không ghi vòng tua); bản 1.0 CVT giá đề xuất 359 triệu, nhập khẩu từ Thái Lan; bản số sàn khi đó chưa bán. Oto.com.vn (VMS 2019): 1.0 CVT 359 triệu và 1.0 MT 329 triệu. Năm ngừng bán chưa rõ. Mã K10B, 998 cc, cầu trước, bình xăng 35 L và lốp 165/65R14 lấy từ review Philkotse (Philippines, 2018, cùng mẫu); chưa có nguồn VN riêng cho các số này.",
+  "nguon": [
+    "https://vnexpress.net/suzuki-celerio-gia-359-trieu-thach-thuc-hyundai-i10-tai-viet-nam-3695823.html",
+    "https://oto.com.vn/thi-truong-o-to/vms-2019-suzuki-gay-bat-ngo-khi-gioi-thieu-4-mau-xe-nhap-tre-trung-ca-tinh-articleid-oetj735",
+    "https://philkotse.com/car-review/suzuki-celerio-2018-philippines-rv45"
+  ],
+  "chua_xac_minh": [
+    "doi (năm kết thúc)",
+    "the_he",
+    "dong_co.tang_ap",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2017_Suzuki_Celerio_SZ2_1.0.jpg/960px-2017_Suzuki_Celerio_SZ2_1.0.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2017_Suzuki_Celerio_SZ2_1.0.jpg",
+    "ten_file": "2017 Suzuki Celerio SZ2 1.0.jpg",
+    "tac_gia": "Vauxford",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

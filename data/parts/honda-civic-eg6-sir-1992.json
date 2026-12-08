@@ -1,0 +1,72 @@
+{
+  "id": "honda-civic-eg6-sir-1992",
+  "nhom": "jdm",
+  "hang": "Honda",
+  "ten": "Civic SiR",
+  "doi": "1991–1995",
+  "the_he": "EG (E-EG6)",
+  "kieu": "Hatchback 3 cửa (cỡ nhỏ, dài 4.070 mm)",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "B16A",
+      "dung_tich_cc": 1595,
+      "cong_suat": "170 PS (net) tại 7.800 vòng/phút",
+      "momen": "16,0 kgm (net) tại 7.300 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "SiR (5MT)"
+    },
+    {
+      "ma": "B16A",
+      "dung_tich_cc": 1595,
+      "cong_suat": "155 PS (net) tại 7.300 vòng/phút",
+      "momen": "15,6 kgm (net) tại 6.500 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "SiR・II (4AT)"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "4AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng không chì cao cấp (無鉛プレミアムガソリン, theo catalogue Honda; chưa có chỉ số RON)",
+  "binh_xang_l": 45,
+  "lop": [
+    "195/55R15 83V"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Bơm xăng điện lỗi: chi tiết nhựa đúc trong motor bơm bị lỗi, chổi than mòn dần làm bơm ngừng, động cơ có thể chết máy (đã triệu hồi, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "1998: Honda thu hồi E-EG6 (đơn 517, 26/05/1998; 29.558 xe sản xuất 22/07/1991–10/01/1994), thay bơm nhiên liệu điện tử miễn phí."
+  ],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Catalogue Honda 1991.09 ghi SiR 170 PS; catalogue 1992.07 ghi SiR・II tự động 155 PS. Danh sách ghi 1992, Honda ra mắt 9/1991.",
+  "nguon": [
+    "https://www.honda.co.jp/factbook/auto/CIVIC/19910910/cv91-028.html",
+    "https://www.honda.co.jp/factbook/auto/CIVIC/19920700/cv20-044.html",
+    "https://www.honda.co.jp/recall/auto/info/980526_517.html",
+    "https://ja.wikipedia.org/wiki/ホンダ・シビック"
+  ],
+  "chua_xac_minh": [
+    "doi (năm kết thúc 1995 chưa có nguồn trực tiếp; danh sách ghi 1992)",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "ap_lop",
+    "xang",
+    "benh"
+  ],
+  "anh": null
+}

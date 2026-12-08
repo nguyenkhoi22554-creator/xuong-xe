@@ -1,0 +1,92 @@
+{
+  "id": "mitsubishi-lancer-evo-iv-vi-1996",
+  "nhom": "jdm",
+  "hang": "Mitsubishi",
+  "ten": "Lancer Evolution IV–VI",
+  "doi": "1996–2001",
+  "the_he": "CN9A (Evo IV); CP9A (Evo V–VI)",
+  "kieu": "Sedan 4 cửa hiệu năng cao",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "4G63T",
+      "dung_tich_cc": 1997,
+      "cong_suat": "280 PS",
+      "momen": "36 kg·m tại 3.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "RS, GSR (Evo IV, 1996–1997)"
+    },
+    {
+      "ma": "4G63T",
+      "dung_tich_cc": 1997,
+      "cong_suat": "280 PS",
+      "momen": "38 kg·m tại 3.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "RS, GSR (Evo V 1998; Evo VI 1999)"
+    },
+    {
+      "ma": "4G63T",
+      "dung_tich_cc": 1997,
+      "cong_suat": "280 PS",
+      "momen": "38 kg·m tại 2.750 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "GSR Tommi Mäkinen Edition (2000–2001)"
+    }
+  ],
+  "hop_so": [
+    "5MT"
+  ],
+  "dan_dong": "4 bánh toàn thời gian",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng cao cấp (ハイオク)",
+  "binh_xang_l": 50,
+  "lop": [
+    "205/60R15 (RS)",
+    "205/50R16 (GSR Evo IV)",
+    "225/45ZR17 (GSR Evo V–VI, TME)"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Ống xả điều hòa bị đẩy sát chắn nhiệt cổ xả khi tháo lắp, ống cao su bị cháy thủng và rò gas điều hòa (khe hở phải đạt từ 25 mm trở lên).",
+    "Tụ lọc nhiễu (ノイズコンデンサー) lắp sai hoặc lệch có thể chạm dây ga, làm hỏng cách điện và có nguy cơ chập cháy dây ga khi tháo lắp nắp cò mổ hoặc che đai cam.",
+    "Máy tính AYC trên Evo IV–V lỗi khiến ly hợp dẫn động bánh sau có thể làm việc liên tục, nguy cơ hỏng vi sai sau (đã triệu hồi, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2000 (đơn số 660, khai báo 22/08/2000): thay máy tính điều khiển AYC trên Evo IV (CN9A, sản xuất 12/1996–01/1997) và Evo V (CP9A, sản xuất 01–07/1998)."
+  ],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Công suất, mô-men, lốp và bình xăng lấy từ catalogue Nhật đăng lại trên Carsensor (trang hãng không truy cập được). Catalogue ghi mã 4G63 không có hậu tố T. Thế hệ bán đến 01/2001 (bản TME), khác mốc 2000 trong danh sách.",
+  "nguon": [
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F002/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F002/M001G001/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F002/M001G002/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F002/M002G001/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F002/M002G002/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F002/M003G001/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F002/M003G002/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F002/M004G001/",
+    "https://recall.mitsubishi-motors.co.jp/Recall/displayselect.do?orderno=10660",
+    "https://www.mitsubishi-motors.co.jp/support/recall/others/tenken/detail_011.html",
+    "https://www.mitsubishi-motors.co.jp/support/recall/others/tenken/detail_017.html"
+  ],
+  "chua_xac_minh": [
+    "dong_co.phun_xang",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "ap_lop",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

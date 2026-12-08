@@ -1,0 +1,58 @@
+{
+  "id": "nissan-sunny-2019",
+  "hang": "Nissan",
+  "ten": "Sunny",
+  "doi": null,
+  "the_he": null,
+  "kieu": "Sedan hạng B",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "HR15",
+      "dung_tich_cc": 1498,
+      "cong_suat": "98 mã lực tại 6.000 vòng/phút",
+      "momen": "134 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "XL, XT, XT-Q, XV, XV-Q"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "4AT"
+  ],
+  "dan_dong": "2WD (theo bảng oto.com.vn)",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 41,
+  "lop": [
+    "185/65R15"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Số liệu động cơ (mã HR15, 1.498 cc, 98 mã lực tại 6.000 vòng, 134 Nm tại 4.000 vòng), hộp số 5MT và 4AT, bình xăng 41 L và lốp 185/65R15 lấy từ bảng thông số Sunny 2019 của oto.com.vn. Bảng gộp các bản XL, XT, XT-Q, XV, XV-Q; bảng giá cùng trang ghi XL là 1.5 MT, bốn bản còn lại là 1.5 AT. Chưa kiểm tra thông số 2015–2018. Chưa có nguồn đã kiểm chứng về xuất xứ, năm bán và triệu hồi.",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/xe-nissan-sunny-2019-tai-viet-nam-articleid-df66qea"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "xuat_xu",
+    "dong_co.tang_ap",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

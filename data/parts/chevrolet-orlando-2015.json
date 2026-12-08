@@ -1,0 +1,65 @@
+{
+  "id": "chevrolet-orlando-2015",
+  "hang": "Chevrolet",
+  "ten": "Orlando",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1796,
+      "cong_suat": "140 mã lực tại 6.200 vòng/phút",
+      "momen": "176 Nm tại 3.800 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Túi khí ghế lái (Takata) có thể bị ẩm xâm nhập, nứt khi túi khí bung; xe chế tạo 2014–2018 đã được triệu hồi năm 2020 (xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2020 (bài báo 02/06/2020; bản tin Bộ Công Thương được đưa tin 13/06/2020; thời hạn đến 20/05/2022): túi khí Takata, cụm bơm khí ghế lái, do ẩm xâm nhập. Orlando 1.792 xe, sản xuất 2014–2018, trong tổng 12.456 xe Chevrolet (Cruze 10.250, Orlando 1.792, Trax 414). Bản tin ghi tổng 14.456 nhưng ba dòng cộng được 12.456. Kiểm tra và thay miễn phí tại đại lý ủy quyền; thời gian ghi 10 phút (bài báo) hoặc 20 phút (bản tin).",
+    "2019 (VinFast công bố 31/05/2019, Cục Đăng kiểm đã chấp thuận): túi khí Takata phía người lái, chung cho 7.584 xe Cruze và Orlando (không tách số). Orlando sản xuất 10/2010–12/2013 theo Tuổi Trẻ (một bài tổng hợp khác ghi 10/2011). Miễn phí, khoảng 30 phút/xe. Khung sản xuất này nằm ngoài đời 2015–2018 của file, chỉ để tra cứu."
+  ],
+  "ghi_chu": "Động cơ 1.8 16V MFI và hộp số 6AT Gen II theo Tiền Phong (140 hp, 176 Nm); VnExpress và Thanh Niên ghi 141 hp. Dung tích 1.796 cc theo Zestech. Một bảng thông số ghi thêm bản số sàn 5 cấp, chưa xác minh. Dầu, lốp, dẫn động và mốc bán hàng chưa có nguồn.",
+  "nguon": [
+    "https://tuoitre.vn/trieu-hoi-gan-8-000-xe-chevrolet-do-loi-tui-khi-20190531135617035.htm",
+    "https://tapchicongthuong.vn/bo-cong-thuong-thong-tin-ve-viec-thu-hoi-gan-14-500-xe-cruze--orlando-va-trax-tren-thi-truong-72516.htm",
+    "https://tienphong.vn/chevrolet-orlando-2015-bat-ngo-ra-mat-thach-thuc-doi-thu-post774269.tpo",
+    "https://zestech.vn/tin-tuc/danh-gia-xe/chevrolet-orlando.html"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "the_he",
+    "kieu",
+    "xuat_xu",
+    "dong_co.ma",
+    "dong_co.dan_dong_cam",
+    "dong_co.phien_ban",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop"
+  ],
+  "anh": null
+}

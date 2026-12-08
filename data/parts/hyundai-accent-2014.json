@@ -1,0 +1,78 @@
+{
+  "id": "hyundai-accent-2014",
+  "hang": "Hyundai",
+  "ten": "Accent",
+  "doi": "2014–2018",
+  "the_he": "Thế hệ 4 (đời thứ 4)",
+  "kieu": "Sedan hạng B",
+  "xuat_xu": "Nhập khẩu",
+  "dong_co": [
+    {
+      "ma": "Kappa 1.4 CVVT",
+      "dung_tich_cc": null,
+      "cong_suat": "99 mã lực",
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.4 MT"
+    },
+    {
+      "ma": "Gamma 1.4 CVVT",
+      "dung_tich_cc": null,
+      "cong_suat": "107 mã lực",
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.4 AT"
+    }
+  ],
+  "hop_so": [
+    "6MT",
+    "4AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Đời 4 bán từ 2011 (bài ghi 2011–2018, nhập khẩu trực tiếp); file này chỉ ghi cấu hình từ 5/2014. Từ 5/2014 bản MT dùng Kappa 1.4 CVVT 99 mã lực, bản AT giữ Gamma 1.4 CVVT 107 mã lực. Bài chỉ ghi 138 Nm cho bản Gamma đầu tiên.",
+  "nguon": [
+    "https://www.danhgiaxe.com/cac-doi-xe-hyundai-accent-lich-su-hinh-thanh-cac-the-he-tren-the-gioi-va-viet-nam-31144"
+  ],
+  "chua_xac_minh": [
+    "doi (cấu hình 2014–2018; đời bán từ 2011)",
+    "kieu (thân xe và phân khúc chưa ghi trong bài)",
+    "xuat_xu (sau 2014 chưa rõ)",
+    "dong_co.ma (chỉ có tên họ động cơ)",
+    "dong_co.dung_tich_cc",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Hyundai_Accent_MC_sedan_facelift_02_China_2014-04-16.jpg/960px-Hyundai_Accent_MC_sedan_facelift_02_China_2014-04-16.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Hyundai_Accent_MC_sedan_facelift_02_China_2014-04-16.jpg",
+    "ten_file": "Hyundai Accent MC sedan facelift 02 China 2014-04-16.jpg",
+    "tac_gia": "Navigator84",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

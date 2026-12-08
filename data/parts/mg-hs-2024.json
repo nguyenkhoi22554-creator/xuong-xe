@@ -1,0 +1,65 @@
+{
+  "id": "mg-hs-2024",
+  "hang": "MG",
+  "ten": "HS",
+  "doi": "2024–2026",
+  "the_he": "Thế hệ 1 (mã AS23, nâng cấp)",
+  "kieu": "SUV/CUV cỡ C",
+  "xuat_xu": "Nhập khẩu Thái Lan",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": "160 mã lực tại 5.600 vòng/phút",
+      "momen": "250 Nm tại 1.700–4.400 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.5 DEL, 1.5 LUX (1.5T, cầu trước)"
+    }
+  ],
+  "hop_so": [
+    "7DCT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 55,
+  "lop": [
+    "235/50R18"
+  ],
+  "ap_lop": null,
+  "benh": null,
+  "trieu_hoi": null,
+  "ghi_chu": "Công suất/mô-men chưa thống nhất giữa nguồn: zigwheels (trang bản DEL) và doanhnhanplus (bản 1.5T Trophy 2022) ghi 160 mã lực/250 Nm; VnFinance (1/2024) ghi 168 mã lực/275 Nm, cùng số với MG RX5. Đã dùng số của zigwheels nhưng đánh dấu chưa xác minh. Dung tích: zigwheels ghi 1499 cc, khác 1490 cc, nên để trống. Mã động cơ chưa xác định.",
+  "nguon": [
+    "https://vietnamfinance.vn/mg-hs-2024-tro-lai-viet-nam-sau-2-nam-vang-bong-gia-tu-699-trieu-dong-d106474.html",
+    "https://www.zigwheels.vn/en/new-cars/mg/hs/specifications",
+    "https://doanhnhanplus.vn/mg-viet-nam-ra-mat-phien-ban-mg-hs-1-5t-trophy-gia-tu-888-trieu-dong-530595.html"
+  ],
+  "chua_xac_minh": [
+    "dong_co.ma",
+    "dong_co.dung_tich_cc",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "xang",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/MG_HS_1.5T_DLX_2023.jpg/960px-MG_HS_1.5T_DLX_2023.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:MG_HS_1.5T_DLX_2023.jpg",
+    "ten_file": "MG HS 1.5T DLX 2023.jpg",
+    "tac_gia": "RL GNZLZ",
+    "giay_phep": "CC BY-SA 2.0"
+  }
+}

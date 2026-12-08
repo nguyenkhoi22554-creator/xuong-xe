@@ -1,0 +1,67 @@
+{
+  "id": "honda-jazz-gk-2015",
+  "hang": "Honda",
+  "ten": "Jazz",
+  "doi": null,
+  "the_he": null,
+  "kieu": null,
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Bơm nhiên liệu có thể nứt hoặc cong cánh bơm khi dùng, khiến xe khó nổ hoặc chết máy (mô tả của đợt triệu hồi 2021, chưa xác nhận riêng cho Jazz)."
+  ],
+  "trieu_hoi": [
+    "05/2021: 630 xe Jazz đời 2019 bị lỗi bơm nhiên liệu (VnExpress, 02/05/2021); bài gộp sáu mẫu xe thành một đợt triệu hồi và không nêu riêng lỗi của Jazz."
+  ],
+  "ghi_chu": "Jazz thế hệ 3 được oto.com.vn ghi là có mặt tại Việt Nam từ tháng 3/2018, nhưng Honda Việt Nam không còn Jazz trong danh mục thông số hiện tại nên thông số kỹ thuật để trống. Bài VietnamFinance (14/12/2020) cho rằng Jazz đã bị khai tử, không nêu năm cuối và không có xác nhận của Honda. Mục triệu hồi 2021 không nêu lỗi riêng cho Jazz.",
+  "nguon": [
+    "https://oto.com.vn/thong-so-ky-thuat/xe-honda-jazz-2019-tai-viet-nam-articleid-wkbuv5q",
+    "https://e.vnexpress.net/news/business/companies/honda-vietnam-to-recall-cars-over-fuel-pump-issue-4271769.html",
+    "https://vietnamfinance.vn/doanh-so-bet-bat-honda-hr-v-se-noi-got-jazz-bi-khai-tu-d58991.html"
+  ],
+  "chua_xac_minh": [
+    "the_he",
+    "doi",
+    "kieu",
+    "xuat_xu",
+    "dong_co",
+    "hop_so",
+    "dan_dong",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2004-2006_Honda_Jazz_ph.JPG/960px-2004-2006_Honda_Jazz_ph.JPG",
+    "trang": "https://commons.wikimedia.org/wiki/File:2004-2006_Honda_Jazz_ph.JPG",
+    "ten_file": "2004-2006 Honda Jazz ph.JPG",
+    "tac_gia": "Mike384",
+    "giay_phep": "CC BY 3.0"
+  }
+}

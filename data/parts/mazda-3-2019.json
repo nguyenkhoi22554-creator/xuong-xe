@@ -1,0 +1,75 @@
+{
+  "id": "mazda-3-2019",
+  "hang": "Mazda",
+  "ten": "Mazda3",
+  "doi": "2019–nay",
+  "the_he": "BP (thế hệ 4)",
+  "kieu": "Sedan hạng C (có Hatchback)",
+  "xuat_xu": "Lắp ráp trong nước",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1496,
+      "cong_suat": "110 mã lực tại 6.000 vòng/phút",
+      "momen": "146 Nm tại 3.500 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.5 Deluxe (Tuỳ chọn), 1.5 Luxury, 1.5 Premium, 1.5 Deluxe"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 1998,
+      "cong_suat": "153 mã lực tại 6.000 vòng/phút",
+      "momen": "200 Nm tại 4.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "2.0 AT Signature Luxury, 2.0 AT Signature Premium"
+    }
+  ],
+  "hop_so": [
+    "6AT"
+  ],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": "1.5 và 2.0: 4,2 L có thay lọc (sổ tay Mazda bản toàn cầu 2019)"
+  },
+  "xang": null,
+  "binh_xang_l": 51,
+  "lop": [
+    "205/60R16",
+    "215/45R18"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản sedan và hatchback dùng chung thế hệ BP. Thông số 1.5 theo trang hãng mazdamotors.vn: 110 mã lực tại 6.000 vòng/phút, 146 Nm tại 3.500 vòng/phút, bình 51 L, lốp 205/60R16. Lệch nguồn: zigwheels (bản 2026) ghi 112 mã lực và 144 Nm; dùng số của hãng. Trang hãng không ghi kiểu phun; zigwheels ghi MPFI nên để null. Bản 2.0 (Signature) có tên trên zigwheels nhưng không có thông số; trang hãng không liệt kê; chưa xác nhận còn bán tại VN. Sổ tay 2019 ghi cấp nhớt bằng hình, chưa đọc được. Chưa có nguồn đủ tin cậy cho lỗi thường gặp của BP. Bản 2.0 (153 mã lực tại 6.000 vòng/phút, 200 Nm tại 4.000 vòng/phút) và lốp 215/45R18 theo oto.com.vn; hộp số 6AT cho cả hai động cơ theo cùng nguồn.",
+  "nguon": [
+    "https://mazdamotors.vn/vehicles/mazda3/grades/",
+    "https://zigwheels.vn/new-cars/mazda/3-sedan/specifications",
+    "https://owners-manual.mazda.com/gen/en/mazda3/mazda3_8hc8ee19b/contents/10020104.html",
+    "https://owners-manual.mazda.com/gen/en/mazda3/mazda3_8hc8ee19b/contents/07030402.html",
+    "https://mazdamotors.vn/media/jqydl10m/all-new-mazda3-12-2019.pdf",
+    "https://oto.com.vn/thong-so-ky-thuat/mazda-3-2019-tai-viet-nam-sedan-hatchback-moi-nhat-articleid-r07woid"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "dong_co",
+    "dau_may.cap",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2021_Mazda_Mazda3_SE-L_Luxury_-_2.0_MHEV_%28185PS%29_petrol_manual_-_04-05-2026%2C_rear_right.jpg/960px-2021_Mazda_Mazda3_SE-L_Luxury_-_2.0_MHEV_%28185PS%29_petrol_manual_-_04-05-2026%2C_rear_right.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2021_Mazda_Mazda3_SE-L_Luxury_-_2.0_MHEV_(185PS)_petrol_manual_-_04-05-2026,_rear_right.jpg",
+    "ten_file": "2021 Mazda Mazda3 SE-L Luxury - 2.0 MHEV (185PS) petrol manual - 04-05-2026, rear right.jpg",
+    "tac_gia": "DieselFordMondeo",
+    "giay_phep": "CC BY 4.0"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "kia-morning-2015",
+  "hang": "Kia",
+  "ten": "Morning",
+  "doi": "2015–2017",
+  "the_he": "TA",
+  "kieu": "Hatchback hạng A",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "G4LA",
+      "dung_tich_cc": 1248,
+      "cong_suat": "86 mã lực",
+      "momen": "120 Nm",
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "Si 1.25 (MT và AT)"
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Bản Si 1.25 bắt đầu bán tại VN giữa 2015–2016 (báo Nghệ An, giá từ 388 triệu). Tìm kiếm không thấy triệu hồi hoặc lỗi thường gặp; chưa đối chiếu được Cục Đăng kiểm (vr.org.vn không truy cập được).",
+  "nguon": [
+    "https://baonghean.vn/en/bat-dau-ban-kia-morning-si-2016-gia-tu-388-trieu-dong-10077181.html",
+    "https://www.auto-data.net/en/kia-morning-ii-facelift-2015-1.2-86hp-57611",
+    "https://www.carwhere.com/marques/kia/morning",
+    "https://australiancar.reviews/?p=54627"
+  ],
+  "chua_xac_minh": [
+    "xuat_xu",
+    "dan_dong",
+    "dan_dong_cam",
+    "phun_xang",
+    "hop_so",
+    "dau_may",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi",
+    "doi (năm bắt đầu bán TA tại VN)"
+  ],
+  "anh": null
+}

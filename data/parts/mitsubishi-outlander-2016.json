@@ -1,0 +1,81 @@
+{
+  "id": "mitsubishi-outlander-2016",
+  "hang": "Mitsubishi",
+  "ten": "Outlander",
+  "doi": "2016–2021",
+  "the_he": "Thế hệ 3 (GF/GG)",
+  "kieu": "SUV/CUV cỡ C, 5 chỗ",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "4B11",
+      "dung_tich_cc": 1998,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Xích",
+      "phien_ban": null
+    },
+    {
+      "ma": "4B12",
+      "dung_tich_cc": null,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Xích",
+      "phien_ban": null
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [
+    "Bơm xăng đặt trong bình có thể ngừng quay (cánh quạt nhựa phồng), xe không nổ máy hoặc tắt máy giữa đường; đã triệu hồi xe lắp ráp sản xuất 15/1/2018–21/7/2019 (xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2021 (18/01/2021): thay bơm nhiên liệu cải tiến miễn phí, 5.370 xe Outlander 2.0 CVT và 2.4 CVT sản xuất 15/1/2018–21/7/2019 (cùng đợt có 3.696 xe Xpander)."
+  ],
+  "ghi_chu": "Dây cam xích theo AutoPadre cho 2.0 L, và theo Carsguide cho 4B12. Không tìm thấy bản PHEV trong dữ liệu tra cứu nên không đưa vào. Có một tiêu đề báo nói gần 900 xe Outlander bị triệu hồi do lỗi phanh phía sau, nhưng không đọc được nội dung hay ngày nên chưa đưa vào trieu_hoi. Công suất, momen, bình xăng, hộp số và dẫn động chưa có nguồn đáng tin, nên để trống.",
+  "nguon": [
+    "https://www.autopadre.com/belt-or-chain/mitsubishi-outlander",
+    "https://carsguide.com.au/car-advice/q-and-a/do-i-have-a-timing-belt-or-chain-in-my-mitsubishi-77709",
+    "https://baoquocte.vn/mitsubishi-viet-nam-trieu-hoi-hon-9000-xe-mitsubishi-xpander-va-outlander-vi-loi-bom-xang-134260.html"
+  ],
+  "chua_xac_minh": [
+    "kieu",
+    "xuat_xu",
+    "dong_co.phun_xang",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phien_ban",
+    "dong_co.dung_tich",
+    "hop_so",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Mitsubishi_Outlander_2016.jpg/960px-Mitsubishi_Outlander_2016.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Outlander_2016.jpg",
+    "ten_file": "Mitsubishi Outlander 2016.jpg",
+    "tac_gia": "Bull-Doser",
+    "giay_phep": "Public domain"
+  }
+}

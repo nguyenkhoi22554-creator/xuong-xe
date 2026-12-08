@@ -1,0 +1,78 @@
+{
+  "id": "mitsubishi-lancer-evo-ix-2005",
+  "nhom": "jdm",
+  "hang": "Mitsubishi",
+  "ten": "Lancer Evolution IX",
+  "doi": "2005–2006",
+  "the_he": "CT9A (GH-CT9A)",
+  "kieu": "Sedan 4 cửa hiệu năng cao",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "4G63T",
+      "dung_tich_cc": 1997,
+      "cong_suat": "280 PS",
+      "momen": "40,8 kg·m tại 3.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "GSR (2005–2006), GSR MR (2006)"
+    },
+    {
+      "ma": "4G63T",
+      "dung_tich_cc": 1997,
+      "cong_suat": "280 PS",
+      "momen": "41,5 kg·m tại 3.000 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "GT, RS (2005–2006), RS MR (2006)"
+    }
+  ],
+  "hop_so": [
+    "6MT",
+    "5MT"
+  ],
+  "dan_dong": "4 bánh toàn thời gian",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng cao cấp (ハイオク)",
+  "binh_xang_l": null,
+  "lop": [
+    "235/45ZR17 (GSR, GSR MR)",
+    "235/45R17 (GT)",
+    "205/65R15 (RS, RS MR)"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Một số xe hộp số sàn 6 cấp sản xuất đầu 03/2005 thiếu lỗ cấp dầu trên trục vào, ổ bi thiếu bôi trơn gây ồn và có thể kẹt (đã triệu hồi, xem trieu_hoi)."
+  ],
+  "trieu_hoi": [
+    "2005 (đơn số 1395, khai báo 17/03/2005): kiểm tra lỗ cấp dầu trục vào hộp số sàn 6 cấp và thay hộp số nếu thiếu; 4 xe sản xuất 01–03/03/2005."
+  ],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Số liệu lấy từ catalogue Nhật đăng lại trên Carsensor. MIVEC theo báo GoAuto (2005), chưa đối chiếu được catalogue Nhật. Bình xăng: GSR 55 L, GT/RS 50 L (ghi 55 theo GSR). Catalogue ghi đến 12/2006; danh sách ghi đến 2007.",
+  "nguon": [
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/M005G001/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/M005G002/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/M005G003/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/M006G001/",
+    "https://www.carsensor.net/catalog/mitsubishi/lancer_evolution/F003/M006G002/",
+    "https://recall.mitsubishi-motors.co.jp/Recall/displayselect.do?orderno=11395",
+    "https://www.goauto.com.au/car-reviews/mitsubishi/lancer/evo-ix-sedan/2005-08-24/29382.html"
+  ],
+  "chua_xac_minh": [
+    "dong_co.phun_xang",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "ap_lop",
+    "benh",
+    "doi",
+    "binh_xang_l (GSR 55 L, GT/RS 50 L; xem ghi chú)"
+  ],
+  "anh": null
+}

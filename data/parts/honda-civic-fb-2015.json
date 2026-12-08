@@ -1,0 +1,77 @@
+{
+  "id": "honda-civic-fb-2015",
+  "hang": "Honda",
+  "ten": "Civic",
+  "doi": null,
+  "the_he": "FB",
+  "kieu": "Sedan hạng C",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "R18Z1",
+      "dung_tich_cc": 1799,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": null,
+      "dan_dong_cam": "Xích",
+      "phien_ban": "1.8 AT"
+    },
+    {
+      "ma": null,
+      "dung_tich_cc": 1997,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": null,
+      "dan_dong_cam": "Xích",
+      "phien_ban": "2.0 AT"
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Mã R18Z1 (1.799 cc) và cam dẫn động bằng xích lấy từ Wikipedia (Honda R engine), chưa có tài liệu Honda Việt Nam. Dung tích 1.997 cc của bản 2.0 chỉ có trên Wikipedia; Wikipedia liệt kê cả R20A5 và R20Z1 (FB3) cho dung tích 2.0 L nên mã bản 2.0 chưa chốt. Báo Nghệ An (liên kết trả lỗi 502 khi kiểm tra) là nguồn của tên bản 1.8 AT và 2.0 AT, chưa đối chiếu được. Dẫn động cầu trước theo bản Úc của CarExpert. Thu hồi: Honda Việt Nam thu hồi hơn 21.000 xe Civic và CR-V để thay túi khí lỗi (AutoTechInsight, 2015); bài không nêu đời FB nên chưa gán vào file này.",
+  "nguon": [
+    "https://baonghean.vn/en/print/10072855.html",
+    "https://www.carexpert.com.au/honda/civic/2015-vi-1-8l-sedan-fwd-petrol-manual-jj8ks5af20141117",
+    "https://autotechinsight.spglobal.com/news/32291/honda-vietnam-to-recall-more-than-21000-cars-with-faulty-airbags",
+    "https://en.wikipedia.org/wiki/Honda_R_engine"
+  ],
+  "chua_xac_minh": [
+    "doi",
+    "xuat_xu",
+    "kieu (hạng C chưa có nguồn VN)",
+    "dan_dong (theo bản Úc)",
+    "dong_co.ma (R18Z1 theo Wikipedia, chưa có tài liệu Honda VN)",
+    "dong_co.dung_tich_cc (2.0 theo Wikipedia)",
+    "dong_co.cong_suat",
+    "dong_co.momen",
+    "dong_co.phun_xang",
+    "dong_co.tang_ap",
+    "dong_co.hybrid",
+    "dong_co.dan_dong_cam (theo Wikipedia)",
+    "dong_co.phien_ban (2.0 AT theo báo không mở được)",
+    "hop_so",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

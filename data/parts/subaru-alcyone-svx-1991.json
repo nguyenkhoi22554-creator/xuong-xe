@@ -1,0 +1,68 @@
+{
+  "id": "subaru-alcyone-svx-1991",
+  "nhom": "jdm",
+  "hang": "Subaru",
+  "ten": "Alcyone SVX",
+  "doi": "1991–1997",
+  "the_he": "E-CXD (Version L); E-CXW (các bản khác)",
+  "kieu": "Coupe 2 cửa (AWD)",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "EG33",
+      "dung_tich_cc": 3318,
+      "cong_suat": "240 PS",
+      "momen": "31,5 kg·m tại 4.800 vòng/phút",
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "3.3 S3 4WD, 3.3 S4 4WD, 3.3 S40 4WD, 3.3 S40 II 4WD, 3.3 バージョンE 4WD, 3.3 バージョンL 4WD (09/1991–12/1997)"
+    }
+  ],
+  "hop_so": [
+    "4AT"
+  ],
+  "dan_dong": "4 bánh (4WD, VTD)",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": "Xăng cao cấp (ハイオク)",
+  "binh_xang_l": 70,
+  "lop": [
+    "225/50R16 (tất cả các bản)"
+  ],
+  "ap_lop": null,
+  "benh": [
+    "Nguồn phụ (OpenLaborProject, Vincheck; chủ yếu xe thị trường Mỹ) ghi hộp số tự động 4 cấp là điểm yếu thường gặp, và ống làm mát dầu hộp số có thể han gỉ rò dầu; chưa xác minh cho bản Nhật."
+  ],
+  "trieu_hoi": [
+    "1997 (đơn số 488, khai báo 22/10/1997): thay ống cao su của trợ lực lái thủy lực (độ bền không đủ) trên toàn bộ xe E-CXD (EG33, sản xuất 05/07/1991–01/10/1992, khung CXD-002001 đến CXD-003905, 1.900 xe) và E-CXW (EG33, sản xuất 05/07/1991–27/11/1996, khung CXW-002003 đến CXW-007287, 4.054 xe); tổng 5.954 xe. Nguy cơ: ống nứt, rò dầu, lái nặng."
+  ],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Catalogue Carsensor ghi EG33 (3.318 cc), 240 PS, 31,5 kg·m tại 4.800 vòng/phút, 4AT, 4WD, bình xăng 70 L và ハイオク cho cả sáu bản đã đọc, nên không tách file. Bản 3.3 バージョンL mã E-CXD; năm bản còn lại mã E-CXW (Carsensor và đơn triệu hồi 488). Trường 過給器 ghi '-' và mô tả không nhắc tăng áp, nhưng chưa có nguồn nói rõ hút khí tự nhiên nên để trong chua_xac_minh. Năm sản xuất theo catalogue 09/1991–12/1997; đơn 488 ghi CXD đến 01/10/1992 và CXW đến 27/11/1996 (phạm vi của đơn). Chỉ tra được đơn 488 (lấy từ subaru.co.jp), danh sách triệu hồi có thể chưa đủ. Đơn 488 cũng gồm Domingo và Legacy, không thuộc file này. Mục benh là nguồn phụ chủ yếu từ xe thị trường Mỹ, chưa xác minh cho bản Nhật.",
+  "nguon": [
+    "https://www.carsensor.net/catalog/subaru/alcyone_svx/",
+    "https://www.carsensor.net/catalog/subaru/alcyone_svx/F001/",
+    "https://www.carsensor.net/catalog/subaru/alcyone_svx/F001/M001G001/",
+    "https://www.carsensor.net/catalog/subaru/alcyone_svx/F001/M001G002/",
+    "https://www.carsensor.net/catalog/subaru/alcyone_svx/F001/M001G003/",
+    "https://www.carsensor.net/catalog/subaru/alcyone_svx/F001/M001G004/",
+    "https://www.carsensor.net/catalog/subaru/alcyone_svx/F001/M001G005/",
+    "https://www.carsensor.net/catalog/subaru/alcyone_svx/F001/M001G006/",
+    "https://www.subaru.co.jp/recall/data/97-10-22_1.html",
+    "https://openlaborproject.com/portal/subaru/svx/1993/3.3l-h6/",
+    "https://vincheck.info/?p=68034"
+  ],
+  "chua_xac_minh": [
+    "dong_co.tang_ap",
+    "dong_co.phun_xang",
+    "dong_co.dan_dong_cam",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

@@ -1,0 +1,71 @@
+{
+  "id": "toyota-corolla-cross-2020",
+  "hang": "Toyota",
+  "ten": "Corolla Cross",
+  "doi": "2020–nay",
+  "the_he": "XG10 (thế hệ 1)",
+  "kieu": "SUV/CUV cỡ C",
+  "xuat_xu": "Nhập khẩu Thái Lan",
+  "dong_co": [
+    {
+      "ma": null,
+      "dung_tich_cc": 1798,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.8G, 1.8V (bản xăng, từ 2020)"
+    },
+    {
+      "ma": "2ZR-FXE",
+      "dung_tich_cc": 1798,
+      "cong_suat": null,
+      "momen": null,
+      "phun_xang": null,
+      "tang_ap": false,
+      "hybrid": true,
+      "dan_dong_cam": null,
+      "phien_ban": "1.8HV (2020), 1.8 HEV (2026)"
+    }
+  ],
+  "hop_so": [],
+  "dan_dong": "Cầu trước",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": null,
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Ra mắt VN 05/08/2020, nhập nguyên chiếc từ Thái Lan. Giá khi ra mắt (báo Doanh nhân, oto.com.vn): 1.8G 720 triệu, 1.8V 820 triệu, 1.8HV 910 triệu. Trang Toyota VN ghi bản HEV 865 triệu, động cơ 2ZR-FXE, 1.8 L, và ghi nhiên liệu là Xăng (có thể là lỗi). Thông số công suất, momen, hộp số, bình xăng, lốp của cả bản xăng và HEV chưa có nguồn hãng.",
+  "nguon": [
+    "https://toyota.com.vn/corolla-cross",
+    "https://oto.com.vn/thi-truong-o-to/an-dinh-ngay-ra-mat-toyota-corolla-cross-2020-tai-viet-nam-articleid-5twcb7k",
+    "https://doanhnhanplus.vn/toyota-corolla-cross-co-gia-khoi-diem-tu-720-trieu-dong-519802.html"
+  ],
+  "chua_xac_minh": [
+    "dong_co[0].ma",
+    "dong_co[0].cong_suat",
+    "dong_co[0].momen",
+    "dong_co[0].phun_xang",
+    "dong_co[1].cong_suat",
+    "dong_co[1].momen",
+    "dong_co[1].phun_xang",
+    "dong_co[1].dan_dong_cam",
+    "hop_so",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": null
+}

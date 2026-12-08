@@ -1,0 +1,62 @@
+{
+  "id": "honda-nsx-na2-1997",
+  "nhom": "jdm",
+  "hang": "Honda",
+  "ten": "NSX",
+  "doi": "1997–2005",
+  "the_he": "NA2 (E-NA2, sau là ABA-NA2)",
+  "kieu": "Coupe thể thao 2 chỗ (động cơ đặt giữa)",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "C32B",
+      "dung_tich_cc": 3179,
+      "cong_suat": "280 PS (net) tại 7.300 vòng/phút",
+      "momen": "31,0 kgm (net) tại 5.300 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": false,
+      "hybrid": false,
+      "dan_dong_cam": "Curoa",
+      "phien_ban": "6MT (E-NA2, catalogue 1997.02)"
+    }
+  ],
+  "hop_so": [
+    "6MT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": 70,
+  "lop": [
+    "215/45ZR16 (trước), 245/40ZR17 (sau)"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Bản C32B 3,2 L tách từ honda-nsx-na-1990 (C30A 3,0 L). Thông số bản ABA-NA2 (12/2001–12/2005) chưa tách, chưa xác minh.",
+  "nguon": [
+    "https://www.honda.co.jp/factbook/auto/NSX/19970206/ns97-011.html",
+    "https://www.honda.co.jp/auto-archive/nsx/2001/shogen-nsx97.html",
+    "https://www.honda.co.jp/auto-archive/nsx/2005/mechanism/engine/"
+  ],
+  "chua_xac_minh": [
+    "dong_co",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2002_Honda_NSX.jpg/960px-2002_Honda_NSX.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2002_Honda_NSX.jpg",
+    "ten_file": "2002 Honda NSX.jpg",
+    "tac_gia": "Damien Linnane",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}

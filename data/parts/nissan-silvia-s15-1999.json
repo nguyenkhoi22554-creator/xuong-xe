@@ -1,0 +1,78 @@
+{
+  "id": "nissan-silvia-s15-1999",
+  "nhom": "jdm",
+  "hang": "Nissan",
+  "ten": "Silvia (S15)",
+  "doi": "1999–2002",
+  "the_he": "S15 (GF-S15)",
+  "kieu": "Coupé thể thao 2 cửa",
+  "xuat_xu": "Nhật Bản (JDM)",
+  "dong_co": [
+    {
+      "ma": "SR20DET",
+      "dung_tich_cc": 1998,
+      "cong_suat": "250 PS (184 kW) tại 6.400 vòng/phút",
+      "momen": "28 kgf·m tại 4.800 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Xích",
+      "phien_ban": "Spec-R (6MT)"
+    },
+    {
+      "ma": "SR20DET",
+      "dung_tich_cc": 1998,
+      "cong_suat": "225 PS (165 kW) tại 6.000 vòng/phút",
+      "momen": "28 kgf·m tại 4.800 vòng/phút",
+      "phun_xang": "Phun đa điểm",
+      "tang_ap": true,
+      "hybrid": false,
+      "dan_dong_cam": "Xích",
+      "phien_ban": "Spec-R (4AT)"
+    }
+  ],
+  "hop_so": [
+    "6MT",
+    "4AT"
+  ],
+  "dan_dong": "Cầu sau",
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [
+    "205/55R16 89V (Spec-R)"
+  ],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Xe JDM đã qua sử dụng hoặc nhập tư nhân; thông số theo bản Nhật. Số liệu Spec-R (6MT 250 PS, 4AT 225 PS, cùng 28 kgf·m) lấy từ tóm tắt tra cứu catalogue 221616, chưa đọc được trực tiếp trang nguồn. Bản Spec-S dùng SR20DE không turbo (165 PS MT, 160 PS AT) không thuộc mục này. Dung tích 1.998 cc, phun đa điểm tuần tự và dây cam dạng xích lấy từ bảng thông số kỹ thuật thứ cấp (enginetechspecs), chưa có tài liệu Nissan để đối chiếu. Dầu nhớt khoảng 3,5–4,0 L theo bảng thứ cấp, không rõ có tính bộ lọc, nên để trống. Lốp 205/55R16 theo tư vấn lốp cobby.jp, không phải catalogue. Dải sản xuất theo 221616 là 1/1999–11/2002, cobby ghi đến 8/2002. Không tìm thấy triệu hồi MLIT cho S15 trong tìm kiếm; chưa tra theo khung xe.",
+  "nguon": [
+    "https://221616.com/catalog/nissan/silvia/199901_200211/1501996/",
+    "https://221616.com/catalog/nissan/silvia/199901_200211/1501997/",
+    "https://www.enginetechspecs.com/nissan_sr20det_technical_data.html",
+    "https://cobby.jp/siliva-tire.html"
+  ],
+  "chua_xac_minh": [
+    "dong_co.cong_suat (Spec-R lấy từ tóm tắt tra cứu, chưa đọc trang nguồn)",
+    "dong_co.dan_dong_cam",
+    "dong_co.phun_xang",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/1999_Nissan_Silvia_S15_Spec_R.jpg/960px-1999_Nissan_Silvia_S15_Spec_R.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:1999_Nissan_Silvia_S15_Spec_R.jpg",
+    "ten_file": "1999 Nissan Silvia S15 Spec R.jpg",
+    "tac_gia": "Guillaume Vachey from Chalon sur Saone, France",
+    "giay_phep": "CC0"
+  }
+}

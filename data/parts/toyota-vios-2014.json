@@ -1,0 +1,81 @@
+{
+  "id": "toyota-vios-2014",
+  "hang": "Toyota",
+  "ten": "Vios",
+  "doi": "2014–chưa rõ",
+  "the_he": null,
+  "kieu": "Sedan hạng B",
+  "xuat_xu": null,
+  "dong_co": [
+    {
+      "ma": "1NZ-FE",
+      "dung_tich_cc": 1497,
+      "cong_suat": "107 mã lực tại 6.000 vòng/phút (danhgiaxe.com 2014)",
+      "momen": "141 Nm tại 4.200 vòng/phút (danhgiaxe.com 2014)",
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "1.5G, 1.5E"
+    },
+    {
+      "ma": "2NZ-FE",
+      "dung_tich_cc": 1298,
+      "cong_suat": "84 mã lực tại 6.000 vòng/phút (danhgiaxe.com 2014)",
+      "momen": "121 Nm tại 4.000 vòng/phút (danhgiaxe.com 2014)",
+      "phun_xang": null,
+      "tang_ap": null,
+      "hybrid": false,
+      "dan_dong_cam": null,
+      "phien_ban": "J 1.3"
+    }
+  ],
+  "hop_so": [
+    "5MT",
+    "4AT"
+  ],
+  "dan_dong": null,
+  "dau_may": {
+    "cap": null,
+    "dung_tich": null
+  },
+  "xang": null,
+  "binh_xang_l": null,
+  "lop": [],
+  "ap_lop": null,
+  "benh": [],
+  "trieu_hoi": [],
+  "ghi_chu": "Công suất và mô-men lấy từ danhgiaxe.com: bản 1.5 (1NZ-FE) 107 mã lực tại 6.000 vòng và 141 Nm tại 4.200 vòng; bản J 1.3 (2NZ-FE) 84 mã lực tại 6.000 vòng và 121 Nm tại 4.000 vòng. Mã 1NZ-FE và 2NZ-FE lấy từ Wikipedia (Toyota NZ engine), chưa có tài liệu Toyota VN. Bài vtcnews (2016) là bài báo sau đời này, chỉ dùng tham khảo. Năm kết thúc đời này chưa xác minh.",
+  "nguon": [
+    "https://tapchicongthuong.vn/toyota-ra-mat-vios-moi-gia-ban-khong-doi-23014.htm",
+    "https://vtcnews.vn/ngam-toyota-vios-2016-gia-532-trieu-dong-moi-ban-o-viet-nam-ar280395.html",
+    "https://baovanhoa.vn/xe/toyota-vios-2025-sedan-hang-b-ban-chay-gia-hap-dan-thang-10-172267.html",
+    "https://www.danhgiaxe.com/toyota-vios-2014-chinh-thuc-ra-mat-tai-viet-nam-gia-ban-khong-doi-4679",
+    "https://en.wikipedia.org/wiki/Toyota_NZ_engine"
+  ],
+  "chua_xac_minh": [
+    "doi (năm kết thúc)",
+    "the_he",
+    "xuat_xu",
+    "dong_co.ma (theo Wikipedia)",
+    "dong_co.phun_xang",
+    "dong_co.tang_ap",
+    "dong_co.dan_dong_cam",
+    "dan_dong",
+    "dau_may.cap",
+    "dau_may.dung_tich",
+    "xang",
+    "binh_xang_l",
+    "lop",
+    "ap_lop",
+    "benh",
+    "trieu_hoi"
+  ],
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2019_Toyota_Vios_1.5_G_%286%29.jpg/960px-2019_Toyota_Vios_1.5_G_%286%29.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2019_Toyota_Vios_1.5_G_(6).jpg",
+    "ten_file": "2019 Toyota Vios 1.5 G (6).jpg",
+    "tac_gia": "Bindydad123",
+    "giay_phep": "CC BY-SA 4.0"
+  }
+}
