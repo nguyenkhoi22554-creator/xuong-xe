@@ -77,5 +77,11 @@
     "ap_lop",
     "trieu_hoi"
   ],
-  "anh": null
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2018_Ford_EcoSport_SE_in_White_Platinum%2C_Front_Left%2C_07-17-2022.jpg/960px-2018_Ford_EcoSport_SE_in_White_Platinum%2C_Front_Left%2C_07-17-2022.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:2018_Ford_EcoSport_SE_in_White_Platinum,_Front_Left,_07-17-2022.jpg",
+    "ten_file": "2018 Ford EcoSport SE in White Platinum, Front Left, 07-17-2022.jpg",
+    "tac_gia": "Elise240SX",
+    "giay_phep": "CC BY-SA 4.0"
+  }
 }

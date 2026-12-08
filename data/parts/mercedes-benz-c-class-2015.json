@@ -41,7 +41,9 @@
       "phien_ban": "C300 AMG"
     }
   ],
-  "hop_so": ["7AT"],
+  "hop_so": [
+    "7AT"
+  ],
   "dan_dong": null,
   "dau_may": {
     "cap": null,

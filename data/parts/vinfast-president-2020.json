@@ -53,5 +53,11 @@
     "benh",
     "trieu_hoi"
   ],
-  "anh": null
+  "anh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Newone_-_black_VinFast_President.jpg/960px-Newone_-_black_VinFast_President.jpg",
+    "trang": "https://commons.wikimedia.org/wiki/File:Newone_-_black_VinFast_President.jpg",
+    "ten_file": "Newone - black VinFast President.jpg",
+    "tac_gia": "Newone",
+    "giay_phep": "CC BY-SA 4.0"
+  }
 }

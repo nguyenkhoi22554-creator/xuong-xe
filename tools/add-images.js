@@ -20,6 +20,15 @@ subaru-impreza-wrx-sti-gdb-2000 subaru-legacy-b4-be5-1998 subaru-xv-2015 toyota-
 toyota-corolla-cross-2020 toyota-land-cruiser-300-2022 toyota-land-cruiser-prado-2024 toyota-innova-2015 vinfast-president-2020
 mitsubishi-lancer-evo-iv-vi-1996 mitsubishi-lancer-evo-ix-2005 mitsubishi-lancer-evo-viii-2003 subaru-alcyone-svx-1991 mitsubishi-gto-z16a-1990`.split(/\s+/));
 
+// Ảnh chọn tay (đã xem tên file và đúng đời xe). Ghi đè REJECT cho các mục này.
+const OVERRIDE = {
+  'bmw-5-series-2019': 'BMW 5 SERIES (G30) HONG KONG.jpg',
+  'vinfast-president-2020': 'Newone - black VinFast President.jpg',
+  'chevrolet-orlando-2015': 'Chevrolet Orlando II 003.jpg',
+  'chevrolet-trax-2017': 'Chevrolet Trax Facelift 1X7A0307.jpg',
+  'ford-ecosport-2018': '2018 Ford EcoSport SE in White Platinum, Front Left, 07-17-2022.jpg',
+};
+
 const free = l => /^(CC|Public domain|PD)/i.test(l) && !/NC/i.test(l);
 const norm = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 const clean = s => s.replace(/\(.*?\)/g, ' ').replace(/[–-].*$/, ' ').trim();
@@ -49,12 +58,22 @@ async function search(x) {
       const p = path.join(src, f), obj = JSON.parse(fs.readFileSync(p, 'utf8'));
       const id = obj.id || f.replace(/\.json$/, '');
       let anh = null;
-      if (!REJECT.has(id)) {
+      if (OVERRIDE[id]) {
+        const u = `${api}?action=query&titles=${encodeURIComponent('File:' + OVERRIDE[id])}&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=800&format=json&origin=*`;
+        const r = await fetch(u, { headers: UA }).then(r => r.json()).catch(() => ({}));
+        const p2 = Object.values(r.query?.pages || {})[0], i = p2?.imageinfo?.[0], m = i?.extmetadata || {};
+        if (i?.thumburl && free(m.LicenseShortName?.value || '')) {
+          anh = { url: i.thumburl.replace(/\?utm_.*$/, ''), trang: i.descriptionurl, ten_file: OVERRIDE[id],
+            tac_gia: (m.Artist?.value || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim().slice(0, 80), giay_phep: m.LicenseShortName.value };
+        }
+      } else if (!REJECT.has(id)) {
         const [a, b] = [yrs(obj.doi)[0] || 0, yrs(obj.doi)[1] || 2026];
         const ok = h => free(h.lic) && yrs(h.t).some(y => y >= a - 1 && y <= b + 1);
         const best = (await search({ hang: obj.hang, ten: obj.ten })).filter(ok)[0];
         if (best) anh = { url: best.thumb.replace(/\?utm_.*$/, ''), trang: best.page, ten_file: best.t, tac_gia: best.art, giay_phep: best.lic };
       }
+      // Không tìm được (kể cả lỗi mạng/API): giữ ảnh đã có, không xóa.
+      if (!anh && obj.anh && !REJECT.has(id)) anh = obj.anh;
       report.push([id, anh ? anh.ten_file + ' | ' + anh.giay_phep : '(không có ảnh)']);
       if (!DRY) {
         const out = { ...obj }; delete out.anh; out.anh = anh;
