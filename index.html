@@ -148,6 +148,7 @@ main{padding-left:max(4vw,16px,env(safe-area-inset-left));padding-right:max(4vw,
 .brands{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;margin:4px 0 8px;scrollbar-width:thin}
 .brands .chip{flex:none}
 @media(min-width:901px){.brands{flex-wrap:wrap;overflow:visible}}
+#xg{flex-wrap:wrap;overflow:visible}
 .xlist{display:grid;gap:6px}
 .xr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:baseline;text-align:left;width:100%;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:10px 14px;font:inherit;cursor:pointer;min-height:56px}
 .xr b{font-weight:600}
@@ -161,6 +162,10 @@ main{padding-left:max(4vw,16px,env(safe-area-inset-left));padding-right:max(4vw,
 .tag.me{background:var(--red);color:#fff}
 .card h4{font:700 20px "Barlow Condensed",sans-serif;margin:18px 0 4px}
 .xmeta{margin:0;color:var(--mute);font-size:14px}
+.xpic{margin:0 0 12px}
+.xpic img{display:block;width:100%;max-height:260px;object-fit:cover;border-radius:10px;border:1.5px solid var(--line);background:var(--line)}
+.xpic figcaption{font-size:12px;color:var(--mute);margin-top:4px;line-height:1.4}
+.xnone{border:1.5px dashed var(--line);border-radius:10px;padding:28px 12px;text-align:center;color:var(--mute);font-size:14px}
 .eng{border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:8px}
 .eh{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline}
 .eh b{font:700 21px "Barlow Condensed",sans-serif}
@@ -245,6 +250,7 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none}
     <div><label for="xq">Tìm theo tên xe hoặc mã động cơ</label><input id="xq" type="search" placeholder="vd: Vios, CX-5, 2NR-FE, Smartstream…" autocomplete="off"></div>
     <div><label for="xk">Kiểu xe</label><select id="xk"></select></div>
   </div>
+  <div class="brands" id="xg" role="group" aria-label="Nhóm xe"></div>
   <div class="brands" id="xb" role="group" aria-label="Lọc theo hãng"></div>
   <div class="grid">
     <div class="xlist" id="xl"></div>
@@ -666,7 +672,7 @@ drawParts();drawPart();
 let XE=[],pendingCar=null;
 const xs=load('xdc-xe',{b:'',k:'',id:null});
 let myCar=load('xdc-car',null);
-const KIEU=[['sedan','Sedan',/sedan/i],['hatch','Hatchback',/hatch/i],['suv','SUV / Crossover',/suv|cuv|crossover/i],['mpv','MPV / 7 chỗ',/mpv|7 chỗ|minivan/i]];
+const KIEU=[['sedan','Sedan',/sedan/i],['hatch','Hatchback',/hatch/i],['suv','SUV / Crossover',/suv|cuv|crossover/i],['mpv','MPV / 7 chỗ',/mpv|7 chỗ|minivan/i],['coupe','Coupe / thể thao',/coupe|roadster|thể thao|mui trần/i]];
 const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/gi,'d').toLowerCase();
 const NV='<span class="nv">Chưa xác minh</span>';
 const V=v=>v===null||v===undefined||v===''?NV:esc(v);
@@ -676,28 +682,35 @@ const litres=cc=>cc?(Math.round(cc/100)/10).toFixed(1)+'L':'';
 const engLine=x=>x.dong_co.map(e=>[e.ma,litres(e.dung_tich_cc),e.tang_ap?'Turbo':'',e.hybrid?'Hybrid':''].filter(Boolean).join(' ')).join(' · ');
 const hay=x=>norm([x.hang,x.ten,x.doi,x.the_he,x.kieu,x.hop_so.join(' '),...x.dong_co.map(e=>[e.ma,e.phien_ban,litres(e.dung_tich_cc),e.tang_ap?'turbo':'',e.hybrid?'hybrid':'',camKind(e)==='x'?'cam xich':camKind(e)==='c'?'cam curoa':''].join(' '))].join(' '));
 const isMobile=()=>matchMedia('(max-width:900px)').matches;
-const FIELD={ap_lop:'áp lốp',binh_xang_l:'bình xăng',xang:'loại xăng',lop:'cỡ lốp',the_he:'mã thế hệ',xuat_xu:'xuất xứ',dan_dong:'dẫn động',hop_so:'hộp số','dau_may':'dầu máy','dau_may.cap':'cấp dầu','dau_may.dung_tich':'dung tích dầu',dong_co:'động cơ',benh:'bệnh hay gặp',trieu_hoi:'triệu hồi'};
+const FIELD={ap_lop:'áp lốp',binh_xang_l:'bình xăng',xang:'loại xăng',lop:'cỡ lốp',the_he:'mã thế hệ',xuat_xu:'xuất xứ',dan_dong:'dẫn động',hop_so:'hộp số','dau_may':'dầu máy','dau_may.cap':'cấp dầu','dau_may.dung_tich':'dung tích dầu',dong_co:'động cơ',benh:'bệnh hay gặp',trieu_hoi:'triệu hồi',kieu:'kiểu xe',doi:'năm bán tại VN'};
 $('#xk').innerHTML='<option value="">Tất cả kiểu xe</option>'+KIEU.map(([k,n])=>`<option value="${k}">${n}</option>`).join('');
 $('#xk').value=xs.k||'';
 function xFiltered(){
   const q=norm($('#xq').value.trim()),kf=KIEU.find(k=>k[0]===xs.k);
-  return XE.filter(x=>(!xs.b||x.hang===xs.b)&&(!kf||kf[2].test(x.kieu||''))&&(!q||q.split(/\s+/).every(w=>hay(x).includes(w))));
+  return XE.filter(x=>(!xs.g||(xs.g==='jdm'?x.nhom==='jdm':x.nhom!=='jdm'))&&(!xs.b||x.hang===xs.b)&&(!kf||kf[2].test(x.kieu||''))&&(!q||q.split(/\s+/).every(w=>hay(x).includes(w))));
 }
+function drawGroups(){
+  const nj=XE.filter(x=>x.nhom==='jdm').length;
+  $('#xg').innerHTML=[['','Tất cả'],['vn',`Chính hãng VN (${XE.length-nj})`],['jdm',`JDM và xe cổ (${nj})`]].map(([k,n])=>`<button type="button" class="chip${k===(xs.g||'')?' on':''}" data-g="${k}">${n}</button>`).join('');
+}
+$('#xg').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;xs.g=b.dataset.g;save('xdc-xe',xs);drawGroups();drawBrands();drawXList()});
 function drawBrands(){
   const cnt={};XE.forEach(x=>{cnt[x.hang]=(cnt[x.hang]||0)+1});
   $('#xb').innerHTML=[['',`Tất cả (${XE.length})`],...Object.keys(cnt).map(h=>[h,`${h} (${cnt[h]})`])].map(([k,n])=>`<button type="button" class="chip${k===xs.b?' on':''}" data-b="${esc(k)}">${esc(n)}</button>`).join('');
 }
 function drawXList(){
   const list=xFiltered();
-  $('#xl').innerHTML=list.length?list.map(x=>{const cams=[...new Set(x.dong_co.map(camKind).filter(Boolean))];return `<button type="button" class="xr${x.id===xs.id?' on':''}" data-id="${esc(x.id)}"><b>${esc(x.hang+' '+x.ten)}</b><span class="y">${esc(x.doi||'')}</span><span class="e">${x.id===myCar?'<span class="tag me">Xe của bạn</span>':''}${cams.map(camTag).join('')}${esc(engLine(x))}${x.hop_so.length?' · '+esc(x.hop_so.join(', ')):''}</span></button>`}).join(''):'<p class="note">Không có xe phù hợp. Thử bỏ bớt bộ lọc hoặc gõ mã động cơ ngắn hơn (vd "2NR", "Kappa").</p>';
+  $('#xl').innerHTML=list.length?list.map(x=>{const cams=[...new Set(x.dong_co.map(camKind).filter(Boolean))];return `<button type="button" class="xr${x.id===xs.id?' on':''}" data-id="${esc(x.id)}"><b>${esc(x.ten.toLowerCase().startsWith(x.hang.toLowerCase())?x.ten:x.hang+' '+x.ten)}</b><span class="y">${esc(x.doi||'')}</span><span class="e">${x.id===myCar?'<span class="tag me">Xe của bạn</span>':''}${x.nhom==='jdm'?'<span class="tag cu">JDM</span>':''}${cams.map(camTag).join('')}${esc(engLine(x))}${x.hop_so.length?' · '+esc(x.hop_so.join(', ')):''}</span></button>`}).join(''):'<p class="note">Không có xe phù hợp. Thử bỏ bớt bộ lọc hoặc gõ mã động cơ ngắn hơn (vd "2NR", "Kappa").</p>';
 }
 function drawXCard(){
   const x=XE.find(c=>c.id===xs.id);
   if(!x){$('#xc').innerHTML='<div class="bd"><p class="note" style="margin:0">Chọn một xe trong danh sách để xem thông số.</p></div>';return}
   const anyBelt=x.dong_co.some(e=>camKind(e)==='c');
-  const missing=x.chua_xac_minh.map(f=>FIELD[f]||f);
+  const missing=x.chua_xac_minh.map(f=>x.nhom==='jdm'&&f==='doi'?'năm bán ở Nhật':(FIELD[f]||f));
   $('#xc').innerHTML=`<div class="hd"><button type="button" class="back" id="xback">Quay lại</button><div style="flex:1"><span>${esc(x.hang)}${x.kieu?' · '+esc(x.kieu):''}</span><h3>${esc(x.ten)} ${esc(x.doi||'')}</h3></div><button class="btn" id="xcopy" type="button">Sao chép</button></div>
   <div class="bd">
+  ${x.anh?`<figure class="xpic"><img src="${esc(x.anh.url)}" alt="${esc(x.hang+' '+x.ten)}" loading="lazy"><figcaption>Ảnh: ${x.anh.trang?`<a href="${esc(x.anh.trang)}" target="_blank" rel="noopener">Wikimedia Commons</a>`:'Wikimedia Commons'}${x.anh.tac_gia?' · '+esc(x.anh.tac_gia):''}${x.anh.giay_phep?' · '+esc(x.anh.giay_phep):''}</figcaption></figure>`:'<div class="xpic xnone">Chưa có ảnh đúng đời xe</div>'}
+  ${x.nhom==='jdm'?'<div class="tip"><b>Xe JDM / xe cổ</b>Thông số theo bản Nhật. Xe thường đã qua sử dụng hoặc nhập tư nhân, nên đối chiếu đúng chiếc xe trước khi làm.</div>':''}
   <p class="xmeta">${[x.the_he?'Thế hệ '+esc(x.the_he):'',x.xuat_xu?esc(x.xuat_xu):'',x.dan_dong?esc(x.dan_dong):''].filter(Boolean).join(' · ')}</p>
   <h4>Động cơ</h4>
   ${x.dong_co.map(e=>`<div class="eng"><div class="eh"><b>${e.ma?esc(e.ma):'Chưa rõ mã'}</b><span>${e.dung_tich_cc?fmt(e.dung_tich_cc)+' cc':''}</span>${e.tang_ap?'<span class="tag">Turbo</span>':''}${e.hybrid?'<span class="tag">Hybrid</span>':''}${camTag(camKind(e))}</div>
@@ -707,7 +720,7 @@ function drawXCard(){
   ${anyBelt?'<div class="tip"><b>Động cơ dùng curoa cam</b>Thay curoa cam, bi tăng và bi tì theo đúng chu kỳ trong sổ bảo dưỡng của hãng. Đứt curoa là chết máy giữa đường, nhiều động cơ còn bị cong xu páp.</div>':''}
   <h4>Bệnh hay gặp</h4>
   ${x.benh.length?`<ul class="bl">${x.benh.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>`:'<p class="nv" style="margin:0">Chưa ghi nhận bệnh đặc trưng có tài liệu.</p>'}
-  ${x.trieu_hoi.length?`<h4>Triệu hồi tại Việt Nam</h4><ul class="bl">${x.trieu_hoi.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>`:''}
+  ${x.trieu_hoi.length?`<h4>Triệu hồi</h4><ul class="bl">${x.trieu_hoi.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>`:''}
   ${x.ghi_chu?`<div class="tip"><b>Ghi chú</b>${esc(x.ghi_chu)}</div>`:''}
   <div class="acts"><button type="button" class="btn${x.id===myCar?' ghost':''}" id="xmine">${x.id===myCar?'Bỏ chọn xe của tôi':'Đặt làm xe của tôi'}</button>${x.id===myCar?'<a class="btn ghost" href="#bao-duong">Xem lịch bảo dưỡng</a>':''}</div>
   ${missing.length?`<p class="note">Chưa xác minh: ${esc(missing.join(', '))}.</p>`:''}
@@ -729,10 +742,12 @@ async function loadXe(){
   try{const r=await fetch('data/xe.json');if(!r.ok)throw new Error(r.status);XE=await r.json()}
   catch(e){$('#xcount').textContent='Không tải được dữ liệu dòng xe. Mở app một lần khi có mạng để lưu dữ liệu về máy.';return}
   const nb=new Set(XE.map(x=>x.hang)).size;
-  $('#xcount').textContent=`${XE.length} dòng xe của ${nb} hãng, bán chính hãng tại Việt Nam từ khoảng 2015 đến 2025. Tìm được theo mã động cơ để biết xe nào dùng chung máy.`;
+  const nj=XE.filter(x=>x.nhom==='jdm').length;
+  const nt=nj?`: ${XE.length-nj} chính hãng VN (2015–2025) và ${nj} JDM và xe cổ`:' tại Việt Nam (2015–2025)';
+  $('#xcount').textContent=`${XE.length} dòng xe của ${nb} hãng${nt}. Tìm theo mã động cơ để biết xe nào dùng chung máy.`;
   if(xs.b&&!XE.some(x=>x.hang===xs.b))xs.b='';
   if(!XE.some(x=>x.id===xs.id))xs.id=XE[0]&&XE[0].id;
-  drawBrands();drawXList();drawXCard();drawMaint();route();
+  drawGroups();drawBrands();drawXList();drawXCard();drawMaint();route();
 }
 
 /* ===== Bảo dưỡng ===== */

@@ -1,6 +1,6 @@
 // Service worker: lưu app vào máy để chạy offline.
 // Khi sửa app, tăng số VERSION để điện thoại tải bản mới.
-const VERSION = 'xuong-xe-v2';
+const VERSION = 'xuong-xe-v4';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
